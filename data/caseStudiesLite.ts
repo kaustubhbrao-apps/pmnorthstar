@@ -411,22 +411,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-05-18",
   },
   {
-    id: "cs-80",
-    company: "DoorDash",
-    title: "How DoorDash Won Food Delivery by Ignoring the Cities",
-    category: "Growth",
-    description: "While rivals fought over dense urban markets, DoorDash quietly dominated the suburbs everyone else dismissed — and used that base to overtake the entire category.",
-    logo: "🛵",
-    outcome: "Became the largest US food-delivery platform with over 60% market share.",
-    year: 2018,
-    tags: [
-      "marketplace",
-      "logistics",
-      "go-to-market"
-    ],
-    publishedAt: "2026-06-30",
-  },
-  {
     id: "cs-137",
     company: "BACA Systems",
     title: "BACA Systems - Running a Robotics Factory on a CRM",
@@ -442,6 +426,24 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Infrastructure",
       "Tech"
     ],
+  },
+  {
+    id: "cs-149",
+    company: "Datadog",
+    title: "Datadog: Breaking Down the DevOps Data Silos",
+    category: "Strategy",
+    description: "How Olivier Pomel unified infrastructure metrics, APM tracing, and application logs into a single data model, creating the modern cloud observability standard.",
+    logo: "🐕",
+    outcome: "Built a $40B+ enterprise giant with best-in-class 130%+ net revenue retention driven by seamless multi-product expansion.",
+    year: 2010,
+    tags: [
+      "DevOps",
+      "Cloud",
+      "SaaS",
+      "Observability",
+      "B2B"
+    ],
+    publishedAt: "2026-10-09",
   },
   {
     id: "cs-170",
@@ -680,24 +682,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-07-14",
   },
   {
-    id: "cs-149",
-    company: "Datadog",
-    title: "Datadog: Breaking Down the DevOps Data Silos",
-    category: "Strategy",
-    description: "How Olivier Pomel unified infrastructure metrics, APM tracing, and application logs into a single data model, creating the modern cloud observability standard.",
-    logo: "🐕",
-    outcome: "Built a $40B+ enterprise giant with best-in-class 130%+ net revenue retention driven by seamless multi-product expansion.",
-    year: 2010,
-    tags: [
-      "DevOps",
-      "Cloud",
-      "SaaS",
-      "Observability",
-      "B2B"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
     id: "cs-151",
     company: "CrowdStrike",
     title: "CrowdStrike: Killing the Antivirus Signature File",
@@ -872,6 +856,40 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-08-02T15:00:00+00:00",
   },
   {
+    id: "cs-databricks-lakehouse-26",
+    company: "Databricks",
+    title: "Databricks and the Lakehouse — Collapsing Two Markets Into One",
+    category: "Strategy",
+    description: "Databricks refused to pick a side in the data-warehouse-vs-data-lake war. It argued both were half-answers and built a third thing — the lakehouse — turning an open-source project into an enterprise AI-data giant.",
+    logo: "🧱",
+    outcome: "Turned open-source credibility (Spark, Delta, MLflow) into a category-defining 'lakehouse' platform and one of the most valuable private software companies, positioned as the data foundation for enterprise AI.",
+    year: 2026,
+    tags: [
+      "Data",
+      "AI",
+      "Open Source",
+      "Infrastructure"
+    ],
+    publishedAt: "2026-12-01",
+  },
+  {
+    id: "cs-deel-global-payroll-26",
+    company: "Deel",
+    title: "Deel and the Compliance Moat — Selling the Boring Hard Part",
+    category: "Growth",
+    description: "Deel rode the remote-work wave to one of the fastest revenue ramps in software history — not by making payroll pretty, but by owning the thing nobody else wanted to touch: cross-border legal and tax compliance.",
+    logo: "🌍",
+    outcome: "Scaled from launch to a reported ~$100M ARR in roughly 20 months by turning the unglamorous, country-by-country work of compliance into a moat — becoming the default way companies hire across borders.",
+    year: 2026,
+    tags: [
+      "Remote Work",
+      "Fintech",
+      "HR",
+      "Growth"
+    ],
+    publishedAt: "2026-12-01",
+  },
+  {
     id: "cs-digg-v4-3392",
     company: "Digg",
     title: "The Digg v4 Disaster: How to Alienate Your Power Users",
@@ -886,6 +904,22 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Failure"
     ],
     publishedAt: "2026-08-05T15:00:00+00:00",
+  },
+  {
+    id: "cs-80",
+    company: "DoorDash",
+    title: "How DoorDash Won Food Delivery by Ignoring the Cities",
+    category: "Growth",
+    description: "While rivals fought over dense urban markets, DoorDash quietly dominated the suburbs everyone else dismissed — and used that base to overtake the entire category.",
+    logo: "🛵",
+    outcome: "Became the largest US food-delivery platform with over 60% market share.",
+    year: 2018,
+    tags: [
+      "marketplace",
+      "logistics",
+      "go-to-market"
+    ],
+    publishedAt: "2026-06-30",
   },
   {
     id: "cs-173",
@@ -1311,24 +1345,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     ],
   },
   {
-    id: "cs-154",
-    company: "HashiCorp",
-    title: "HashiCorp: The Architecture of Infrastructure-as-Code",
-    category: "Strategy",
-    description: "How Mitchell Hashimoto and Armon Dadgar created Terraform, Vault, and Consul, defining the cloud operating model.",
-    logo: "🧱",
-    outcome: "Built an open-source enterprise software leader acquired by IBM for $6.4 billion in 2024.",
-    year: 2012,
-    tags: [
-      "DevOps",
-      "Cloud",
-      "Open Source",
-      "Infrastructure",
-      "B2B"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
     id: "cs-161",
     company: "Klaviyo",
     title: "Klaviyo: Building the Specialized Columnar Database for E-Commerce",
@@ -1344,6 +1360,25 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Marketing",
       "DTC"
     ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-172",
+    company: "Khatabook",
+    title: "Khatabook: Digitizing the Trust-Based Khata for 10M Kiranas",
+    category: "Product",
+    description: "How Ravish Naresh digitized India's ancient informal credit ledger with automated WhatsApp reminders, unlocking the informal merchant economy.",
+    logo: "📒",
+    outcome: "Used by over 10 million micro-merchants across 4,000+ Indian cities, tracking tens of billions in credit transactions.",
+    year: 2018,
+    tags: [
+      "Fintech",
+      "India",
+      "SMB",
+      "Mobile",
+      "Product-Led Growth"
+    ],
+    region: "India",
     publishedAt: "2026-10-09",
   },
   {
@@ -1459,6 +1494,24 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Remote Work",
       "B2B",
       "SaaS"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-154",
+    company: "HashiCorp",
+    title: "HashiCorp: The Architecture of Infrastructure-as-Code",
+    category: "Strategy",
+    description: "How Mitchell Hashimoto and Armon Dadgar created Terraform, Vault, and Consul, defining the cloud operating model.",
+    logo: "🧱",
+    outcome: "Built an open-source enterprise software leader acquired by IBM for $6.4 billion in 2024.",
+    year: 2012,
+    tags: [
+      "DevOps",
+      "Cloud",
+      "Open Source",
+      "Infrastructure",
+      "B2B"
     ],
     publishedAt: "2026-10-09",
   },
@@ -1579,25 +1632,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Hardware",
       "Retail",
       "India"
-    ],
-    region: "India",
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-172",
-    company: "Khatabook",
-    title: "Khatabook: Digitizing the Trust-Based Khata for 10M Kiranas",
-    category: "Product",
-    description: "How Ravish Naresh digitized India's ancient informal credit ledger with automated WhatsApp reminders, unlocking the informal merchant economy.",
-    logo: "📒",
-    outcome: "Used by over 10 million micro-merchants across 4,000+ Indian cities, tracking tens of billions in credit transactions.",
-    year: 2018,
-    tags: [
-      "Fintech",
-      "India",
-      "SMB",
-      "Mobile",
-      "Product-Led Growth"
     ],
     region: "India",
     publishedAt: "2026-10-09",
@@ -1809,22 +1843,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
-    id: "cs-2",
-    company: "Slack",
-    title: "Slack's Pivot from Gaming to Messaging",
-    category: "Product",
-    description: "Slack started as an internal tool built while making a game called Glitch. When the game failed, the team pivoted to the tool — and changed workplace communication forever.",
-    logo: "💬",
-    outcome: "Acquired by Salesforce for $27.7B in 2021.",
-    year: 2013,
-    tags: [
-      "pivot",
-      "B2B",
-      "SaaS"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
     id: "cs-4",
     company: "Netflix",
     title: "Netflix's Shift from DVD to Streaming",
@@ -1970,6 +1988,22 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-05-18",
   },
   {
+    id: "cs-40",
+    company: "Quibi",
+    title: "Quibi Raised $1.75B and Shut Down in 6 Months",
+    category: "Failure",
+    description: "Quibi bet that people wanted premium short-form video only on mobile, only in portrait mode. They never validated whether the problem existed before raising nearly $2B.",
+    logo: "📺",
+    outcome: "Launched April 2020. Shut down October 2020. Assets sold for $100M.",
+    year: 2020,
+    tags: [
+      "validation",
+      "mobile",
+      "media"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
     id: "cs-41",
     company: "Microsoft",
     title: "Microsoft Zune: Too Little, Too Late",
@@ -2000,22 +2034,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Ecosystem"
     ],
     publishedAt: "2026-09-23T15:00:00+00:00",
-  },
-  {
-    id: "cs-40",
-    company: "Quibi",
-    title: "Quibi Raised $1.75B and Shut Down in 6 Months",
-    category: "Failure",
-    description: "Quibi bet that people wanted premium short-form video only on mobile, only in portrait mode. They never validated whether the problem existed before raising nearly $2B.",
-    logo: "📺",
-    outcome: "Launched April 2020. Shut down October 2020. Assets sold for $100M.",
-    year: 2020,
-    tags: [
-      "validation",
-      "mobile",
-      "media"
-    ],
-    publishedAt: "2026-05-18",
   },
   {
     id: "cs-44",
@@ -2454,6 +2472,25 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
+    id: "cs-171",
+    company: "PolicyBazaar",
+    title: "PolicyBazaar: Dismantling the Agent Cartel with Price Transparency",
+    category: "Strategy",
+    description: "How Yashish Dahiya took on commission-driven offline insurance cartels, building India's largest digital insurance marketplace.",
+    logo: "🛡️",
+    outcome: "Listed on Indian exchanges with a multi-billion-dollar market cap, driving over 90% of India's online insurance sales.",
+    year: 2008,
+    tags: [
+      "Fintech",
+      "India",
+      "Insurance",
+      "Marketplace",
+      "Transparency"
+    ],
+    region: "India",
+    publishedAt: "2026-10-09",
+  },
+  {
     id: "cs-179",
     company: "Oura",
     title: "Oura: The Anti-Smartwatch Bet on Finger-Based Sleep Intelligence",
@@ -2523,25 +2560,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
-    id: "cs-171",
-    company: "PolicyBazaar",
-    title: "PolicyBazaar: Dismantling the Agent Cartel with Price Transparency",
-    category: "Strategy",
-    description: "How Yashish Dahiya took on commission-driven offline insurance cartels, building India's largest digital insurance marketplace.",
-    logo: "🛡️",
-    outcome: "Listed on Indian exchanges with a multi-billion-dollar market cap, driving over 90% of India's online insurance sales.",
-    year: 2008,
-    tags: [
-      "Fintech",
-      "India",
-      "Insurance",
-      "Marketplace",
-      "Transparency"
-    ],
-    region: "India",
-    publishedAt: "2026-10-09",
-  },
-  {
     id: "cs-187",
     company: "Pebble",
     title: "Pebble: The Kickstarter Darling Crushed by the Apple Watch",
@@ -2555,24 +2573,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Crowdfunding",
       "Wearables",
       "Failure",
-      "Consumer"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-190",
-    company: "Segway",
-    title: "Segway: The Multi-Million-Dollar Vehicle That Was Supposed to Replace the Car",
-    category: "Failure",
-    description: "How Dean Kamen hyped 'Ginger' as bigger than the personal computer, before shipping a $5,000 sidewalk obstacle with no consumer identity.",
-    logo: "🛴",
-    outcome: "Sold fewer than 30,000 units in its first six years (projected 500,000 in year one), becoming an iconic lesson in product-market fit.",
-    year: 2001,
-    tags: [
-      "Hardware",
-      "Failure",
-      "Mobility",
-      "Product-Market Fit",
       "Consumer"
     ],
     publishedAt: "2026-10-09",
@@ -2592,6 +2592,40 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Mobile",
       "Failure",
       "UX"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-perplexity-answer-26",
+    company: "Perplexity",
+    title: "Perplexity and the Bet That Search Should Answer, Not List",
+    category: "Strategy",
+    description: "Perplexity attacked the most defended business in tech — Google search — not by building a better list of links, but by refusing to list links at all. Its bet: people want answers, not results.",
+    logo: "🔍",
+    outcome: "Established the 'answer engine' as a real category and forced the entire search industry to respond, while inheriting the hardest unsolved problem in AI search — a sustainable relationship with the publishers whose content it summarizes.",
+    year: 2026,
+    tags: [
+      "AI",
+      "Search",
+      "Business Model"
+    ],
+    publishedAt: "2026-12-01",
+  },
+  {
+    id: "cs-190",
+    company: "Segway",
+    title: "Segway: The Multi-Million-Dollar Vehicle That Was Supposed to Replace the Car",
+    category: "Failure",
+    description: "How Dean Kamen hyped 'Ginger' as bigger than the personal computer, before shipping a $5,000 sidewalk obstacle with no consumer identity.",
+    logo: "🛴",
+    outcome: "Sold fewer than 30,000 units in its first six years (projected 500,000 in year one), becoming an iconic lesson in product-market fit.",
+    year: 2001,
+    tags: [
+      "Hardware",
+      "Failure",
+      "Mobility",
+      "Product-Market Fit",
+      "Consumer"
     ],
     publishedAt: "2026-10-09",
   },
@@ -2630,6 +2664,55 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "FMCG"
     ],
     publishedAt: "2026-06-27T15:00:00+00:00",
+  },
+  {
+    id: "cs-revolut-superapp-26",
+    company: "Revolut",
+    title: "Revolut and the Super-App Sprint — Breadth as a Growth Strategy",
+    category: "Strategy",
+    description: "Most Western fintechs stayed focused; Revolut did the opposite, cramming banking, FX, crypto, stocks, and travel into one app and expanding across borders at breakneck speed. The super-app bet that failed in the West — except it mostly worked.",
+    logo: "💳",
+    outcome: "Grew into one of the world's most valuable fintechs by stacking product after product onto a single app, reaching profitability and a UK banking license after years — proving a Western super-app can work with relentless execution.",
+    year: 2026,
+    tags: [
+      "Fintech",
+      "Super App",
+      "Growth",
+      "Banking"
+    ],
+    publishedAt: "2026-12-01",
+  },
+  {
+    id: "cs-2",
+    company: "Slack",
+    title: "Slack's Pivot from Gaming to Messaging",
+    category: "Product",
+    description: "Slack started as an internal tool built while making a game called Glitch. When the game failed, the team pivoted to the tool — and changed workplace communication forever.",
+    logo: "💬",
+    outcome: "Acquired by Salesforce for $27.7B in 2021.",
+    year: 2013,
+    tags: [
+      "pivot",
+      "B2B",
+      "SaaS"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-13",
+    company: "Twitter",
+    title: "Twitter's 'Suggested Users' Retention Fix",
+    category: "Growth",
+    description: "Twitter discovered users who followed 30+ people retained far better. They redesigned onboarding around a 'suggested users' list — retention jumped overnight.",
+    logo: "🐦",
+    outcome: "Monthly active users grew from 30M to 100M in one year.",
+    year: 2009,
+    tags: [
+      "onboarding",
+      "retention",
+      "aha moment"
+    ],
+    publishedAt: "2026-05-18",
   },
   {
     id: "cs-61",
@@ -2677,22 +2760,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "video",
       "simplicity",
       "enterprise"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-13",
-    company: "Twitter",
-    title: "Twitter's 'Suggested Users' Retention Fix",
-    category: "Growth",
-    description: "Twitter discovered users who followed 30+ people retained far better. They redesigned onboarding around a 'suggested users' list — retention jumped overnight.",
-    logo: "🐦",
-    outcome: "Monthly active users grew from 30M to 100M in one year.",
-    year: 2009,
-    tags: [
-      "onboarding",
-      "retention",
-      "aha moment"
     ],
     publishedAt: "2026-05-18",
   },
@@ -3094,20 +3161,38 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
-    id: "cs-163",
-    company: "Toast",
-    title: "Toast: The Vertical SaaS Monopoly in the Restaurant Kitchen",
-    category: "Strategy",
-    description: "How Aman Narang and Steve Fredette replaced legacy restaurant POS terminals with Android tablets, capturing hardware, software, and payment processing.",
-    logo: "🍞",
-    outcome: "Powering over 100,000 restaurant locations and processing more than $120 billion in annualized gross payment volume.",
+    id: "cs-165",
+    company: "Webflow",
+    title: "Webflow: Generating Semantic Code from Visual Manipulation",
+    category: "Product",
+    description: "How Vlad Magdalin rejected drag-and-drop template site builders to build a professional visual development platform that maps directly to the CSS box model.",
+    logo: "🎨",
+    outcome: "Valued at $4B, powering millions of professional websites and pioneering the 'visual development' industry.",
+    year: 2013,
+    tags: [
+      "No-Code",
+      "Web Design",
+      "Developer Tools",
+      "Product",
+      "PLG"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-186",
+    company: "Turntable.fm",
+    title: "Turntable.fm: The Synchronous Virtual DJ Room That Music Royalties Killed",
+    category: "Failure",
+    description: "How Billy Chasen captured Silicon Valley with virtual DJ avatars and real-time voting, before music licensing fees destroyed the business.",
+    logo: "🎧",
+    outcome: "Attracted millions of music fans and venture backing from Union Square Ventures, before shutting down under crushing copyright costs.",
     year: 2011,
     tags: [
-      "Vertical SaaS",
-      "Fintech",
-      "Hardware",
-      "Hospitality",
-      "B2B"
+      "Music",
+      "Social",
+      "Failure",
+      "Copyright",
+      "Consumer"
     ],
     publishedAt: "2026-10-09",
   },
@@ -3193,6 +3278,43 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Postgres",
       "PLG"
     ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-163",
+    company: "Toast",
+    title: "Toast: The Vertical SaaS Monopoly in the Restaurant Kitchen",
+    category: "Strategy",
+    description: "How Aman Narang and Steve Fredette replaced legacy restaurant POS terminals with Android tablets, capturing hardware, software, and payment processing.",
+    logo: "🍞",
+    outcome: "Powering over 100,000 restaurant locations and processing more than $120 billion in annualized gross payment volume.",
+    year: 2011,
+    tags: [
+      "Vertical SaaS",
+      "Fintech",
+      "Hardware",
+      "Hospitality",
+      "B2B"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-168",
+    company: "Urban Company",
+    title: "Urban Company: The Full-Stack Standardization of Home Services",
+    category: "Product",
+    description: "How Abhiraj Bhal rejected the Craigslist lead-gen model to build standardized training, fixed pricing, and vertical integration for home services.",
+    logo: "🔧",
+    outcome: "Serving over 10 million households across India and the UAE, becoming India's undisputed home services category leader.",
+    year: 2014,
+    tags: [
+      "Marketplace",
+      "India",
+      "Operations",
+      "Full-Stack",
+      "Consumer"
+    ],
+    region: "India",
     publishedAt: "2026-10-09",
   },
   {
@@ -3301,42 +3423,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
-    id: "cs-165",
-    company: "Webflow",
-    title: "Webflow: Generating Semantic Code from Visual Manipulation",
-    category: "Product",
-    description: "How Vlad Magdalin rejected drag-and-drop template site builders to build a professional visual development platform that maps directly to the CSS box model.",
-    logo: "🎨",
-    outcome: "Valued at $4B, powering millions of professional websites and pioneering the 'visual development' industry.",
-    year: 2013,
-    tags: [
-      "No-Code",
-      "Web Design",
-      "Developer Tools",
-      "Product",
-      "PLG"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-186",
-    company: "Turntable.fm",
-    title: "Turntable.fm: The Synchronous Virtual DJ Room That Music Royalties Killed",
-    category: "Failure",
-    description: "How Billy Chasen captured Silicon Valley with virtual DJ avatars and real-time voting, before music licensing fees destroyed the business.",
-    logo: "🎧",
-    outcome: "Attracted millions of music fans and venture backing from Union Square Ventures, before shutting down under crushing copyright costs.",
-    year: 2011,
-    tags: [
-      "Music",
-      "Social",
-      "Failure",
-      "Copyright",
-      "Consumer"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
     id: "cs-uber-2011-843",
     company: "Uber",
     title: "Uber's Seattle Cold Start: Hacking the Driver Supply Curve in 2011",
@@ -3350,25 +3436,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Growth",
       "Operations"
     ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-168",
-    company: "Urban Company",
-    title: "Urban Company: The Full-Stack Standardization of Home Services",
-    category: "Product",
-    description: "How Abhiraj Bhal rejected the Craigslist lead-gen model to build standardized training, fixed pricing, and vertical integration for home services.",
-    logo: "🔧",
-    outcome: "Serving over 10 million households across India and the UAE, becoming India's undisputed home services category leader.",
-    year: 2014,
-    tags: [
-      "Marketplace",
-      "India",
-      "Operations",
-      "Full-Stack",
-      "Consumer"
-    ],
-    region: "India",
     publishedAt: "2026-10-09",
   },
   {
