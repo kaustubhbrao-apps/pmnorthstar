@@ -9,7 +9,7 @@ export const INDIA_CASE_STUDY_COUNT = 32;
 export const BOOK_COUNT = 30;
 export const PLAYLIST_COUNT = 21;
 export const TOPIC_COUNT = 19;
-export const COMPARISON_COUNT = 70;
+export const COMPARISON_COUNT = 71;
 export const AI_DECODED_COUNT = 41;
 export const DRILL_COUNT = 59;
 export const ANSWER_COUNT = 83;
@@ -18,4 +18,4 @@ export const ANSWER_COUNT = 83;
 // client components can read the date without importing the ~830 KB dataset.
 // Both come from the same computed value in this script, so they cannot drift.
 export const CASE_STUDIES_LAST_UPDATED = "2026-12-01";
-export const COMPARISONS_LAST_UPDATED = "2026-12-03";
+export const COMPARISONS_LAST_UPDATED = "2026-12-04";
