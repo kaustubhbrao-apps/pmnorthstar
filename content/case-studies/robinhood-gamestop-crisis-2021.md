@@ -3,6 +3,7 @@ id: cs-3c4e5f6a
 slug: robinhood-gamestop-crisis-2021
 company: Robinhood
 title: The GameStop Short Squeeze and How Robinhood Survived a Liquidity Nightmare
+metaTitle: "Robinhood & the GameStop Short Squeeze Crisis"
 category: Strategic
 description: In January 2021, unprecedented retail trading in meme stocks forced Robinhood to halt buying, sparking mass outrage. The company scrambled to raise emergency capital to meet massive clearinghouse deposit requirements.
 outcome: Robinhood raised $3.4 billion in emergency funds over days, survived the crisis, and IPO'd later in 2021 — but the halt inflicted lasting brand damage and a $70M FINRA fine.

@@ -3,6 +3,7 @@ id: cs-nokia-wp-11
 slug: nokia-windows-phone-bet-2011
 company: Nokia
 title: The Burning Platform - Why Nokia's Exclusive Windows Phone Bet Doomed a Giant
+metaTitle: "Nokia's Windows Phone Bet: Why It Doomed a Giant"
 category: Strategy
 description: Faced with plummeting market share in the smartphone era, Nokia CEO Stephen Elop drafted the infamous "Burning Platform" memo. Rather than adopting Android, Nokia made an exclusive, high-stakes alliance with Microsoft's Windows Phone OS.
 outcome: The strategy failed catastrophically. Nokia's phone division was sold to Microsoft for $7.2 billion in 2013 and later written off entirely, ending Nokia's consumer hardware dominance.

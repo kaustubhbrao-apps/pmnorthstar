@@ -3,6 +3,7 @@ id: cs-meta-vr-21
 slug: meta-vr-pivot-2021
 company: Meta
 title: The Metaverse Gamble - Mark Zuckerberg's $50 Billion Pivot to Reality Labs
+metaTitle: "Meta's $50B Metaverse Pivot to Reality Labs"
 category: Strategic
 description: Facing a decline in core app engagement and existential threats from Apple's privacy changes, Facebook rebranded to Meta in 2021, committing tens of billions of dollars to build a VR/AR "Metaverse."
 outcome: The sci-fi "metaverse" never materialized and Reality Labs lost tens of billions, but Meta's subsidized Quest headsets won the standalone VR market — buying it a hardware foothold off its rivals' platforms.

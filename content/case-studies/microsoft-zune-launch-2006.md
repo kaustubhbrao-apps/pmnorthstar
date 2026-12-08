@@ -3,6 +3,7 @@ id: cs-zune-06
 slug: microsoft-zune-launch-2006
 company: Microsoft
 title: Chasing the iPod - Why the Microsoft Zune Arrived Five Years Too Late
+metaTitle: "Microsoft Zune: Chasing the iPod, Five Years Late"
 category: Strategy
 description: Microsoft launched the Zune portable media player in 2006 to combat Apple's absolute dominance with the iPod. Despite decent hardware and innovative social features, it failed to break Apple's ecosystem lock-in.
 outcome: The Zune captured only single-digit market share and was discontinued in 2011, though its Metro-style UI went on to shape Windows Phone.

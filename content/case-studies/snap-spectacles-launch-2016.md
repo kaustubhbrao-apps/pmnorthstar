@@ -3,6 +3,7 @@ id: cs-snap16-5561
 slug: snap-spectacles-launch-2016
 company: Snap Inc.
 title: "The Hype Machine: The Brilliant Marketing and Flawed Execution of Snap Spectacles"
+metaTitle: "Snap Spectacles: Great Marketing, Fatal Execution"
 category: Product
 description: Snap launched its first hardware product via mysterious yellow vending machines, creating unprecedented hype. However, poor supply chain management and mismatched product-market fit led to hundreds of thousands of unsold units.
 outcome: Snap absorbed a roughly $40M write-off on unsold Spectacles — an expensive lesson in mistaking hype for durable demand — but kept investing in the glasses form factor.

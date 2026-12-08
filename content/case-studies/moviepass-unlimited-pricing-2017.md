@@ -3,6 +3,7 @@ id: cs-moviepass-17
 slug: moviepass-unlimited-pricing-2017
 company: MoviePass
 title: The $9.95 Mirage - How MoviePass Subsidized the Cinema Industry Into Bankruptcy
+metaTitle: "MoviePass: How $9.95 Unlimited Broke the Model"
 category: Business
 description: In 2017, MoviePass dropped its subscription price to an unsustainable $9.95 per month for one movie ticket every day. The goal was to build a massive subscriber base and force theaters into revenue-sharing agreements.
 outcome: The company burned through hundreds of millions as heavy usage outpaced revenue, collapsing into bankruptcy in 2019.

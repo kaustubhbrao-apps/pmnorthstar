@@ -3,6 +3,7 @@ id: cs-tk17-8891
 slug: tiktok-musically-licensing-2017
 company: ByteDance (TikTok)
 title: "The $1 Billion Lip-Sync: How ByteDance Bought Musical.ly and Conquered the World"
+metaTitle: "TikTok & Musical.ly: ByteDance's $1B Acquisition Bet"
 category: Strategy
 description: In 2017, ByteDance faced a critical decision to penetrate the US market or remain a Chinese tech giant. Their $1 billion acquisition of Musical.ly became the ultimate trojan horse for global dominance.
 outcome: The acquisition gave ByteDance a US audience to pair with its recommendation engine, and the merged TikTok grew into one of the largest social platforms in the world.

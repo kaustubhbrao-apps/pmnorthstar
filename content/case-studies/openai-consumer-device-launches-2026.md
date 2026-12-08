@@ -3,6 +3,7 @@ id: cs-openai-dev-26
 slug: openai-consumer-device-launches-2026
 company: OpenAI
 title: The Omnipresent Assistant - The Strategic Logic of an Agent-First Wearable
+metaTitle: "OpenAI's Agent-First Wearable: The Strategic Logic"
 category: Strategic
 description: An AI lab building its own agent-first wearable aims to free its assistant from the constraints of iOS and Android app stores. This examines the strategic logic — and the steep risks — of bypassing the smartphone.
 outcome: A high-risk bet to escape the mobile-OS sandbox by owning the hardware touchpoint — weighed against the graveyard of earlier AI hardware.
