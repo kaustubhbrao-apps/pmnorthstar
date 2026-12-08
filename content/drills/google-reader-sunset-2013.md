@@ -508,6 +508,4 @@ data export tools, and actively partnering with competitors to absorb the user b
 is the absolute only way to retain the long-term trust of your most influential users. 
 In enterprise software, that trust is your entire moat.
 
-**Related reading:**
-- [The Hidden Costs of Deprecation](/topics/product-lifecycle)
-- [How to Sun-set Products Without Burning Users](/topics/user-trust)
+**Related reading:** [Comeback Stories](/topics/comeback-stories) · [Great Pivots](/topics/great-pivots)

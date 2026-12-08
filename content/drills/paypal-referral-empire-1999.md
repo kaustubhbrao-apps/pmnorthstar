@@ -154,4 +154,4 @@ When organized crime almost destroyed the company with credit card fraud, Max Le
 
 In 2002, shortly after their IPO, eBay surrendered and bought PayPal for $1.5 billion. PayPal became the default payment engine of the internet, and its alumni fundamentally shaped the next two decades of Silicon Valley.
 
-**Related reading:** [The Cost of a Moat](/topics/growth-and-moats)
+**Related reading:** [The Cost of a Moat](/topics/network-effects-moats)

@@ -422,4 +422,4 @@ When you pay $200M for exclusive rights to a creator, you cannot claim you are m
 
 The winning strategy for platforms facing content crises is **systemic transparency**. Ad-hoc moderation always fails. You must build clear, publicly accessible rules and productize the friction (e.g., content advisories) rather than relying on manual episode takedowns. Furthermore, you must understand your actual moats—users stay for the UX and the algorithms, not because of industry politics.
 
-**Related reading:** [Platform vs. Publisher: The 2020s tech dilemma](/topics/platform-vs-publisher)
+**Related reading:** [Subscription Businesses](/topics/subscription-businesses) · [Network Effects & Moats](/topics/network-effects-moats)

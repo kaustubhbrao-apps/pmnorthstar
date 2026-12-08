@@ -498,4 +498,4 @@ Founders in highly regulated, capital-intensive industries must understand a pro
 
 The deeper principle: You cannot "growth-hack" systemic financial infrastructure. When faced with a true existential liquidity crisis, protecting the firm's survival often requires making agonizing, lose-lose decisions that permanently damage your brand and betray your core users. How you communicate those decisions—whether with transparency, deflection, or deception—dictates whether your company survives the decade, dies in a weekend, or lands you in a federal courtroom.
 
-**Related reading:** [Financial Infrastructure and Systemic Risk](/topics/fintech-infrastructure)
+**Related reading:** [Financial Infrastructure and Systemic Risk](/topics/payments-fintech-infrastructure)

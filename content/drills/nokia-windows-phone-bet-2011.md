@@ -217,4 +217,4 @@ Microsoft subsequently failed to revive the platform, eventually writing off the
 
 The decision to choose a distant third-place ecosystem over an open standard with immense momentum is now studied in business schools as one of the most disastrous strategic errors in modern corporate history.
 
-**Related reading:** [Platform Monopolies and the App Gap](/topics/platform-monopolies)
+**Related reading:** [Platform Monopolies and the App Gap](/topics/network-effects-moats)

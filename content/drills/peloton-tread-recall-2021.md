@@ -186,4 +186,4 @@ Within a year, Foley stepped down as CEO, massive layoffs occurred, and the comp
 
 The case study is now taught as a textbook example of how not to handle a product safety crisis: fighting a regulator over child safety to protect short-term PR guarantees the destruction of long-term enterprise value.
 
-**Related reading:** [Brand Equity in Crisis](/topics/crisis-management)
+**Related reading:** [Brand Equity in Crisis](/topics/d2c-brands)

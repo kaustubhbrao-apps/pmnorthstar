@@ -356,4 +356,4 @@ Worse, internal data (leaked later) showed that retention was abysmal. Less than
 
 In October 2017, Snap was forced to publicly disclose a $39.9 million write-down for excess inventory and cancellation charges. Hundreds of thousands of Spectacles sat fully assembled in warehouses, unsold. The disaster deeply shook investor confidence shortly after Snap's IPO and served as a brutal lesson for software companies trying to navigate the unforgiving physics of hardware inventory.
 
-**Related reading:** [Hardware is Hard: Managing Inventory vs Hype](/topics/hardware-supply-chain)
+**Related reading:** [Hardware is Hard: Managing Inventory vs Hype](/topics/hardware-bets)

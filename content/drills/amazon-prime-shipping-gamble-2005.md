@@ -202,4 +202,4 @@ Crucially, he restricted the Prime guarantee to items Amazon could actually fulf
 
 Despite Wall Street's initial horror and the massive upfront losses, Prime locked in hundreds of millions of households, fundamentally altering retail history.
 
-**Read the full case study →** [Amazon Prime's Shipping Gamble](/case-study/amazon-prime-shipping-gamble)
+**Read the full case study →** [Amazon Prime's Shipping Gamble](/case-study/amazon-prime-shipping-gamble-2005)
