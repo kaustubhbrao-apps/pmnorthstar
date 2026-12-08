@@ -387,6 +387,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#2563EB",
   },
   {
+    slug: "what-is-an-ai-hallucination",
+    question: "What is an AI hallucination?",
+    shortAnswer: "An AI hallucination is output from a language model that is fluent and confident but factually wrong or unsupported by any source. It happens because models predict plausible text rather than look up truth, so it can be reduced and managed but not fully eliminated.",
+    category: "AI",
+    accentColor: "#7C3AED",
+    publishedAt: "2026-12-08",
+  },
+  {
     slug: "what-is-an-mvp",
     question: "What is an MVP (minimum viable product)?",
     shortAnswer: "An MVP is the smallest thing that generates a real learning about whether people want what you're building. Viable means it delivers actual value to someone, not that it's technically functional — which is why a manual, unscalable process often makes a better MVP than a thin version of the full product.",
