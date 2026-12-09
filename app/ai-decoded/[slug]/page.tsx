@@ -67,6 +67,7 @@ export default function AIDecodedArticlePage({ params }: { params: { slug: strin
         <div className="story-grid">
           <article className="read-wrap">
             <div className="flex flex-wrap items-center gap-3">
+              {fm.series === "Moves" && <Pill className="pill-moves">Moves</Pill>}
               <Pill>AI Decoded · {fm.category}</Pill>
               <span className="progress">
                 {article.readTime} min · {fmtDate(fm.publishedAt)}

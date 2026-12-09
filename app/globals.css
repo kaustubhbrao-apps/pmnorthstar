@@ -477,6 +477,15 @@ html { transition: none; }
 .pill::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--brand-primary); flex-shrink: 0; }
 .pill.light { border-color: rgba(255, 255, 255, 0.55); color: #FFFFFF; }
 .pill.light::before { background: #FFFFFF; }
+/* "Moves" lane — strategic reads on real product moves. A solid burnt-orange
+   badge (white type) so the lane reads as its own thing across the AI Decoded
+   index tiles and article headers. */
+.pill.pill-moves { background: #C2410C; border-color: #C2410C; color: #FFFFFF; text-transform: uppercase; letter-spacing: 0.05em; }
+.pill.pill-moves::before { background: #FFFFFF; }
+.chip.chip-moves { border-color: #C2410C; color: #C2410C; }
+.chip.chip-moves:hover { background: rgba(194, 65, 12, 0.08); }
+.chip.chip-moves.active { background: #C2410C; border-color: #C2410C; color: #FFFFFF; }
+.chip.chip-moves.active .chip-count { color: #FFFFFF; opacity: 0.8; }
 .datechip {
   display: inline-block;
   background: var(--surface-bg);

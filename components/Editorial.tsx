@@ -103,6 +103,7 @@ interface TileProps {
   chip?: ReactNode;
   glyph?: string;
   pill?: ReactNode;
+  pillClassName?: string;
   title?: ReactNode;
   dek?: ReactNode;
   size?: "s" | "m" | "l" | "xl" | "2xl";
@@ -121,7 +122,7 @@ interface TileProps {
   children?: ReactNode;
 }
 
-export function Tile({ tint, minH, chip, glyph, pill, title, dek, size, bare, img, imgMode = "cover", brand, className = "", style, children }: TileProps) {
+export function Tile({ tint, minH, chip, glyph, pill, pillClassName, title, dek, size, bare, img, imgMode = "cover", brand, className = "", style, children }: TileProps) {
   const merged: CSSProperties = {
     ...(minH ? { minHeight: minH } : {}),
     ...(bare ? { paddingTop: 16 } : {}),
@@ -137,7 +138,7 @@ export function Tile({ tint, minH, chip, glyph, pill, title, dek, size, bare, im
           <Arrow glyph={glyph} />
         </div>
       )}
-      {pill && <Pill light={isDarkTint(tint)}>{pill}</Pill>}
+      {pill && <Pill light={isDarkTint(tint)} className={pillClassName}>{pill}</Pill>}
       {title && <h3>{title}</h3>}
       {dek && <p className="dek">{dek}</p>}
       {children}
