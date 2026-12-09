@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Nunito_Sans, JetBrains_Mono, Archivo, Newsreader } from "next/font/google";
-import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { AnalyticsWrapper } from "@/components/AnalyticsWrapper";
 import {
   CASE_STUDY_COUNT,
   BOOK_COUNT,
@@ -198,7 +198,7 @@ export default function RootLayout({
           <NotificationToaster />
         </UserStateProvider>
         <ConsentBanner />
-        <Analytics />
+        <AnalyticsWrapper />
         <SpeedInsights />
       </body>
     </html>
