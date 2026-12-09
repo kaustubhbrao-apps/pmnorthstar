@@ -164,7 +164,7 @@ export function buildLlmsIndex(now: Date = new Date()): string {
   out += `- [Complete knowledge base](${SITE}/llms-full.txt): Every case study, comparison, topic and AI article as raw text in one file.\n\n`;
 
   out += `## Sections\n\n`;
-  out += `- [Case studies](${SITE}/#casestudies) (${caseStudies.length}): Long-form deep dives on real product decisions at Apple, Airbnb, Spotify, Figma, Zerodha, CRED, Razorpay and others. Each runs through company context, the core problem, the decision, execution, results, ripple effects and lessons. URLs are \`${SITE}/case-study/{slug}\`; the full list is in the sitemap.\n`;
+  out += `- [Case studies](${SITE}/#casestudies) (${caseStudies.length}): Long-form deep dives on real product decisions at Apple, Airbnb, Spotify, Figma, Zerodha, CRED, Razorpay and others. Each runs through company context, the core problem, the decision, execution, results, ripple effects and lessons. URLs are \`${SITE}/case-study/{slug}\`; every case study is enumerated with its summary under "Case studies" below.\n`;
   out += `- [Answers](${SITE}/answers) (${answers.length}): Direct answers to specific product questions — each opens with a self-contained definition, then covers where the idea breaks down, and links to case studies that show it in practice.\n`;
   out += `- [Topics](${SITE}/topics) (${topics.length}): Case studies grouped by the pattern they demonstrate, for readers who want the shape of a decision across several companies rather than one.\n`;
   out += `- [Compare](${SITE}/compare) (${comparisons.length}): Two companies in the same market that made opposite bets, broken down side by side on model, positioning, execution and outcome, each ending in a verdict.\n`;
@@ -174,6 +174,14 @@ export function buildLlmsIndex(now: Date = new Date()): string {
   out += `- [Original research](${SITE}/reports/startup-website-audit-2026): We audited ${YC_STUDY.audited} recent Y Combinator startup homepages against 35 technical checks on ${YC_STUDY.ranAt}. Median score ${YC_STUDY.median}/100. Every company named and ranked, plus per-check pass rates, score distribution and full method — original data available nowhere else.\n`;
   out += `- [CheckIt](${SITE}/checkit): A free tool that audits any public URL across SEO, performance, accessibility and trust, and returns a scored report.\n`;
   out += `- [India](${SITE}/india): Case studies on Indian companies — Zerodha, CRED, Razorpay, Zomato, Flipkart and others.\n\n`;
+
+  if (caseStudies.length) {
+    out += `## Case studies\n\n`;
+    caseStudies.forEach((cs) => {
+      out += `- [${cs.data.title}](${SITE}/case-study/${cs.data.slug ?? cs.slug}): ${cs.data.description ?? ""}\n`;
+    });
+    out += `\n`;
+  }
 
   if (topics.length) {
     out += `## Topic collections\n\n`;
