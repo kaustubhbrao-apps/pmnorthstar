@@ -1531,6 +1531,41 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-is-a-pr-faq",
+    question: "What is a PR/FAQ document?",
+    shortAnswer: "A PR/FAQ is a short document, popularized by Amazon, that describes a product as if it were already launched: a one-page press release written for the customer, followed by an FAQ that answers the hard questions about customers, economics and risks. Writing it first forces clarity before anyone builds anything.",
+    bodyHtml: "<h2>The idea: work backwards</h2>\n<p>The PR/FAQ is part of Amazon&#39;s &quot;working backwards&quot; approach, described in more detail in the book <em>Working Backwards</em> by former Amazon executives Colin Bryar and Bill Carr. You start from the customer experience you want and write the launch announcement first. If the announcement isn&#39;t compelling, the product probably isn&#39;t. For how this played out in practice, see the <a href=\"/case-study/amazon-working-backwards\">Amazon working backwards case study</a>.</p>\n<h2>The structure</h2>\n<p><strong>The press release.</strong> One page, written for a customer rather than an executive: a headline and subheading, a summary of the problem and the solution, a quote from the company, a customer quote, and how to get started. Plain language, no jargon.</p>\n<p><strong>The FAQ.</strong> Split into customer questions (what does it cost, how does it work, what if it fails) and internal questions (what is the market, what are the economics, what are the risks, what would make us stop). The FAQ is where weak ideas show their cracks.</p>\n<h2>What makes a good one</h2>\n<ul>\n<li>It names a specific customer and a specific problem, not a category.</li>\n<li>The benefit is stated in the customer&#39;s terms, not the feature list.</li>\n<li>The FAQ includes the question you hope nobody asks.</li>\n<li>It is revised repeatedly after feedback rather than written once.</li>\n</ul>\n<h2>Common mistakes</h2>\n<ul>\n<li>Writing marketing copy instead of testing the idea.</li>\n<li>Hiding the hard questions in a dense appendix.</li>\n<li>Treating it as a gate to pass instead of a thinking tool.</li>\n<li>Producing it after the decision is made, which turns it into justification.</li>\n</ul>\n<h2>How it fits with other tools</h2>\n<p>A PR/FAQ comes before a <a href=\"/answers/what-is-a-prd\">PRD</a> and sits alongside discovery work like an <a href=\"/answers/what-is-an-opportunity-solution-tree\">opportunity solution tree</a>. Use it to decide whether to build; use the PRD to specify what you build.</p>\n",
+    category: "Process",
+    metaTitle: "What Is a PR/FAQ? Amazon's Working Backwards Doc Explained",
+    metaDescription: "A PR/FAQ is a press release plus FAQ written before building. Learn its structure, what makes a good one, and common mistakes PMs make.",
+    keywords: [
+      "PR/FAQ",
+      "working backwards",
+      "Amazon PR FAQ template",
+      "product narrative"
+    ],
+    accentColor: "#F3123C",
+    relatedCaseStudyIds: [
+      "cs-21"
+    ],
+    updatedAt: "2026-12-09",
+    publishedAt: "2026-12-09",
+    faqs: [
+      {
+        question: "How long should a PR/FAQ be?",
+        answer: "The press release is typically about one page, and the FAQ is a few pages. The constraint is the point: if you can't state the customer benefit briefly and plainly, the idea probably isn't clear enough yet."
+      },
+      {
+        question: "Is a PR/FAQ the same as a PRD?",
+        answer: "No. A PRD specifies what to build and how it should behave. A PR/FAQ argues whether the product is worth building at all, from the customer's point of view, and is written earlier."
+      },
+      {
+        question: "Do you need to be Amazon to use one?",
+        answer: "No. The format works for any team that wants to test an idea in writing before committing engineering time. Smaller teams often use a lighter version, with a short press release and ten honest questions."
+      }
+    ],
+  },
+  {
     slug: "what-is-a-prd",
     question: "What is a PRD and what goes in one?",
     shortAnswer: "A product requirements document states the problem, who has it, what success looks like, and what's in and out of scope. Its purpose is alignment before building, not documentation after. A PRD nobody argues with in review is usually too vague to be useful.",

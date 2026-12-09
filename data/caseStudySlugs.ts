@@ -213,6 +213,7 @@ export const SLUG_MAP: Record<string, string> = {
   "cs-183": "warby-parker-home-try-on",
   "cs-ww-2017-901": "wework-hypergrowth-2017",
   "cs-195": "yik-yak-hyperlocal-anonymity-spiral",
+  "cs-zillow-offers-26": "zillow-offers-shutdown-2021",
   "cs-zoom-2018-842": "zoom-friction-obsession-2018",
 };
 

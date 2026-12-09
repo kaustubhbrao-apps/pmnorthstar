@@ -309,6 +309,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#059669",
   },
   {
+    slug: "what-is-a-pr-faq",
+    question: "What is a PR/FAQ document?",
+    shortAnswer: "A PR/FAQ is a short document, popularized by Amazon, that describes a product as if it were already launched: a one-page press release written for the customer, followed by an FAQ that answers the hard questions about customers, economics and risks. Writing it first forces clarity before anyone builds anything.",
+    category: "Process",
+    accentColor: "#F3123C",
+    publishedAt: "2026-12-09",
+  },
+  {
     slug: "what-is-a-prd",
     question: "What is a PRD and what goes in one?",
     shortAnswer: "A product requirements document states the problem, who has it, what success looks like, and what's in and out of scope. Its purpose is alignment before building, not documentation after. A PRD nobody argues with in review is usually too vague to be useful.",

@@ -3523,6 +3523,23 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
+    id: "cs-zillow-offers-26",
+    company: "Zillow",
+    title: "Zillow Offers: When a Pricing Model Became a Balance-Sheet Bet",
+    category: "Strategy",
+    description: "Zillow turned its home-valuation expertise into a business that bought homes with its own money. In November 2021 it announced it would wind the business down, after forecasting errors turned into large inventory write-downs.",
+    logo: "🏠",
+    outcome: "Zillow Offers was wound down, with a $304.4M Q3 2021 inventory write-down and a roughly 25% workforce reduction.",
+    year: 2021,
+    tags: [
+      "iBuying",
+      "pricing-models",
+      "risk",
+      "failure"
+    ],
+    publishedAt: "2026-12-09",
+  },
+  {
     id: "cs-zoom-2018-842",
     company: "Zoom",
     title: "Zoom's Friction Obsession: How Millisecond Optimization Won the Video Wars",
