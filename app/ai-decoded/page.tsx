@@ -15,7 +15,11 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://pmnorthstar.in";
 // after UTC midnight, so this window is a fallback, not the mechanism.
 // Kept at 6h rather than 24h so a missed cron run (or an unset
 // CRON_SECRET) delays a publish by hours, not a full day.
-export const revalidate = 21600;
+// Now 24h (was 6h; notes above describe the old value). Each window
+// re-renders the page on a serverless function, which counts against
+// Vercel Active CPU, and /api/cron/revalidate already publishes scheduled
+// content daily. A missed cron run now delays a publish by up to a day.
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: "AI Decoded — Practical AI for Product People",

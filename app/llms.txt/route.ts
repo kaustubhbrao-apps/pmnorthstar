@@ -6,7 +6,11 @@ import { buildLlmsIndex } from "@/lib/llms";
 // either, so the index AI crawlers read drifted behind the live site every
 // time a scheduled piece went live. As a route it regenerates on the same
 // 6h window as the content itself and cannot fall out of step.
-export const revalidate = 21600;
+// Now 24h (was 6h; notes above describe the old value). Each window
+// re-renders the page on a serverless function, which counts against
+// Vercel Active CPU, and /api/cron/revalidate already publishes scheduled
+// content daily. A missed cron run now delays a publish by up to a day.
+export const revalidate = 86400;
 
 export async function GET() {
   return new Response(buildLlmsIndex(), {

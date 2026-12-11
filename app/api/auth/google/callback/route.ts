@@ -9,6 +9,7 @@
 // Google sign-in without losing their data.
 
 import { NextRequest, NextResponse } from "next/server";
+import { AUTH_HINT_COOKIE, AUTH_HINT_COOKIE_OPTIONS } from "@/lib/auth-hint";
 import { cookies } from "next/headers";
 import { prisma } from "@/lib/prisma";
 import { signToken, setTokenCookie } from "@/lib/auth";
@@ -241,6 +242,7 @@ export async function GET(req: NextRequest) {
       maxAge: 60 * 60 * 24 * 7,
       path: "/",
     });
+    response.cookies.set(AUTH_HINT_COOKIE, "1", AUTH_HINT_COOKIE_OPTIONS);
 
     return response;
   } catch (err) {

@@ -11,7 +11,11 @@ import { photoFor } from "@/data/cardImages";
 
 // 6h. Scheduled content normally goes live via /api/cron/revalidate just
 // after UTC midnight, so this window is a fallback, not the mechanism.
-export const revalidate = 21600;
+// Now 24h (was 6h; notes above describe the old value). Each window
+// re-renders the page on a serverless function, which counts against
+// Vercel Active CPU, and /api/cron/revalidate already publishes scheduled
+// content daily. A missed cron run now delays a publish by up to a day.
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   description:
