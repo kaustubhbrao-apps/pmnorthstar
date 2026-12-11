@@ -4,7 +4,7 @@
 // importing the massive JSON objects for the full content.
 // Regenerated via scripts/sync-content.ts.
 
-export const CASE_STUDY_COUNT = 211;
+export const CASE_STUDY_COUNT = 212;
 export const INDIA_CASE_STUDY_COUNT = 32;
 export const BOOK_COUNT = 30;
 export const PLAYLIST_COUNT = 21;
@@ -12,10 +12,10 @@ export const TOPIC_COUNT = 19;
 export const COMPARISON_COUNT = 75;
 export const AI_DECODED_COUNT = 54;
 export const DRILL_COUNT = 59;
-export const ANSWER_COUNT = 85;
+export const ANSWER_COUNT = 86;
 
 // Mirror of CASE_STUDIES_LAST_UPDATED in data/caseStudies.ts, emitted here so
 // client components can read the date without importing the ~830 KB dataset.
 // Both come from the same computed value in this script, so they cannot drift.
-export const CASE_STUDIES_LAST_UPDATED = "2026-12-09";
+export const CASE_STUDIES_LAST_UPDATED = "2026-12-11";
 export const COMPARISONS_LAST_UPDATED = "2026-12-08";

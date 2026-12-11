@@ -281,6 +281,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#2563EB",
   },
   {
+    slug: "what-is-a-data-flywheel",
+    question: "What is a data flywheel?",
+    shortAnswer: "A data flywheel is a loop where usage generates data, the data improves the product, and the better product attracts more usage. It only compounds if the data is proprietary, the improvement is real to users, and the loop closes quickly.",
+    category: "Strategy",
+    accentColor: "#0F766E",
+    publishedAt: "2026-12-11",
+  },
+  {
     slug: "what-is-a-growth-loop",
     question: "What is a growth loop and how is it different from a funnel?",
     shortAnswer: "A funnel is linear — traffic enters at the top and some fraction converts, so more growth requires more input. A growth loop is circular: the output of one cycle becomes the input to the next, so each cohort of users produces the next one. Loops compound and funnels do not, which is why loop-driven companies keep growing when they stop spending.",
