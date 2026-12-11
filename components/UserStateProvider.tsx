@@ -22,6 +22,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
+import { AUTH_HINT_MIGRATED_KEY, hasAuthHint } from "@/lib/auth-hint";
 
 export interface AuthUser {
   id: string;
@@ -96,6 +97,28 @@ export function UserStateProvider({ children }: { children: ReactNode }) {
       setListsReady(false);
 
       let nextUser: AuthUser | null = null;
+
+      // Signed-out visitors (almost all traffic) carry no auth hint, so skip
+      // the server round trip entirely. Each skipped call is one serverless
+      // invocation saved per page view. Browsers that haven't had a check
+      // since the hint was introduced get exactly one, which sets the hint
+      // for anyone already signed in. See lib/auth-hint.ts.
+      let migrated = false;
+      try {
+        migrated = window.localStorage.getItem(AUTH_HINT_MIGRATED_KEY) === "1";
+      } catch {
+        migrated = false;
+      }
+      if (migrated && !hasAuthHint()) {
+        if (cancelled) return;
+        setUser(null);
+        setLoading(false);
+        setSavedIds(EMPTY_SET);
+        setLikedIds(EMPTY_SET);
+        setListsReady(true);
+        return;
+      }
+
       try {
         const res = await fetch("/api/auth/me", {
           credentials: "include",
@@ -107,6 +130,11 @@ export function UserStateProvider({ children }: { children: ReactNode }) {
         }
       } catch {
         nextUser = null;
+      }
+      try {
+        window.localStorage.setItem(AUTH_HINT_MIGRATED_KEY, "1");
+      } catch {
+        // Private mode or storage blocked: we simply keep checking.
       }
 
       if (cancelled) return;

@@ -2,6 +2,7 @@ import { cookies } from "next/headers";
 import { prisma } from "@/lib/prisma";
 import bcrypt from "bcryptjs";
 import { SignJWT, jwtVerify } from "jose";
+import { AUTH_HINT_COOKIE, AUTH_HINT_COOKIE_OPTIONS } from "@/lib/auth-hint";
 
 const SECRET = new TextEncoder().encode(
   process.env.JWT_SECRET ?? "fallback_dev_secret_change_in_prod"
@@ -78,6 +79,7 @@ export async function setTokenCookie(token: string) {
     maxAge: 60 * 60 * 24 * 7,
     path: "/",
   });
+  cookieStore.set(AUTH_HINT_COOKIE, "1", AUTH_HINT_COOKIE_OPTIONS);
 }
 
 export async function clearTokenCookie() {
@@ -89,4 +91,5 @@ export async function clearTokenCookie() {
     maxAge: 0,
     path: "/",
   });
+  cookieStore.set(AUTH_HINT_COOKIE, "", { ...AUTH_HINT_COOKIE_OPTIONS, maxAge: 0 });
 }

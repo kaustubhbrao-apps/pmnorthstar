@@ -14,7 +14,11 @@ import { DrillGrid, type DrillCard } from "./DrillGrid";
 // 6h, matching the rest of the scheduled-publishing surfaces. The 60s
 // window that used to live here only served a play counter that read from
 // SimulateAttempt — a table the analytics notes flag as junk — so both went.
-export const revalidate = 21600;
+// Now 24h (was 6h; notes above describe the old value). Each window
+// re-renders the page on a serverless function, which counts against
+// Vercel Active CPU, and /api/cron/revalidate already publishes scheduled
+// content daily. A missed cron run now delays a publish by up to a day.
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: "SimulateIt — PM Case Simulations",
