@@ -24,6 +24,8 @@
 | Email | **Resend** | installed, not actively used |
 | Analytics | **@vercel/analytics** + **@vercel/speed-insights** | watch per-route Real Experience Score |
 
+**Row level security:** every table in `public` must have RLS enabled. The site reads and writes only through Prisma as the table owner, which RLS does not restrict, while RLS with no policies shuts Supabase's public REST/GraphQL API out of the table. After creating a table (`prisma db push` or a migration), run `alter table public.<name> enable row level security;` in the Supabase SQL Editor, or re-run `prisma/migrations/20261212090000_enable_rls_public_tables/migration.sql`.
+
 **Dev auth bypass:** when `NODE_ENV === "development"`, auth is mocked so the app runs even if Supabase is paused. Dev also shows all future-dated content.
 
 **`middleware.ts`** exists at root — handles auth/session checks at the edge for protected routes. Read it before touching auth or adding protected pages.
