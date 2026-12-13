@@ -518,6 +518,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#26A69A",
   },
   {
+    slug: "what-is-net-revenue-retention",
+    question: "What is net revenue retention (NRR)?",
+    shortAnswer: "Net revenue retention is the share of recurring revenue you keep from an existing group of customers over a period, usually a year, after adding expansion and subtracting downgrades and churn. Above 100% means your existing customers alone grow revenue, even before you sign anyone new.",
+    category: "Metrics",
+    accentColor: "#059669",
+    publishedAt: "2026-12-13",
+  },
+  {
     slug: "what-is-network-effects",
     question: "What are network effects?",
     shortAnswer: "A network effect exists when a product becomes more valuable to each user as more people use it. It's the strongest form of defensibility because the advantage grows with scale, but many claimed network effects are actually local, weak, or just economies of scale wearing a better name.",

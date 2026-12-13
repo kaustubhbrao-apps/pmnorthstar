@@ -2573,6 +2573,42 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-is-net-revenue-retention",
+    question: "What is net revenue retention (NRR)?",
+    shortAnswer: "Net revenue retention is the share of recurring revenue you keep from an existing group of customers over a period, usually a year, after adding expansion and subtracting downgrades and churn. Above 100% means your existing customers alone grow revenue, even before you sign anyone new.",
+    bodyHtml: "<h2>The formula</h2>\n<p>Take a group of customers at the start of a period, usually twelve months. Measure the recurring revenue they generated then. Twelve months later, measure what that same group generates now, ignoring any customers who joined in between.</p>\n<p>NRR = (starting recurring revenue + expansion − contraction − churn) ÷ starting recurring revenue</p>\n<p>If a group paid $100,000 a year ago, added $30,000 through upgrades and extra seats, lost $5,000 to downgrades and $10,000 to customers who left, its NRR is 115%. That group grew revenue by 15% with no new customers at all.</p>\n<h2>Why it matters so much</h2>\n<p>NRR captures something few other metrics do: whether customers find more value in the product over time. A company with NRR above 100% grows even if new sales stall, because the existing base keeps expanding. That is why investors watch it closely and why companies with very high NRR tend to earn premium valuations.</p>\n<p>Usage-based products show the effect most clearly. Snowflake reported a net revenue retention rate of 178% as of January 31, 2022, meaning its existing customers were spending far more than a year earlier as they ran more workloads on the platform. See the <a href=\"/case-study/snowflake-separation-storage-compute\">Snowflake case study</a> for how that model works, and <a href=\"/answers/how-to-price-a-product\">how to price a product</a> for the pricing side.</p>\n<h2>What moves it</h2>\n<p>Three levers drive NRR, and product teams own most of them:</p>\n<ul>\n<li><strong>Expansion.</strong> Seats, usage or higher tiers that grow naturally as the customer gets more value. Slack spread from one team to whole companies this way. Read the <a href=\"/case-study/slack-gaming-pivot\">Slack case study</a>.</li>\n<li><strong>Contraction.</strong> Downgrades often signal customers using only part of what they pay for. Packaging that matches real usage reduces it.</li>\n<li><strong>Churn.</strong> Customers who leave entirely. Strong onboarding and fast time to value matter most here, as covered in <a href=\"/answers/activation-vs-retention\">activation vs retention</a>.</li>\n</ul>\n<h2>Common pitfalls</h2>\n<p>NRR can hide problems. A few large accounts expanding sharply can mask many small accounts quietly churning, so look at gross retention alongside it, and split both by segment. Price increases can lift NRR without any gain in value, which tends to show up later as churn. And because each company defines the metric slightly differently, comparing published figures across companies needs care.</p>\n<h2>How to use it as a PM</h2>\n<p>Track NRR by cohort and by segment, not only as one company-wide number. Pair it with <a href=\"/answers/what-is-churn-rate\">churn rate</a> and <a href=\"/answers/what-is-cohort-analysis\">cohort analysis</a> to see where revenue grows and where it leaks. When planning features, ask which lever each one pulls: does it help customers expand, stop them from downgrading, or keep them from leaving? If the answer is none, it probably will not move the number that matters most for a recurring-revenue business.</p>\n",
+    category: "Metrics",
+    metaTitle: "What Is Net Revenue Retention (NRR)? Formula, Benchmarks and Pitfalls",
+    metaDescription: "Net revenue retention measures how much recurring revenue existing customers keep and add over time. The formula, what a good NRR looks like, and how PMs can move it.",
+    keywords: [
+      "what is net revenue retention",
+      "NRR formula",
+      "net dollar retention",
+      "good net revenue retention SaaS"
+    ],
+    accentColor: "#059669",
+    relatedCaseStudyIds: [
+      "cs-150",
+      "cs-2"
+    ],
+    updatedAt: "2026-12-13",
+    publishedAt: "2026-12-13",
+    faqs: [
+      {
+        question: "What is the difference between net and gross revenue retention?",
+        answer: "Gross revenue retention counts only what you lose to churn and downgrades, so it can never exceed 100%. Net revenue retention also adds expansion from upgrades, extra seats and higher usage, so it can go above 100%. Gross shows how leaky the bucket is. Net shows whether existing customers are growing."
+      },
+      {
+        question: "What is a good net revenue retention rate?",
+        answer: "It depends heavily on the customer segment. Products sold to large enterprises with usage or seat expansion often aim well above 100%, while products for small businesses, which churn more, can be healthy below that. The most useful comparison is against companies selling to the same kind of customer at a similar price."
+      },
+      {
+        question: "Is net revenue retention the same as net dollar retention?",
+        answer: "Yes, in practice. Companies use net revenue retention, net dollar retention and dollar-based net expansion rate for the same idea, though each company defines its own exact calculation. Always read the definition before comparing two companies' figures."
+      }
+    ],
+  },
+  {
     slug: "what-is-network-effects",
     question: "What are network effects?",
     shortAnswer: "A network effect exists when a product becomes more valuable to each user as more people use it. It's the strongest form of defensibility because the advantage grows with scale, but many claimed network effects are actually local, weak, or just economies of scale wearing a better name.",
