@@ -14,8 +14,8 @@ accentColor: "#7C3AED"
 relatedCaseStudyIds:
   - "cs-72"
   - "cs-166"
-publishedAt: "2026-12-13"
-updatedAt: "2026-12-13"
+publishedAt: "2026-12-14"
+updatedAt: "2026-12-14"
 faqs:
   - question: "How long should an A/B test run?"
     answer: >-

@@ -49,7 +49,7 @@ faqs:
       about $3.68 billion. Intuit told Reuters, as reported by TechCrunch,
       that the sale lets it focus more on AI tools for small businesses and
       that it plans to use the proceeds for share buybacks.
-publishedAt: '2026-12-13'
+publishedAt: '2026-12-14'
 ---
 
 **Mailchimp proved that a product built for tiny businesses, priced for them and grown by giving it away, could become worth billions without a single outside investor. Its later sale at a steep loss shows that the same buyers who made it can also cap what it is worth inside someone else's strategy.**
