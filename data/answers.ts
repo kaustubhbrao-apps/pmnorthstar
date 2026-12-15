@@ -1458,6 +1458,43 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-is-a-go-to-market-strategy",
+    question: "What is a go-to-market strategy?",
+    shortAnswer: "A go-to-market (GTM) strategy is the plan for how a product reaches its first customers and then scales: who you sell to, what you promise them, how you reach them, and how you charge. It connects the product to revenue, and it should be decided deliberately rather than inherited by default.",
+    bodyHtml: "<h2>What a GTM strategy has to answer</h2>\n<p>Strip away the frameworks and a go-to-market strategy answers five questions:</p>\n<ol>\n<li><strong>Who is the customer?</strong> Not a market size, but a specific segment you can name and reach.</li>\n<li><strong>What problem and promise?</strong> The reason they would switch from what they do today, in their words.</li>\n<li><strong>How do they find and evaluate you?</strong> The channels and the path from awareness to trying the product.</li>\n<li><strong>How do you charge?</strong> Pricing model, packaging and what the first purchase looks like.</li>\n<li><strong>How do you deliver and support?</strong> Onboarding, success and the cost of serving them.</li>\n</ol>\n<p>If any one of these is vague, the others tend to be wrong too, because they constrain each other. A self-serve price point cannot support a field sales team, and an enterprise buyer will not wire a credit card.</p>\n<h2>The common motions</h2>\n<p>Most strategies sit somewhere on a spectrum between a few familiar motions:</p>\n<ul>\n<li><strong>Sales-led:</strong> reps find and close accounts. Fits high contract values and complex purchases.</li>\n<li><strong>Product-led:</strong> the product itself drives trial, adoption and expansion. See <a href=\"/answers/what-is-product-led-growth\">what is product-led growth</a>. <a href=\"/case-study/atlassian-no-sales-team\">Atlassian</a> is a well-known example of avoiding a traditional sales team for years.</li>\n<li><strong>Developer-led:</strong> adoption starts with the individual implementer and spreads upward, as with <a href=\"/case-study/stripe-developer-first\">Stripe</a>.</li>\n<li><strong>Content and inbound:</strong> attracting buyers through education, as <a href=\"/case-study/hubspot-inbound-marketing\">HubSpot</a> did.</li>\n<li><strong>Partner and channel:</strong> reaching customers through resellers or platforms that already have the relationship.</li>\n</ul>\n<p>These are not exclusive. Many companies start product-led to build usage and add sales for larger accounts. The useful question is which motion fits your price point and buying process today. For the trade-offs, see <a href=\"/answers/bottom-up-vs-top-down-sales\">bottom-up vs top-down sales</a>.</p>\n<h2>Launch versus go-to-market</h2>\n<p>A launch is an event. A GTM strategy is the system that keeps working after it. Treating GTM as a launch checklist (press, landing page, announcement) is how products get an initial spike and then flatten, because nobody decided how the next thousand customers would be found.</p>\n<h2>Common mistakes</h2>\n<ul>\n<li><strong>Targeting everyone.</strong> A broad target defeats focused messaging and channel choice. Pick a beachhead segment first; see <a href=\"/answers/what-is-a-product-wedge\">what is a product wedge</a>.</li>\n<li><strong>Copying a competitor&#39;s motion.</strong> Their motion fits their price, buyer and history, not yours.</li>\n<li><strong>Pricing as an afterthought.</strong> Price determines which motions are economically viable.</li>\n<li><strong>No feedback loop.</strong> Without tracking conversion by stage and channel, you cannot tell whether the strategy is failing or merely early.</li>\n</ul>\n<h2>What a PM should bring</h2>\n<p>The product manager&#39;s most valuable contribution is customer specificity: who exactly has this problem, how urgent it is, and what they do about it now. Everything else in GTM is easier to design once that is sharp, and nearly impossible to fix if it is not.</p>\n",
+    category: "Strategy",
+    metaTitle: "What Is a Go-to-Market Strategy? A Practical Guide for PMs",
+    metaDescription: "A go-to-market strategy defines who you sell to, how you reach them and how you charge. The core components, common motions, and mistakes to avoid.",
+    keywords: [
+      "what is a go-to-market strategy",
+      "GTM strategy",
+      "go-to-market plan",
+      "product launch strategy"
+    ],
+    accentColor: "#0F766E",
+    relatedCaseStudyIds: [
+      "cs-27",
+      "cs-18",
+      "cs-50"
+    ],
+    updatedAt: "2026-12-15",
+    publishedAt: "2026-12-15",
+    faqs: [
+      {
+        question: "What is the difference between a GTM strategy and a marketing plan?",
+        answer: "A marketing plan covers how you create awareness and demand. A GTM strategy is wider: it also decides the target customer, positioning, pricing, sales motion and distribution channels. Marketing is usually one component of GTM, not a synonym for it."
+      },
+      {
+        question: "Who owns the GTM strategy?",
+        answer: "It is cross-functional. Product management typically owns the customer and value-proposition decisions, marketing and sales own execution of reach and conversion, and leadership owns the pricing and resourcing trade-offs. The common failure is each function assuming another one owns it."
+      },
+      {
+        question: "How do you choose between a sales-led and a product-led motion?",
+        answer: "Look at who buys and how much it costs to evaluate. If a single user can try the product alone and see value fast, product-led tends to work. If adoption needs integration, security review or multi-stakeholder buy-in, sales-led is usually required. Many companies layer one on the other as they grow."
+      }
+    ],
+  },
+  {
     slug: "what-is-a-growth-loop",
     question: "What is a growth loop and how is it different from a funnel?",
     shortAnswer: "A funnel is linear — traffic enters at the top and some fraction converts, so more growth requires more input. A growth loop is circular: the output of one cycle becomes the input to the next, so each cohort of users produces the next one. Loops compound and funnels do not, which is why loop-driven companies keep growing when they stop spending.",

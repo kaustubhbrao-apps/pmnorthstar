@@ -297,6 +297,14 @@ export const answersLite: AnswerLite[] = [
     publishedAt: "2026-12-14",
   },
   {
+    slug: "what-is-a-go-to-market-strategy",
+    question: "What is a go-to-market strategy?",
+    shortAnswer: "A go-to-market (GTM) strategy is the plan for how a product reaches its first customers and then scales: who you sell to, what you promise them, how you reach them, and how you charge. It connects the product to revenue, and it should be decided deliberately rather than inherited by default.",
+    category: "Strategy",
+    accentColor: "#0F766E",
+    publishedAt: "2026-12-15",
+  },
+  {
     slug: "what-is-a-growth-loop",
     question: "What is a growth loop and how is it different from a funnel?",
     shortAnswer: "A funnel is linear — traffic enters at the top and some fraction converts, so more growth requires more input. A growth loop is circular: the output of one cycle becomes the input to the next, so each cohort of users produces the next one. Loops compound and funnels do not, which is why loop-driven companies keep growing when they stop spending.",
