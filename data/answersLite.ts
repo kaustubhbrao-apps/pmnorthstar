@@ -289,6 +289,14 @@ export const answersLite: AnswerLite[] = [
     publishedAt: "2026-12-11",
   },
   {
+    slug: "what-is-a-feature-flag",
+    question: "What is a feature flag?",
+    shortAnswer: "A feature flag is a switch in your code that turns a feature on or off for chosen users without shipping new code. It separates deploying software from releasing it, so teams can roll out gradually, test with real users and turn a broken feature off in seconds.",
+    category: "Execution",
+    accentColor: "#0F9D58",
+    publishedAt: "2026-12-14",
+  },
+  {
     slug: "what-is-a-growth-loop",
     question: "What is a growth loop and how is it different from a funnel?",
     shortAnswer: "A funnel is linear — traffic enters at the top and some fraction converts, so more growth requires more input. A growth loop is circular: the output of one cycle becomes the input to the next, so each cohort of users produces the next one. Loops compound and funnels do not, which is why loop-driven companies keep growing when they stop spending.",
@@ -387,6 +395,14 @@ export const answersLite: AnswerLite[] = [
     shortAnswer: "A viral loop is a cycle where using the product causes existing users to bring new ones, who then repeat the cycle. It's measured by the viral coefficient (K) — new users generated per existing user per cycle. K above 1 compounds; below 1, it usefully lowers acquisition cost but doesn't grow on its own.",
     category: "Growth",
     accentColor: "#0F9D58",
+  },
+  {
+    slug: "what-is-ab-testing",
+    question: "What is A/B testing?",
+    shortAnswer: "A/B testing is a controlled experiment where you randomly split users between the current version of a product (A) and a changed version (B), then compare a chosen metric to see whether the change caused a real difference. It replaces opinion with measured cause and effect.",
+    category: "Metrics",
+    accentColor: "#7C3AED",
+    publishedAt: "2026-12-14",
   },
   {
     slug: "what-is-an-activation-metric",

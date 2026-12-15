@@ -1422,6 +1422,42 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-is-a-feature-flag",
+    question: "What is a feature flag?",
+    shortAnswer: "A feature flag is a switch in your code that turns a feature on or off for chosen users without shipping new code. It separates deploying software from releasing it, so teams can roll out gradually, test with real users and turn a broken feature off in seconds.",
+    bodyHtml: "<h2>How it works</h2>\n<p>Instead of shipping a feature to everyone the moment the code goes live, you wrap it in a condition: if the flag is on for this user, show the new feature, otherwise show the old behavior. The flag&#39;s value lives outside the code, usually in a dashboard or configuration service, so you can change who sees the feature at any time without a new release.</p>\n<p>That one idea, separating deploy from release, changes how teams launch. Engineers can merge unfinished work behind a flag that is off. Product teams can decide the timing of a launch independently of the engineering schedule.</p>\n<h2>What PMs use flags for</h2>\n<ul>\n<li><strong>Gradual rollouts.</strong> Turn a feature on for 1% of users, watch the metrics and error rates, then move to 10%, 50% and 100%. Problems show up while they affect few people.</li>\n<li><strong>Beta and early access.</strong> Turn a feature on for specific customers or internal staff first. See <a href=\"/answers/what-is-a-beta-program\">what is a beta program</a>.</li>\n<li><strong>Experiments.</strong> Flags make it easy to show a variant to a random group and compare results. See <a href=\"/answers/what-is-ab-testing\">what is A/B testing</a>.</li>\n<li><strong>Kill switches.</strong> If a feature misbehaves in production, switch it off in seconds instead of waiting for a fix and a new deploy.</li>\n<li><strong>Plan and permission gating.</strong> Show premium features only to paying plans, or regional features only where they are allowed.</li>\n</ul>\n<h2>Why gradual release matters</h2>\n<p>Releasing a change to everyone at once means any mistake hits everyone at once. The clearest recent example is CrowdStrike&#39;s outage on July 19, 2024. A faulty content update went out to all customers simultaneously and, by Microsoft&#39;s estimate, crashed about 8.5 million Windows devices. In its response, reported by <a href=\"https://www.axios.com/2024/07/24/crowdstrike-global-outage-new-steps-internal-software-updates\">Axios</a>, CrowdStrike committed to more internal testing and to staggering these updates across customers rather than sending them to all at once. Gradual rollout is exactly the habit feature flags make cheap.</p>\n<h2>The hidden cost: flag debt</h2>\n<p>Every flag creates two versions of the product. A handful is manageable. Hundreds of forgotten flags make the code hard to reason about, multiply the combinations that need testing, and can cause surprising bugs when an old flag is switched by mistake. This is a form of <a href=\"/answers/product-technical-debt\">technical debt</a>.</p>\n<p>Good teams treat flags as temporary by default:</p>\n<ul>\n<li><strong>Name an owner and an expiry date</strong> when a flag is created.</li>\n<li><strong>Remove the flag</strong> once a feature reaches 100% and is stable.</li>\n<li><strong>Separate long-lived flags</strong>, such as plan gating or kill switches, from short-lived release flags.</li>\n<li><strong>Review the flag list</strong> regularly, the same way you review the backlog.</li>\n</ul>\n<h2>How to use them as a PM</h2>\n<p>Plan the rollout as part of the spec, not after the code is done. Decide who gets the feature first, which metrics and guardrails you will watch at each stage, and what result would make you pause or switch it off. Tools such as <a href=\"/case-study/posthog-open-source-product-analytics\">PostHog</a> combine flags with analytics, so you can see the effect of each rollout step on the same screen. A launch with a rollout plan and a kill switch is a launch you can afford to get slightly wrong.</p>\n",
+    category: "Execution",
+    metaTitle: "What Is a Feature Flag? How PMs Use Them for Safer Launches",
+    metaDescription: "A feature flag turns a feature on or off for chosen users without a new deploy. How flags enable gradual rollouts, experiments and kill switches, and how to keep them from piling up.",
+    keywords: [
+      "what is a feature flag",
+      "feature flags explained",
+      "feature toggle",
+      "progressive rollout"
+    ],
+    accentColor: "#0F9D58",
+    relatedCaseStudyIds: [
+      "cs-166",
+      "cs-151"
+    ],
+    updatedAt: "2026-12-14",
+    publishedAt: "2026-12-14",
+    faqs: [
+      {
+        question: "What is the difference between a feature flag and an A/B test?",
+        answer: "A feature flag controls who sees a feature. An A/B test is an experiment that randomly splits users and measures the effect on a metric. Many A/B tests are run using feature flags, but a flag can also be used without any experiment, for example to roll out to 10% of users or to turn a feature off."
+      },
+      {
+        question: "Do feature flags slow down a product?",
+        answer: "Each flag check adds a small amount of work, which is usually negligible when flag values are cached. The bigger cost is complexity: every flag creates two paths through the code, and old flags that are never removed make the code harder to understand and test."
+      },
+      {
+        question: "Who should own feature flags, product or engineering?",
+        answer: "Usually both. Engineering owns how flags are built and cleaned up, while product often decides who gets a feature and when it moves to everyone. Many teams give PMs a dashboard to change rollout percentages without touching code, with clear rules about who can switch off what."
+      }
+    ],
+  },
+  {
     slug: "what-is-a-growth-loop",
     question: "What is a growth loop and how is it different from a funnel?",
     shortAnswer: "A funnel is linear — traffic enters at the top and some fraction converts, so more growth requires more input. A growth loop is circular: the output of one cycle becomes the input to the next, so each cohort of users produces the next one. Loops compound and funnels do not, which is why loop-driven companies keep growing when they stop spending.",
@@ -1926,6 +1962,42 @@ export const answers: Answer[] = [
       {
         question: "What's the difference between a viral loop and word of mouth?",
         answer: "A viral loop is built into product usage — sharing is how the product works. Word of mouth is people choosing to recommend you separately. Both are valuable; only the loop can be engineered and measured directly."
+      }
+    ],
+  },
+  {
+    slug: "what-is-ab-testing",
+    question: "What is A/B testing?",
+    shortAnswer: "A/B testing is a controlled experiment where you randomly split users between the current version of a product (A) and a changed version (B), then compare a chosen metric to see whether the change caused a real difference. It replaces opinion with measured cause and effect.",
+    bodyHtml: "<h2>How it works</h2>\n<p>You pick one change, such as a new checkout button, a shorter signup form or a different price page. Users are randomly assigned to see either the current version (the control, A) or the new one (the variant, B). Because the split is random, the two groups are alike in every way except the change. So if the variant&#39;s conversion rate ends up meaningfully higher, the change is the most likely cause.</p>\n<p>That is the whole power of the method. Dashboards show what happened. A randomized experiment shows why.</p>\n<h2>Why it matters</h2>\n<p>Ideas that look obviously good often do nothing, and small ideas sometimes win big. Ron Kohavi and Stefan Thomke wrote in <a href=\"https://exp-platform.com/hbr-the-surprising-power-of-online-experiments/\">Harvard Business Review</a> that at Google and Bing only about 10% to 20% of experiments produce positive results. They also describe a Bing change to how ad headlines were displayed. It sat in the backlog for more than six months as a low priority, then an engineer tested it and found a 12% revenue increase, worth more than $100 million a year in the US alone.</p>\n<p>Teams that test regularly stop arguing about opinions and start learning which of their beliefs are wrong. <a href=\"/case-study/booking-cta-testing\">Booking.com</a> built much of its product culture around this habit.</p>\n<h2>Setting up a good test</h2>\n<ul>\n<li><strong>Write the hypothesis first.</strong> &quot;Showing delivery dates on the product page will raise add-to-cart rate, because uncertainty about timing makes people hesitate.&quot;</li>\n<li><strong>Choose one primary metric.</strong> Pick it before the test starts, ideally one tied to your <a href=\"/answers/what-is-a-north-star-metric\">North Star metric</a> rather than a <a href=\"/answers/vanity-metrics\">vanity metric</a>.</li>\n<li><strong>Add guardrail metrics.</strong> Track things that must not get worse, such as refunds, page speed or unsubscribes.</li>\n<li><strong>Calculate the sample size.</strong> Decide the smallest effect worth detecting, then use a sample size calculator. Smaller effects need far more users.</li>\n<li><strong>Run full weeks.</strong> Behavior differs by day of week, so cover at least one complete cycle.</li>\n</ul>\n<h2>Common mistakes</h2>\n<p><strong>Peeking and stopping early.</strong> Checking results daily and stopping the first time they look significant greatly raises the chance of a false win. Commit to a sample size, or use a method designed for continuous monitoring.</p>\n<p><strong>Testing with too little traffic.</strong> A product with a few hundred users a week cannot reliably detect small changes. In that case, use qualitative research such as <a href=\"/answers/what-is-concept-testing\">concept testing</a> or test only bold changes.</p>\n<p><strong>Testing too many metrics.</strong> If you measure twenty metrics, one will likely look significant by chance. Name the primary metric in advance.</p>\n<p><strong>Ignoring novelty effects.</strong> Users sometimes click a new design simply because it is new. For changes to habits, look at how results hold up over a longer period or by <a href=\"/answers/what-is-cohort-analysis\">cohort</a>.</p>\n<p><strong>Shipping wins that hurt elsewhere.</strong> A pushier upsell can raise revenue this week and raise churn next quarter. Guardrails exist to catch this.</p>\n<h2>When not to A/B test</h2>\n<p>Some decisions cannot be tested well: a brand-new product with no users, a change that affects the whole market at once, or a strategic bet whose payoff takes years. Testing also does not tell you what to build in the first place. It tells you whether a specific change worked. Use discovery and customer conversations to find good ideas, and experiments to check them.</p>\n<h2>How to use it as a PM</h2>\n<p>Treat each test as a question you want answered, not a launch you want approved. Keep a log of hypotheses and results, including the losses, because the losses teach the most about your users. Analytics tools such as <a href=\"/case-study/posthog-open-source-product-analytics\">PostHog</a> now include experimentation, so even small teams can run tests without building their own platform. The goal is not more tests. It is better decisions, made faster, with less guessing.</p>\n",
+    category: "Metrics",
+    metaTitle: "What Is A/B Testing? How It Works, Sample Size and Common Mistakes",
+    metaDescription: "A/B testing randomly splits users between two versions to measure whether a change really moves a metric. How it works, how long to run a test, and the mistakes PMs make.",
+    keywords: [
+      "what is A/B testing",
+      "A/B test explained",
+      "split testing for product managers",
+      "statistical significance A/B test"
+    ],
+    accentColor: "#7C3AED",
+    relatedCaseStudyIds: [
+      "cs-72",
+      "cs-166"
+    ],
+    updatedAt: "2026-12-14",
+    publishedAt: "2026-12-14",
+    faqs: [
+      {
+        question: "How long should an A/B test run?",
+        answer: "Until it reaches the sample size you calculated before starting, and for at least one full weekly cycle so weekday and weekend behavior are both included. Many teams run tests for one to four weeks. Stopping the moment results look significant inflates false positives."
+      },
+      {
+        question: "What is statistical significance in an A/B test?",
+        answer: "It is a check on whether the difference you saw is likely to be real rather than random noise. A common threshold is a p-value below 0.05, meaning that if the change had no effect, a difference this large would show up less than 5% of the time. It does not tell you how big or how valuable the effect is."
+      },
+      {
+        question: "What is the difference between A/B testing and multivariate testing?",
+        answer: "An A/B test compares whole versions, usually one change at a time. A multivariate test changes several elements at once and measures each combination, which can show how elements interact but needs far more traffic to reach a reliable result."
       }
     ],
   },
