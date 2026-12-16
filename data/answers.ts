@@ -1279,6 +1279,47 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-are-switching-costs",
+    question: "What are switching costs in product strategy?",
+    shortAnswer: "Switching costs are everything a customer must give up, redo, or risk to move from your product to a competitor's: data migration, retraining, broken integrations, lost history, and contractual penalties. They are one of the most durable sources of defensibility, but only when customers stay because the product is valuable, not because leaving is painful.",
+    bodyHtml: "<h2>The definition</h2>\n<p>A switching cost is any cost, in money, time, effort, or risk, that a customer bears to leave one product for another. It does not need to be large to matter. Even mild friction changes behavior, because most people switch only when the pain of staying clearly exceeds the pain of moving.</p>\n<h2>The main types</h2>\n<ul>\n<li><strong>Procedural:</strong> learning a new interface, reconfiguring settings, retraining a team.</li>\n<li><strong>Financial:</strong> contract terms, migration projects, paying for two systems during a transition.</li>\n<li><strong>Data:</strong> years of history, documents, or configuration that do not export cleanly.</li>\n<li><strong>Integration:</strong> other tools and workflows that are wired to your product.</li>\n<li><strong>Relational:</strong> habits and team norms. A tool every colleague already uses is hard to leave alone.</li>\n</ul>\n<h2>Building them honestly</h2>\n<p>The durable kind accumulates because the product becomes more valuable with use. A team that has years of searchable conversations, a CRM full of customer history and custom workflows, or a design library other tools depend on is staying because leaving would mean losing something real. Products that spread bottom-up often build this naturally, as in <a href=\"/case-study/slack-gaming-pivot\">Slack</a> and in the integration depth behind <a href=\"/case-study/salesforce-no-software\">Salesforce</a>.</p>\n<p>The fragile kind is artificial: opaque export formats, punitive terms, or deliberately broken interoperability. It can hold customers for a while, but it converts satisfaction into resentment and invites competitors who market &quot;easy migration&quot; as their main feature.</p>\n<h2>Where they fit in strategy</h2>\n<p>Switching costs are most useful as a defense for a product that already wins on merit, a point worth separating from <a href=\"/answers/what-is-network-effects\">network effects</a> and the broader idea of a <a href=\"/answers/what-is-a-moat\">moat</a>. They matter most when a bigger competitor can bundle a passable alternative, because they raise the price of choosing the free option. A frictionless product like <a href=\"/case-study/zoom-frictionless-video\">Zoom</a> shows the other side: low switching costs force you to keep earning customers on quality every day.</p>\n<h2>A PM&#39;s checklist</h2>\n<p>Ask which of the five types your product creates today, whether deeper usage predicts retention, and whether a customer could leave in a day if they wanted to. If the honest answer to the last question is yes, your priority is value, not lock-in.</p>\n",
+    category: "Strategy",
+    metaTitle: "What Are Switching Costs? Types, Examples and Ethics for PMs",
+    metaDescription: "Switching costs explained for product managers: the main types, how products build them honestly, and why trapping customers backfires.",
+    keywords: [
+      "switching costs",
+      "customer lock-in",
+      "product defensibility",
+      "SaaS retention strategy"
+    ],
+    accentColor: "#7C3AED",
+    relatedCaseStudyIds: [
+      "cs-136",
+      "cs-2",
+      "cs-8"
+    ],
+    updatedAt: "2026-12-16",
+    publishedAt: "2026-12-16",
+    faqs: [
+      {
+        question: "Are switching costs the same as a moat?",
+        answer: "No. Switching costs are one source of a moat, alongside network effects, scale, brand, and proprietary data. A product can have high switching costs and still be vulnerable if customers are unhappy and waiting for any viable exit, so they protect revenue only while the product stays good enough."
+      },
+      {
+        question: "What are the main types of switching costs?",
+        answer: "Procedural costs are the time and effort to learn and set up something new. Financial costs include contract penalties and migration spend. Relational costs come from habits, trust, and team familiarity. Data costs arise when history, content, or configuration is hard to export. Integration costs arise when other systems depend on your product."
+      },
+      {
+        question: "Can high switching costs hurt a product?",
+        answer: "Yes. Lock-in that customers resent produces churn the moment a competitor lowers the barrier, plus bad reviews and regulatory attention. The healthier approach is to build switching costs as a by-product of value, such as accumulated workflows and integrations, rather than by making export deliberately hard."
+      },
+      {
+        question: "How do you measure switching costs?",
+        answer: "Directly, it is hard. Indirectly, look at retention among customers with deep usage or many integrations compared with shallow ones, win-back and win-loss interviews, and how many customers evaluate alternatives at renewal. If deeper adoption predicts retention, you are building real switching costs."
+      }
+    ],
+  },
+  {
     slug: "what-does-a-product-manager-actually-do",
     question: "What does a product manager actually do?",
     shortAnswer: "A product manager decides what gets built and why, then makes sure it happens. Day to day that means research, prioritisation, writing, and a lot of alignment across engineering, design and the business. The role has no authority attached — influence comes from judgment and evidence.",

@@ -260,6 +260,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#2563EB",
   },
   {
+    slug: "what-are-switching-costs",
+    question: "What are switching costs in product strategy?",
+    shortAnswer: "Switching costs are everything a customer must give up, redo, or risk to move from your product to a competitor's: data migration, retraining, broken integrations, lost history, and contractual penalties. They are one of the most durable sources of defensibility, but only when customers stay because the product is valuable, not because leaving is painful.",
+    category: "Strategy",
+    accentColor: "#7C3AED",
+    publishedAt: "2026-12-16",
+  },
+  {
     slug: "what-does-a-product-manager-actually-do",
     question: "What does a product manager actually do?",
     shortAnswer: "A product manager decides what gets built and why, then makes sure it happens. Day to day that means research, prioritisation, writing, and a lot of alignment across engineering, design and the business. The role has no authority attached — influence comes from judgment and evidence.",
