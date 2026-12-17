@@ -471,6 +471,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#F3123C",
   },
   {
+    slug: "what-is-cac-payback-period",
+    question: "What is CAC payback period?",
+    shortAnswer: "CAC payback period is the number of months of gross profit from a new customer needed to recover what it cost to acquire them. Shorter is better because it means growth recycles cash quickly. Many SaaS teams treat roughly 12 months as healthy for SMB and longer as tolerable for enterprise, but the right target depends on your retention and funding.",
+    category: "Metrics",
+    accentColor: "#0F766E",
+    publishedAt: "2026-12-17",
+  },
+  {
     slug: "what-is-churn-rate",
     question: "What is churn rate and what counts as good?",
     shortAnswer: "Churn rate is the share of customers or revenue lost in a period. Below roughly 1% monthly is strong for B2B SaaS; consumer subscription churn is routinely 5-8%. But the headline number matters far less than its shape — churn concentrated in month one is an onboarding problem, not a retention one.",

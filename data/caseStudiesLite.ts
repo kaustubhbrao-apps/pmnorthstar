@@ -313,20 +313,38 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-06-08T19:00:00+05:30",
   },
   {
-    id: "cs-19",
-    company: "Clubhouse",
-    title: "Clubhouse's FOMO-Driven Invite Launch",
+    id: "cs-50",
+    company: "Atlassian",
+    title: "Jira: The Configurability Monster that Swallowed the Enterprise",
     category: "Growth",
-    description: "Clubhouse launched invite-only during COVID lockdowns. Elon Musk and Mark Zuckerberg appearing on the platform caused explosive FOMO. The waitlist hit millions overnight.",
-    logo: "🎙️",
-    outcome: "Peaked at $4B valuation. Later declined — a cautionary tale about retention.",
-    year: 2020,
+    description: "How Atlassian built an unkillable SaaS giant not by building the fastest software, but by building the most malleable software—allowing enterprises to codify their bureaucracy into the product itself.",
+    logo: "🟦",
+    outcome: "Atlassian surpassed $100B in market cap, dominating the developer tools market for two decades.",
+    year: 2002,
     tags: [
-      "FOMO",
-      "audio",
-      "invite"
+      "Enterprise",
+      "SaaS",
+      "B2B",
+      "Product",
+      "Strategy"
     ],
-    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-aws-cloud-26",
+    company: "Amazon Web Services",
+    title: "AWS Turned Amazon's Internal Infrastructure Into a Product",
+    category: "Strategy",
+    description: "Amazon built internal services to stop its own teams waiting on infrastructure, then exposed them as pay-as-you-go building blocks for developers. Cloud computing became the most profitable part of the company.",
+    logo: "☁️",
+    outcome: "AWS reported about $128.7B in segment sales for 2025, up 20% year over year.",
+    year: 2006,
+    tags: [
+      "platform",
+      "infrastructure",
+      "developer",
+      "cloud"
+    ],
+    publishedAt: "2026-12-17",
   },
   {
     id: "cs-29",
@@ -343,39 +361,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "launch"
     ],
     publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-30",
-    company: "Canva",
-    title: "Canva's Freemium Design Democracy",
-    category: "Strategy",
-    description: "Canva democratized design by making professional templates free. They targeted non-designers — a segment Adobe completely ignored. The freemium model converted millions to paid.",
-    logo: "🖌️",
-    outcome: "Valued at $26B. 170M+ monthly active users.",
-    year: 2013,
-    tags: [
-      "freemium",
-      "design",
-      "democratization"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-50",
-    company: "Atlassian",
-    title: "Jira: The Configurability Monster that Swallowed the Enterprise",
-    category: "Growth",
-    description: "How Atlassian built an unkillable SaaS giant not by building the fastest software, but by building the most malleable software—allowing enterprises to codify their bureaucracy into the product itself.",
-    logo: "🟦",
-    outcome: "Atlassian surpassed $100B in market cap, dominating the developer tools market for two decades.",
-    year: 2002,
-    tags: [
-      "Enterprise",
-      "SaaS",
-      "B2B",
-      "Product",
-      "Strategy"
-    ],
   },
   {
     id: "cs-51",
@@ -412,38 +397,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-05-18",
   },
   {
-    id: "cs-64",
-    company: "Discord",
-    title: "How Discord Pivoted from Gaming Chat to Community Infrastructure",
-    category: "Strategy",
-    description: "Jason Citron built a chat tool for gamers because Skype and TeamSpeak were terrible. Then a global pandemic, a wave of online communities, and the rise of Web3 turned Discord into the default platform for every internet community that wasn't on Reddit.",
-    logo: "💬",
-    outcome: "$15B valuation. 200M+ monthly active users. Default platform for crypto communities, creator economies, open-source projects, learning groups, and study circles globally.",
-    year: 2015,
-    tags: [
-      "community",
-      "pivot",
-      "platform"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-74",
-    company: "Cloudflare",
-    title: "How Cloudflare Made Security Headers the Default and Won Enterprise",
-    category: "Strategy",
-    description: "Cloudflare shipped strict transport security, content security policy, and HSTS preload as one-click defaults on every site behind the network. The decision saved customers from themselves and turned 'security posture' into a sales tool that competitors couldn't match.",
-    logo: "C",
-    outcome: "Cloudflare grew from a small DDoS-mitigation startup in 2010 to a $30B public company powering ~20% of the global web. Enterprise security questionnaires that used to take weeks now close in days for Cloudflare customers. Security-as-default became the category convention.",
-    year: 2014,
-    tags: [
-      "security",
-      "infrastructure",
-      "trust"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
     id: "cs-81",
     company: "Coinbase",
     title: "How Coinbase Made Regulation Its Competitive Advantage",
@@ -458,22 +411,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "trust"
     ],
     publishedAt: "2026-07-07",
-  },
-  {
-    id: "cs-101",
-    company: "Coca-Cola",
-    title: "The 'Hello Happiness' Phone Booths: Coca-Cola's Empathy Utility",
-    category: "Marketing",
-    description: "How Coca-Cola created custom phone booths in labor camps that accepted bottle caps instead of coins, allowing migrant workers to call home and transforming a product into an emotional utility.",
-    logo: "🥤",
-    outcome: "Over 40,000 calls made in a month, massive brand loyalty, and a masterclass in empathetic marketing.",
-    year: 2014,
-    tags: [
-      "brand",
-      "empathy",
-      "marketing",
-      "hardware"
-    ],
   },
   {
     id: "cs-137",
@@ -491,6 +428,43 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Infrastructure",
       "Tech"
     ],
+  },
+  {
+    id: "cs-149",
+    company: "Datadog",
+    title: "Datadog: Breaking Down the DevOps Data Silos",
+    category: "Strategy",
+    description: "How Olivier Pomel unified infrastructure metrics, APM tracing, and application logs into a single data model, creating the modern cloud observability standard.",
+    logo: "🐕",
+    outcome: "Built a $40B+ enterprise giant with best-in-class 130%+ net revenue retention driven by seamless multi-product expansion.",
+    year: 2010,
+    tags: [
+      "DevOps",
+      "Cloud",
+      "SaaS",
+      "Observability",
+      "B2B"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-170",
+    company: "Delhivery",
+    title: "Delhivery: Algorithmic Geocoding Through India's Unstructured Streets",
+    category: "Product",
+    description: "How Sahil Barua built machine-learning geocoding and automated sortation hubs to solve the chaos of Indian e-commerce delivery and cash-on-delivery.",
+    logo: "📦",
+    outcome: "Listed on the Indian stock exchanges, processing over 2 billion parcels across 18,000+ Indian postal PIN codes.",
+    year: 2011,
+    tags: [
+      "Logistics",
+      "India",
+      "E-Commerce",
+      "Machine Learning",
+      "Operations"
+    ],
+    region: "India",
+    publishedAt: "2026-10-09",
   },
   {
     id: "cs-185",
@@ -545,6 +519,38 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-07-19T15:00:00+00:00",
   },
   {
+    id: "cs-19",
+    company: "Clubhouse",
+    title: "Clubhouse's FOMO-Driven Invite Launch",
+    category: "Growth",
+    description: "Clubhouse launched invite-only during COVID lockdowns. Elon Musk and Mark Zuckerberg appearing on the platform caused explosive FOMO. The waitlist hit millions overnight.",
+    logo: "🎙️",
+    outcome: "Peaked at $4B valuation. Later declined — a cautionary tale about retention.",
+    year: 2020,
+    tags: [
+      "FOMO",
+      "audio",
+      "invite"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-30",
+    company: "Canva",
+    title: "Canva's Freemium Design Democracy",
+    category: "Strategy",
+    description: "Canva democratized design by making professional templates free. They targeted non-designers — a segment Adobe completely ignored. The freemium model converted millions to paid.",
+    logo: "🖌️",
+    outcome: "Valued at $26B. 170M+ monthly active users.",
+    year: 2013,
+    tags: [
+      "freemium",
+      "design",
+      "democratization"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
     id: "cs-37",
     company: "Blackberry",
     title: "BlackBerry's Refusal to Accept the Touchscreen Era",
@@ -592,6 +598,38 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "UX"
     ],
     publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-74",
+    company: "Cloudflare",
+    title: "How Cloudflare Made Security Headers the Default and Won Enterprise",
+    category: "Strategy",
+    description: "Cloudflare shipped strict transport security, content security policy, and HSTS preload as one-click defaults on every site behind the network. The decision saved customers from themselves and turned 'security posture' into a sales tool that competitors couldn't match.",
+    logo: "C",
+    outcome: "Cloudflare grew from a small DDoS-mitigation startup in 2010 to a $30B public company powering ~20% of the global web. Enterprise security questionnaires that used to take weeks now close in days for Cloudflare customers. Security-as-default became the category convention.",
+    year: 2014,
+    tags: [
+      "security",
+      "infrastructure",
+      "trust"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-101",
+    company: "Coca-Cola",
+    title: "The 'Hello Happiness' Phone Booths: Coca-Cola's Empathy Utility",
+    category: "Marketing",
+    description: "How Coca-Cola created custom phone booths in labor camps that accepted bottle caps instead of coins, allowing migrant workers to call home and transforming a product into an emotional utility.",
+    logo: "🥤",
+    outcome: "Over 40,000 calls made in a month, massive brand loyalty, and a masterclass in empathetic marketing.",
+    year: 2014,
+    tags: [
+      "brand",
+      "empathy",
+      "marketing",
+      "hardware"
+    ],
   },
   {
     id: "cs-157",
@@ -802,24 +840,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-06-15T19:00:00+05:30",
   },
   {
-    id: "cs-149",
-    company: "Datadog",
-    title: "Datadog: Breaking Down the DevOps Data Silos",
-    category: "Strategy",
-    description: "How Olivier Pomel unified infrastructure metrics, APM tracing, and application logs into a single data model, creating the modern cloud observability standard.",
-    logo: "🐕",
-    outcome: "Built a $40B+ enterprise giant with best-in-class 130%+ net revenue retention driven by seamless multi-product expansion.",
-    year: 2010,
-    tags: [
-      "DevOps",
-      "Cloud",
-      "SaaS",
-      "Observability",
-      "B2B"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
     id: "cs-177",
     company: "Coursera",
     title: "Coursera: From Free MOOC Utopia to Stackable University Degrees",
@@ -888,25 +908,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-12-01",
   },
   {
-    id: "cs-170",
-    company: "Delhivery",
-    title: "Delhivery: Algorithmic Geocoding Through India's Unstructured Streets",
-    category: "Product",
-    description: "How Sahil Barua built machine-learning geocoding and automated sortation hubs to solve the chaos of Indian e-commerce delivery and cash-on-delivery.",
-    logo: "📦",
-    outcome: "Listed on the Indian stock exchanges, processing over 2 billion parcels across 18,000+ Indian postal PIN codes.",
-    year: 2011,
-    tags: [
-      "Logistics",
-      "India",
-      "E-Commerce",
-      "Machine Learning",
-      "Operations"
-    ],
-    region: "India",
-    publishedAt: "2026-10-09",
-  },
-  {
     id: "cs-digg-v4-3392",
     company: "Digg",
     title: "The Digg v4 Disaster: How to Alienate Your Power Users",
@@ -921,6 +922,38 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Failure"
     ],
     publishedAt: "2026-08-05T15:00:00+00:00",
+  },
+  {
+    id: "cs-6",
+    company: "Figma",
+    title: "Figma's Browser-First Design Revolution",
+    category: "Product",
+    description: "Figma bet on the browser when every design tool was desktop-only. Real-time multiplayer collaboration — like Google Docs for design — created a new category.",
+    logo: "🎨",
+    outcome: "Adobe acquisition attempt at $20B blocked by regulators. 4M+ users.",
+    year: 2016,
+    tags: [
+      "collaboration",
+      "SaaS",
+      "design tools"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-64",
+    company: "Discord",
+    title: "How Discord Pivoted from Gaming Chat to Community Infrastructure",
+    category: "Strategy",
+    description: "Jason Citron built a chat tool for gamers because Skype and TeamSpeak were terrible. Then a global pandemic, a wave of online communities, and the rise of Web3 turned Discord into the default platform for every internet community that wasn't on Reddit.",
+    logo: "💬",
+    outcome: "$15B valuation. 200M+ monthly active users. Default platform for crypto communities, creator economies, open-source projects, learning groups, and study circles globally.",
+    year: 2015,
+    tags: [
+      "community",
+      "pivot",
+      "platform"
+    ],
+    publishedAt: "2026-05-18",
   },
   {
     id: "cs-80",
@@ -972,22 +1005,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Product-Led"
     ],
     publishedAt: "2026-08-09T15:00:00+00:00",
-  },
-  {
-    id: "cs-6",
-    company: "Figma",
-    title: "Figma's Browser-First Design Revolution",
-    category: "Product",
-    description: "Figma bet on the browser when every design tool was desktop-only. Real-time multiplayer collaboration — like Google Docs for design — created a new category.",
-    logo: "🎨",
-    outcome: "Adobe acquisition attempt at $20B blocked by regulators. 4M+ users.",
-    year: 2016,
-    tags: [
-      "collaboration",
-      "SaaS",
-      "design tools"
-    ],
-    publishedAt: "2026-05-18",
   },
   {
     id: "cs-9",
@@ -1230,23 +1247,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-05-18",
   },
   {
-    id: "cs-60",
-    company: "Meesho",
-    title: "How Meesho Built Social Commerce for Bharat",
-    category: "Growth",
-    description: "Meesho turned 14 million Indian women into entrepreneurs running social commerce businesses from their WhatsApp groups. Then pivoted entirely to a zero-commission marketplace and almost broke itself before becoming profitable.",
-    logo: "🛍️",
-    outcome: "$4.9B+ valuation. 14M+ resellers. 175M+ users across 27,000 PIN codes. India's largest social commerce platform — and the first major Indian e-commerce company to become profitable.",
-    year: 2015,
-    tags: [
-      "social-commerce",
-      "rural",
-      "marketplace"
-    ],
-    region: "India",
-    publishedAt: "2026-05-18",
-  },
-  {
     id: "cs-62",
     company: "Groww",
     title: "How Groww Took on Zerodha by Being Slightly Less Hardcore",
@@ -1377,25 +1377,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Marketing",
       "DTC"
     ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-172",
-    company: "Khatabook",
-    title: "Khatabook: Digitizing the Trust-Based Khata for 10M Kiranas",
-    category: "Product",
-    description: "How Ravish Naresh digitized India's ancient informal credit ledger with automated WhatsApp reminders, unlocking the informal merchant economy.",
-    logo: "📒",
-    outcome: "Used by over 10 million micro-merchants across 4,000+ Indian cities, tracking tens of billions in credit transactions.",
-    year: 2018,
-    tags: [
-      "Fintech",
-      "India",
-      "SMB",
-      "Mobile",
-      "Product-Led Growth"
-    ],
-    region: "India",
     publishedAt: "2026-10-09",
   },
   {
@@ -1654,6 +1635,25 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
+    id: "cs-172",
+    company: "Khatabook",
+    title: "Khatabook: Digitizing the Trust-Based Khata for 10M Kiranas",
+    category: "Product",
+    description: "How Ravish Naresh digitized India's ancient informal credit ledger with automated WhatsApp reminders, unlocking the informal merchant economy.",
+    logo: "📒",
+    outcome: "Used by over 10 million micro-merchants across 4,000+ Indian cities, tracking tens of billions in credit transactions.",
+    year: 2018,
+    tags: [
+      "Fintech",
+      "India",
+      "SMB",
+      "Mobile",
+      "Product-Led Growth"
+    ],
+    region: "India",
+    publishedAt: "2026-10-09",
+  },
+  {
     id: "cs-174",
     company: "InMobi",
     title: "InMobi: Building India's First Tech Unicorn Against Google and Apple",
@@ -1829,6 +1829,23 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-09-13T15:00:00+00:00",
   },
   {
+    id: "cs-60",
+    company: "Meesho",
+    title: "How Meesho Built Social Commerce for Bharat",
+    category: "Growth",
+    description: "Meesho turned 14 million Indian women into entrepreneurs running social commerce businesses from their WhatsApp groups. Then pivoted entirely to a zero-commission marketplace and almost broke itself before becoming profitable.",
+    logo: "🛍️",
+    outcome: "$4.9B+ valuation. 14M+ resellers. 175M+ users across 27,000 PIN codes. India's largest social commerce platform — and the first major Indian e-commerce company to become profitable.",
+    year: 2015,
+    tags: [
+      "social-commerce",
+      "rural",
+      "marketplace"
+    ],
+    region: "India",
+    publishedAt: "2026-05-18",
+  },
+  {
     id: "cs-meta-muse-open-source-2026",
     company: "Meta",
     title: "Meta's Muse Spark Open: Open Source as a Weapon",
@@ -1878,20 +1895,52 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
-    id: "cs-2",
-    company: "Slack",
-    title: "Slack's Pivot from Gaming to Messaging",
-    category: "Product",
-    description: "Slack started as an internal tool built while making a game called Glitch. When the game failed, the team pivoted to the tool — and changed workplace communication forever.",
-    logo: "💬",
-    outcome: "Acquired by Salesforce for $27.7B in 2021.",
-    year: 2013,
+    id: "cs-22",
+    company: "Microsoft",
+    title: "Satya Nadella's Cloud-First Cultural Turnaround",
+    category: "Strategy",
+    description: "When Nadella took over in 2014, Microsoft was seen as irrelevant. He killed the 'stack ranking' culture, embraced open source, pivoted to cloud (Azure), and rebuilt the company's identity.",
+    logo: "🪟",
+    outcome: "Market cap grew from $300B to $3T+ under Nadella.",
+    year: 2014,
     tags: [
-      "pivot",
-      "B2B",
-      "SaaS"
+      "culture",
+      "cloud",
+      "turnaround"
     ],
     publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-41",
+    company: "Microsoft",
+    title: "Microsoft Zune: Too Little, Too Late",
+    category: "Failure",
+    description: "Microsoft's Zune was technically superior to the iPod in some ways — better screen, FM radio, sharing. But the iPod had network effects, iTunes, and brand. Zune was discontinued in 2011.",
+    logo: "🎵",
+    outcome: "Total market share never exceeded 10%. Discontinued in 2011.",
+    year: 2006,
+    tags: [
+      "hardware",
+      "network effects",
+      "competition"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-zune-06",
+    company: "Microsoft",
+    title: "Chasing the iPod - Why the Microsoft Zune Arrived Five Years Too Late",
+    category: "Strategy",
+    description: "Microsoft launched the Zune portable media player in 2006 to combat Apple's absolute dominance with the iPod. Despite decent hardware and innovative social features, it failed to break Apple's ecosystem lock-in.",
+    logo: "🎵",
+    outcome: "The Zune captured only single-digit market share and was discontinued in 2011, though its Metro-style UI went on to shape Windows Phone.",
+    year: 2006,
+    tags: [
+      "Hardware",
+      "Music",
+      "Ecosystem"
+    ],
+    publishedAt: "2026-09-23T15:00:00+00:00",
   },
   {
     id: "cs-4",
@@ -1943,6 +1992,22 @@ export const caseStudiesLite: CaseStudyLite[] = [
     ],
   },
   {
+    id: "cs-8f7a2b9d",
+    company: "OmniAI",
+    title: "Surviving the Series A Mid-Pivot in the Age of Agentic AI",
+    category: "Founding-funding",
+    description: "OmniAI realized their copilot product was obsolete just weeks before their Series A pitch. They aggressively pivoted to an autonomous agent-orchestration platform to survive.",
+    logo: "🚀",
+    outcome: "Zeroed out hard-won copilot ARR to pitch an agent-infrastructure vision — betting that when individual agents commoditize, the value moves to orchestration and governance.",
+    year: 2026,
+    tags: [
+      "Pivot",
+      "Agentic AI",
+      "Fundraising"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
     id: "cs-9m0n1p2q",
     company: "PayPal",
     title: "The $20 Bribe and How PayPal Built a Financial Empire on Referrals",
@@ -1987,22 +2052,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "referral",
       "network effects",
       "fintech"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-22",
-    company: "Microsoft",
-    title: "Satya Nadella's Cloud-First Cultural Turnaround",
-    category: "Strategy",
-    description: "When Nadella took over in 2014, Microsoft was seen as irrelevant. He killed the 'stack ranking' culture, embraced open source, pivoted to cloud (Azure), and rebuilt the company's identity.",
-    logo: "🪟",
-    outcome: "Market cap grew from $300B to $3T+ under Nadella.",
-    year: 2014,
-    tags: [
-      "culture",
-      "cloud",
-      "turnaround"
     ],
     publishedAt: "2026-05-18",
   },
@@ -2055,38 +2104,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-05-18",
   },
   {
-    id: "cs-41",
-    company: "Microsoft",
-    title: "Microsoft Zune: Too Little, Too Late",
-    category: "Failure",
-    description: "Microsoft's Zune was technically superior to the iPod in some ways — better screen, FM radio, sharing. But the iPod had network effects, iTunes, and brand. Zune was discontinued in 2011.",
-    logo: "🎵",
-    outcome: "Total market share never exceeded 10%. Discontinued in 2011.",
-    year: 2006,
-    tags: [
-      "hardware",
-      "network effects",
-      "competition"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-zune-06",
-    company: "Microsoft",
-    title: "Chasing the iPod - Why the Microsoft Zune Arrived Five Years Too Late",
-    category: "Strategy",
-    description: "Microsoft launched the Zune portable media player in 2006 to combat Apple's absolute dominance with the iPod. Despite decent hardware and innovative social features, it failed to break Apple's ecosystem lock-in.",
-    logo: "🎵",
-    outcome: "The Zune captured only single-digit market share and was discontinued in 2011, though its Metro-style UI went on to shape Windows Phone.",
-    year: 2006,
-    tags: [
-      "Hardware",
-      "Music",
-      "Ecosystem"
-    ],
-    publishedAt: "2026-09-23T15:00:00+00:00",
-  },
-  {
     id: "cs-44",
     company: "Myspace",
     title: "MySpace Lost to Facebook by Ignoring Developers",
@@ -2100,23 +2117,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "platform",
       "developer"
     ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-52",
-    company: "Razorpay",
-    title: "How Razorpay Pivoted from Payment Gateway to Banking Empire",
-    category: "Strategy",
-    description: "Two IIT Roorkee graduates built India's Stripe in 2014, then made the harder bet: turn a single product into an entire neo-banking infrastructure stack for Indian businesses. Now reverse-flipping back to India for an IPO.",
-    logo: "💸",
-    outcome: "$7.5B valuation. $150B+ annual payment volume. Eight acquisitions integrated into a single platform. Reverse-flipped from Delaware to India in 2025 ahead of IPO prep.",
-    year: 2014,
-    tags: [
-      "fintech",
-      "platform",
-      "B2B"
-    ],
-    region: "India",
     publishedAt: "2026-05-18",
   },
   {
@@ -2149,23 +2149,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "e-commerce",
       "brand",
       "profitability"
-    ],
-    region: "India",
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-67",
-    company: "Ola",
-    title: "How Ola Lost Cabs to Uber and Bet the Company on Electric Two-Wheelers",
-    category: "Strategy",
-    description: "Ola Cabs raised $5B+ to win Indian ride-hailing and slowly lost the urban consumer to Uber. Then Bhavish Aggarwal made the most contrarian pivot in Indian startup history: bet the entire company on building electric scooters in a country that wasn't asking for them.",
-    logo: "🛵",
-    outcome: "Ola Electric became India's #1 electric two-wheeler company within 3 years of launch. 30%+ market share. ₹5,000+ Cr revenue. Listed publicly in August 2024. Ola Cabs is now the smaller business.",
-    year: 2010,
-    tags: [
-      "pivot",
-      "EV",
-      "manufacturing"
     ],
     region: "India",
     publishedAt: "2026-05-18",
@@ -2219,6 +2202,23 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-04T15:00:00+00:00",
   },
   {
+    id: "cs-67",
+    company: "Ola",
+    title: "How Ola Lost Cabs to Uber and Bet the Company on Electric Two-Wheelers",
+    category: "Strategy",
+    description: "Ola Cabs raised $5B+ to win Indian ride-hailing and slowly lost the urban consumer to Uber. Then Bhavish Aggarwal made the most contrarian pivot in Indian startup history: bet the entire company on building electric scooters in a country that wasn't asking for them.",
+    logo: "🛵",
+    outcome: "Ola Electric became India's #1 electric two-wheeler company within 3 years of launch. 30%+ market share. ₹5,000+ Cr revenue. Listed publicly in August 2024. Ola Cabs is now the smaller business.",
+    year: 2010,
+    tags: [
+      "pivot",
+      "EV",
+      "manufacturing"
+    ],
+    region: "India",
+    publishedAt: "2026-05-18",
+  },
+  {
     id: "cs-openai-dev-26",
     company: "OpenAI",
     title: "The Omnipresent Assistant - The Strategic Logic of an Agent-First Wearable",
@@ -2268,22 +2268,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
-    id: "cs-8f7a2b9d",
-    company: "OmniAI",
-    title: "Surviving the Series A Mid-Pivot in the Age of Agentic AI",
-    category: "Founding-funding",
-    description: "OmniAI realized their copilot product was obsolete just weeks before their Series A pitch. They aggressively pivoted to an autonomous agent-orchestration platform to survive.",
-    logo: "🚀",
-    outcome: "Zeroed out hard-won copilot ARR to pitch an agent-infrastructure vision — betting that when individual agents commoditize, the value moves to orchestration and governance.",
-    year: 2026,
-    tags: [
-      "Pivot",
-      "Agentic AI",
-      "Fundraising"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
     id: "cs-25",
     company: "Shopify",
     title: "Shopify's Bet on Merchants Over Consumers",
@@ -2313,6 +2297,23 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "democratization",
       "mobile"
     ],
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-52",
+    company: "Razorpay",
+    title: "How Razorpay Pivoted from Payment Gateway to Banking Empire",
+    category: "Strategy",
+    description: "Two IIT Roorkee graduates built India's Stripe in 2014, then made the harder bet: turn a single product into an entire neo-banking infrastructure stack for Indian businesses. Now reverse-flipping back to India for an IPO.",
+    logo: "💸",
+    outcome: "$7.5B valuation. $150B+ annual payment volume. Eight acquisitions integrated into a single platform. Reverse-flipped from Delaware to India in 2025 ahead of IPO prep.",
+    year: 2014,
+    tags: [
+      "fintech",
+      "platform",
+      "B2B"
+    ],
+    region: "India",
     publishedAt: "2026-05-18",
   },
   {
@@ -2734,6 +2735,38 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-12-01",
   },
   {
+    id: "cs-2",
+    company: "Slack",
+    title: "Slack's Pivot from Gaming to Messaging",
+    category: "Product",
+    description: "Slack started as an internal tool built while making a game called Glitch. When the game failed, the team pivoted to the tool — and changed workplace communication forever.",
+    logo: "💬",
+    outcome: "Acquired by Salesforce for $27.7B in 2021.",
+    year: 2013,
+    tags: [
+      "pivot",
+      "B2B",
+      "SaaS"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-13",
+    company: "Twitter",
+    title: "Twitter's 'Suggested Users' Retention Fix",
+    category: "Growth",
+    description: "Twitter discovered users who followed 30+ people retained far better. They redesigned onboarding around a 'suggested users' list — retention jumped overnight.",
+    logo: "🐦",
+    outcome: "Monthly active users grew from 30M to 100M in one year.",
+    year: 2009,
+    tags: [
+      "onboarding",
+      "retention",
+      "aha moment"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
     id: "cs-61",
     company: "Slice",
     title: "How Slice Pivoted from Credit Cards to Banking — Twice",
@@ -2767,123 +2800,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
-    id: "cs-47",
-    company: "Snapchat",
-    title: "Snapchat's Ephemeral Content Revolution",
-    category: "Product",
-    description: "Snapchat introduced disappearing messages — not because of privacy, but because impermanence made sharing feel less risky. Stories, AR filters, and Discover all flowed from this insight.",
-    logo: "👻",
-    outcome: "400M+ DAU. Pioneered AR filters copied by Instagram and TikTok.",
-    year: 2011,
-    tags: [
-      "ephemeral",
-      "AR",
-      "Gen-Z"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-150",
-    company: "Snowflake",
-    title: "Snowflake: The Architectural Bet on Decoupling Storage and Compute",
-    category: "Product",
-    description: "How three database architects broke Oracle and Amazon Redshift's grip on big data by decoupling storage from compute in the cloud.",
-    logo: "❄️",
-    outcome: "Executed the largest software IPO in history ($33B valuation at listing) and reshaped the modern data stack.",
-    year: 2012,
-    tags: [
-      "Data",
-      "Cloud",
-      "Infrastructure",
-      "Architecture",
-      "B2B"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-193",
-    company: "Solyndra",
-    title: "Solyndra: The $535M Cylindrical Solar Bet That Silicon Crushed",
-    category: "Failure",
-    description: "How Chris Gronet built high-tech cylindrical CIGS solar tubes that made sense when silicon was $400/kg, before Chinese manufacturing crashed silicon to $20/kg.",
-    logo: "☀️",
-    outcome: "Went bankrupt in 2011 after burning a $535M federal loan guarantee and $1B in venture capital, triggering a national political firestorm.",
-    year: 2005,
-    tags: [
-      "Cleantech",
-      "Hardware",
-      "Failure",
-      "Commoditization",
-      "Energy"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-sony75-1122",
-    company: "Sony",
-    title: "The Superiority Trap: Why Sony's Betamax Lost to JVC's VHS",
-    category: "Strategy",
-    description: "Sony's Betamax was technologically superior to JVC's VHS format, but Sony's proprietary control and shorter recording times doomed it. This format war became the definitive lesson in ecosystem building over raw specs.",
-    logo: "🚀",
-    outcome: "Betamax lost the home-video market to VHS despite better specs; Sony absorbed the lesson and applied open-ecosystem thinking decades later to win the Blu-ray format war.",
-    year: 1975,
-    tags: [
-      "Strategy",
-      "Ecosystem",
-      "Hardware"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-spot22-9921",
-    company: "Spotify",
-    title: "The Creator Conundrum: Navigating the Joe Rogan Boycott",
-    category: "Strategic",
-    description: "Spotify's exclusive $200M deal with Joe Rogan faced an existential test when artists pulled their music in protest of podcast content. The platform had to choose between its creator investments and its music legacy.",
-    logo: "🚀",
-    outcome: "Spotify stood by Rogan and added advisory labels — choosing the neutral-platform model to protect its podcast strategy, the path out of label-controlled music margins.",
-    year: 2022,
-    tags: [
-      "Content Moderation",
-      "Strategy",
-      "Media"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-5",
-    company: "Spotify",
-    title: "How Spotify Won the Music Streaming War",
-    category: "Product",
-    description: "Spotify's freemium model, personalization algorithms (Discover Weekly), and creator tools outmaneuvered Apple Music despite launching later.",
-    logo: "🎵",
-    outcome: "600M+ MAU, 240M+ paid subscribers as of 2024.",
-    year: 2008,
-    tags: [
-      "freemium",
-      "personalization",
-      "audio"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-square-reader-26",
-    company: "Square",
-    title: "Square's Card Reader: Turning the Unbankable Small Merchant into a Market",
-    category: "Strategy",
-    description: "Square gave away a tiny card reader and priced on a flat per-swipe fee, making card acceptance simple for sellers that traditional processors ignored. Then it layered software, lending and consumer products on top.",
-    logo: "💳",
-    outcome: "Grew from a card reader for micro-sellers into a public company (now Block) with seller software, financing and the consumer Cash App.",
-    year: 2009,
-    tags: [
-      "fintech",
-      "payments",
-      "small-business",
-      "wedge"
-    ],
-    publishedAt: "2026-12-15",
-  },
-  {
     id: "cs-8",
     company: "Zoom",
     title: "Zoom's Obsession with Frictionless Video",
@@ -2896,22 +2812,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "video",
       "simplicity",
       "enterprise"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-13",
-    company: "Twitter",
-    title: "Twitter's 'Suggested Users' Retention Fix",
-    category: "Growth",
-    description: "Twitter discovered users who followed 30+ people retained far better. They redesigned onboarding around a 'suggested users' list — retention jumped overnight.",
-    logo: "🐦",
-    outcome: "Monthly active users grew from 30M to 100M in one year.",
-    year: 2009,
-    tags: [
-      "onboarding",
-      "retention",
-      "aha moment"
     ],
     publishedAt: "2026-05-18",
   },
@@ -3044,6 +2944,22 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-05-18",
   },
   {
+    id: "cs-47",
+    company: "Snapchat",
+    title: "Snapchat's Ephemeral Content Revolution",
+    category: "Product",
+    description: "Snapchat introduced disappearing messages — not because of privacy, but because impermanence made sharing feel less risky. Stories, AR filters, and Discover all flowed from this insight.",
+    logo: "👻",
+    outcome: "400M+ DAU. Pioneered AR filters copied by Instagram and TikTok.",
+    year: 2011,
+    tags: [
+      "ephemeral",
+      "AR",
+      "Gen-Z"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
     id: "cs-49",
     company: "Whatsapp",
     title: "WhatsApp's No-Ads, No-Games, No-Gimmicks Growth",
@@ -3091,6 +3007,22 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "quick-commerce"
     ],
     region: "India",
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-65",
+    company: "Vercel",
+    title: "How Vercel Won Frontend by Making Deployment Stupidly Easy",
+    category: "Growth",
+    description: "Guillermo Rauch built a deployment tool that took 30 seconds to set up, while AWS took 30 hours. Then he gave away the open-source framework underneath (Next.js) and watched developers carry his platform into every company they joined.",
+    logo: "▲",
+    outcome: "$3.25B valuation. Powers websites for OpenAI, Stripe, Notion, Hashnode, McDonald's, Washington Post, GitHub. Next.js downloads cross 8M+ weekly. Frontend developer experience standard.",
+    year: 2015,
+    tags: [
+      "developer-tools",
+      "open-source",
+      "PLG"
+    ],
     publishedAt: "2026-05-18",
   },
   {
@@ -3193,20 +3125,90 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-05-31T20:00:00+05:30",
   },
   {
-    id: "cs-153",
-    company: "Supabase",
-    title: "Supabase: The Open-Source Anti-Firebase Architecture",
-    category: "Product",
-    description: "How Paul Copplestone and Ant Wilson anchored on Postgres to build the open-source developer alternative to Google Firebase.",
+    id: "cs-145",
+    company: "Zapier",
+    title: "Zapier: The Programmatic SEO Masterclass",
+    category: "Marketing",
+    description: "How Zapier built a $5B automation empire with almost zero paid advertising, leveraging programmatic SEO to capture highly specific, long-tail search intent at scale.",
     logo: "⚡",
-    outcome: "Empowered over 1 million registered developers, hosting millions of cloud databases with a cult-like developer community.",
-    year: 2020,
+    outcome: "Achieved massive profitability and scale entirely through inbound, organic search traffic.",
+    year: 2011,
     tags: [
-      "Open Source",
-      "Database",
+      "SEO",
+      "Marketing",
+      "Growth",
+      "PLG",
+      "Automation"
+    ],
+  },
+  {
+    id: "cs-146",
+    company: "Vanta",
+    title: "Vanta: Inventing the Continuous Compliance Category",
+    category: "Strategy",
+    description: "How Vanta turned SOC 2 compliance—the most boring, painful, and manual process in B2B software—into an automated SaaS category, unlocking enterprise sales for thousands of startups.",
+    logo: "🛡️",
+    outcome: "Reached a $1.6B valuation by automating compliance, effectively becoming a tollbooth for B2B startups wanting to sell to the enterprise.",
+    year: 2017,
+    tags: [
+      "B2B",
+      "Security",
+      "SaaS",
+      "Category Creation",
+      "GTM"
+    ],
+  },
+  {
+    id: "cs-147",
+    company: "Twilio",
+    title: "Twilio's API-as-a-Product Revolution",
+    category: "Strategy",
+    description: "How Jeff Lawson turned telecom plumbing into three lines of code, bypassed enterprise CIOs, and created the developer-led infrastructure playbook.",
+    logo: "📞",
+    outcome: "Scaled to $3.8B in revenue, powering mission-critical messaging and voice for Uber, Airbnb, and WhatsApp.",
+    year: 2008,
+    tags: [
       "Developer",
-      "Postgres",
-      "PLG"
+      "API",
+      "Infrastructure",
+      "PLG",
+      "B2B"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-150",
+    company: "Snowflake",
+    title: "Snowflake: The Architectural Bet on Decoupling Storage and Compute",
+    category: "Product",
+    description: "How three database architects broke Oracle and Amazon Redshift's grip on big data by decoupling storage from compute in the cloud.",
+    logo: "❄️",
+    outcome: "Executed the largest software IPO in history ($33B valuation at listing) and reshaped the modern data stack.",
+    year: 2012,
+    tags: [
+      "Data",
+      "Cloud",
+      "Infrastructure",
+      "Architecture",
+      "B2B"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-160",
+    company: "Wise",
+    title: "Wise: Exposing the Hidden FX Markup with Peer-to-Peer Routing",
+    category: "Strategy",
+    description: "How Kristo Käärmann and Taavet Hinrikus used peer-to-peer currency matching to dismantle the 5% hidden fee racket of international wire transfers.",
+    logo: "🌍",
+    outcome: "Listed on the London Stock Exchange at a £9B valuation, moving over £100 billion across borders annually with radical price transparency.",
+    year: 2011,
+    tags: [
+      "Fintech",
+      "Payments",
+      "Transparency",
+      "Consumer",
+      "Growth"
     ],
     publishedAt: "2026-10-09",
   },
@@ -3225,6 +3227,107 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Hardware",
       "Hospitality",
       "B2B"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-193",
+    company: "Solyndra",
+    title: "Solyndra: The $535M Cylindrical Solar Bet That Silicon Crushed",
+    category: "Failure",
+    description: "How Chris Gronet built high-tech cylindrical CIGS solar tubes that made sense when silicon was $400/kg, before Chinese manufacturing crashed silicon to $20/kg.",
+    logo: "☀️",
+    outcome: "Went bankrupt in 2011 after burning a $535M federal loan guarantee and $1B in venture capital, triggering a national political firestorm.",
+    year: 2005,
+    tags: [
+      "Cleantech",
+      "Hardware",
+      "Failure",
+      "Commoditization",
+      "Energy"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-sony75-1122",
+    company: "Sony",
+    title: "The Superiority Trap: Why Sony's Betamax Lost to JVC's VHS",
+    category: "Strategy",
+    description: "Sony's Betamax was technologically superior to JVC's VHS format, but Sony's proprietary control and shorter recording times doomed it. This format war became the definitive lesson in ecosystem building over raw specs.",
+    logo: "🚀",
+    outcome: "Betamax lost the home-video market to VHS despite better specs; Sony absorbed the lesson and applied open-ecosystem thinking decades later to win the Blu-ray format war.",
+    year: 1975,
+    tags: [
+      "Strategy",
+      "Ecosystem",
+      "Hardware"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-spot22-9921",
+    company: "Spotify",
+    title: "The Creator Conundrum: Navigating the Joe Rogan Boycott",
+    category: "Strategic",
+    description: "Spotify's exclusive $200M deal with Joe Rogan faced an existential test when artists pulled their music in protest of podcast content. The platform had to choose between its creator investments and its music legacy.",
+    logo: "🚀",
+    outcome: "Spotify stood by Rogan and added advisory labels — choosing the neutral-platform model to protect its podcast strategy, the path out of label-controlled music margins.",
+    year: 2022,
+    tags: [
+      "Content Moderation",
+      "Strategy",
+      "Media"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-5",
+    company: "Spotify",
+    title: "How Spotify Won the Music Streaming War",
+    category: "Product",
+    description: "Spotify's freemium model, personalization algorithms (Discover Weekly), and creator tools outmaneuvered Apple Music despite launching later.",
+    logo: "🎵",
+    outcome: "600M+ MAU, 240M+ paid subscribers as of 2024.",
+    year: 2008,
+    tags: [
+      "freemium",
+      "personalization",
+      "audio"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-square-reader-26",
+    company: "Square",
+    title: "Square's Card Reader: Turning the Unbankable Small Merchant into a Market",
+    category: "Strategy",
+    description: "Square gave away a tiny card reader and priced on a flat per-swipe fee, making card acceptance simple for sellers that traditional processors ignored. Then it layered software, lending and consumer products on top.",
+    logo: "💳",
+    outcome: "Grew from a card reader for micro-sellers into a public company (now Block) with seller software, financing and the consumer Cash App.",
+    year: 2009,
+    tags: [
+      "fintech",
+      "payments",
+      "small-business",
+      "wedge"
+    ],
+    publishedAt: "2026-12-15",
+  },
+  {
+    id: "cs-153",
+    company: "Supabase",
+    title: "Supabase: The Open-Source Anti-Firebase Architecture",
+    category: "Product",
+    description: "How Paul Copplestone and Ant Wilson anchored on Postgres to build the open-source developer alternative to Google Firebase.",
+    logo: "⚡",
+    outcome: "Empowered over 1 million registered developers, hosting millions of cloud databases with a cult-like developer community.",
+    year: 2020,
+    tags: [
+      "Open Source",
+      "Database",
+      "Developer",
+      "Postgres",
+      "PLG"
     ],
     publishedAt: "2026-10-09",
   },
@@ -3330,92 +3433,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "M&A",
       "Growth",
       "Social"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-65",
-    company: "Vercel",
-    title: "How Vercel Won Frontend by Making Deployment Stupidly Easy",
-    category: "Growth",
-    description: "Guillermo Rauch built a deployment tool that took 30 seconds to set up, while AWS took 30 hours. Then he gave away the open-source framework underneath (Next.js) and watched developers carry his platform into every company they joined.",
-    logo: "▲",
-    outcome: "$3.25B valuation. Powers websites for OpenAI, Stripe, Notion, Hashnode, McDonald's, Washington Post, GitHub. Next.js downloads cross 8M+ weekly. Frontend developer experience standard.",
-    year: 2015,
-    tags: [
-      "developer-tools",
-      "open-source",
-      "PLG"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-145",
-    company: "Zapier",
-    title: "Zapier: The Programmatic SEO Masterclass",
-    category: "Marketing",
-    description: "How Zapier built a $5B automation empire with almost zero paid advertising, leveraging programmatic SEO to capture highly specific, long-tail search intent at scale.",
-    logo: "⚡",
-    outcome: "Achieved massive profitability and scale entirely through inbound, organic search traffic.",
-    year: 2011,
-    tags: [
-      "SEO",
-      "Marketing",
-      "Growth",
-      "PLG",
-      "Automation"
-    ],
-  },
-  {
-    id: "cs-146",
-    company: "Vanta",
-    title: "Vanta: Inventing the Continuous Compliance Category",
-    category: "Strategy",
-    description: "How Vanta turned SOC 2 compliance—the most boring, painful, and manual process in B2B software—into an automated SaaS category, unlocking enterprise sales for thousands of startups.",
-    logo: "🛡️",
-    outcome: "Reached a $1.6B valuation by automating compliance, effectively becoming a tollbooth for B2B startups wanting to sell to the enterprise.",
-    year: 2017,
-    tags: [
-      "B2B",
-      "Security",
-      "SaaS",
-      "Category Creation",
-      "GTM"
-    ],
-  },
-  {
-    id: "cs-147",
-    company: "Twilio",
-    title: "Twilio's API-as-a-Product Revolution",
-    category: "Strategy",
-    description: "How Jeff Lawson turned telecom plumbing into three lines of code, bypassed enterprise CIOs, and created the developer-led infrastructure playbook.",
-    logo: "📞",
-    outcome: "Scaled to $3.8B in revenue, powering mission-critical messaging and voice for Uber, Airbnb, and WhatsApp.",
-    year: 2008,
-    tags: [
-      "Developer",
-      "API",
-      "Infrastructure",
-      "PLG",
-      "B2B"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-160",
-    company: "Wise",
-    title: "Wise: Exposing the Hidden FX Markup with Peer-to-Peer Routing",
-    category: "Strategy",
-    description: "How Kristo Käärmann and Taavet Hinrikus used peer-to-peer currency matching to dismantle the 5% hidden fee racket of international wire transfers.",
-    logo: "🌍",
-    outcome: "Listed on the London Stock Exchange at a £9B valuation, moving over £100 billion across borders annually with radical price transparency.",
-    year: 2011,
-    tags: [
-      "Fintech",
-      "Payments",
-      "Transparency",
-      "Consumer",
-      "Growth"
     ],
     publishedAt: "2026-10-09",
   },
