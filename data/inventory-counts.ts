@@ -10,7 +10,7 @@ export const BOOK_COUNT = 30;
 export const PLAYLIST_COUNT = 21;
 export const TOPIC_COUNT = 19;
 export const COMPARISON_COUNT = 78;
-export const AI_DECODED_COUNT = 64;
+export const AI_DECODED_COUNT = 66;
 export const DRILL_COUNT = 59;
 export const ANSWER_COUNT = 92;
 
