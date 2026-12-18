@@ -643,6 +643,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#26A69A",
   },
   {
+    slug: "what-is-usage-based-pricing",
+    question: "What is usage-based pricing?",
+    shortAnswer: "Usage-based pricing charges customers in proportion to how much they consume, such as API calls, messages, compute or data stored, instead of a flat per-seat or per-plan fee. It aligns revenue with delivered value and lowers the barrier to starting, but it makes revenue less predictable for both sides.",
+    category: "Pricing",
+    accentColor: "#0EA5E9",
+    publishedAt: "2026-12-18",
+  },
+  {
     slug: "what-is-user-story-mapping",
     question: "What is user story mapping?",
     shortAnswer: "User story mapping arranges work as a two-dimensional map: the horizontal axis is the sequence of steps a user takes to accomplish something, and the vertical axis is depth of implementation within each step. Slicing horizontally across the map produces a release that works end to end, which is the entire point — a flat backlog cannot show you whether a release is usable.",
