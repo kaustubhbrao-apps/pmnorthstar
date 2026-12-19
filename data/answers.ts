@@ -3115,6 +3115,44 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-is-the-hook-model",
+    question: "What is the Hook Model?",
+    shortAnswer: "The Hook Model is a four-step framework from Nir Eyal's book Hooked (2014) describing how products form habits: a trigger prompts an action, the action yields a variable reward, and the user makes an investment that makes the next trigger more likely. It is a lens for habit-forming products, not a guarantee of retention.",
+    bodyHtml: "<h2>The four steps</h2>\n<p>The model comes from Nir Eyal&#39;s 2014 book <em>Hooked</em>, written with Ryan Hoover. It describes a loop:</p>\n<ol>\n<li><strong>Trigger.</strong> The prompt to act. <em>External</em> triggers are things like notifications and emails. <em>Internal</em> triggers are feelings, such as boredom, loneliness or uncertainty, that the user has learned to associate with the product.</li>\n<li><strong>Action.</strong> The simplest behavior done in anticipation of a reward, such as opening the app or scrolling. The easier it is, the more often it happens.</li>\n<li><strong>Variable reward.</strong> The payoff, delivered with some unpredictability. Eyal groups rewards into the tribe (social), the hunt (information or resources) and the self (mastery or completion).</li>\n<li><strong>Investment.</strong> The user adds something that improves the product or raises the cost of leaving: data, content, followers, preferences, a streak. This makes the next trigger more effective.</li>\n</ol>\n<h2>Why it is useful</h2>\n<p>Most retention problems are hard to diagnose when described as &quot;users don&#39;t come back.&quot; The loop breaks that into questions you can test. What brings the user back? How much effort does the first action take? Is the reward worth it, and does it vary enough to stay interesting? What does the user leave behind that makes tomorrow better?</p>\n<p>It also pushes teams to look at <em>internal</em> triggers, the moments in a user&#39;s life when the product is the natural thing to reach for, rather than relying on notification volume.</p>\n<h2>How to apply it</h2>\n<ul>\n<li><strong>Map your current loop</strong> for one core behavior and mark where users drop off.</li>\n<li><strong>Reduce action friction</strong> before adding more triggers. Fewer taps usually beat more reminders.</li>\n<li><strong>Design the investment deliberately.</strong> Saved preferences, content libraries and social ties are what make a product get better with use.</li>\n<li><strong>Measure habit, not visits.</strong> Look at frequency and cohort retention curves rather than total sessions.</li>\n</ul>\n<h2>Where it falls short</h2>\n<p>The model describes engagement mechanics, not value. A product can run the loop perfectly and still leave users worse off, or fail because the core job is not frequent. It also works best with products whose natural usage is frequent; forcing a habit loop onto a rare-use product tends to produce notification spam and uninstalls.</p>\n<p>Treat it as a diagnostic checklist alongside retention data and user research, not as a recipe. For related ideas see <a href=\"/answers/what-is-a-growth-loop\">what a growth loop is</a> and <a href=\"/answers/what-is-a-retention-curve\">how to read a retention curve</a>.</p>\n",
+    category: "Growth",
+    metaTitle: "What Is the Hook Model? Trigger, Action, Reward, Investment",
+    metaDescription: "Nir Eyal's Hook Model explains how products build habits through trigger, action, variable reward and investment. How to use it, and where it falls short.",
+    keywords: [
+      "what is the hook model",
+      "Hooked Nir Eyal",
+      "habit forming products",
+      "variable reward",
+      "user retention framework"
+    ],
+    accentColor: "#7C3AED",
+    relatedCaseStudyIds: [
+      "cs-9",
+      "cs-185",
+      "cs-47"
+    ],
+    updatedAt: "2026-12-19",
+    publishedAt: "2026-12-19",
+    faqs: [
+      {
+        question: "What are the four steps of the Hook Model?",
+        answer: "Trigger, action, variable reward and investment. A trigger (external, like a notification, or internal, like boredom) prompts a simple action. The action delivers a reward whose content varies. The user then puts something into the product, such as data, content or followers, which loads the next trigger."
+      },
+      {
+        question: "Is the Hook Model manipulative?",
+        answer: "It can be used that way, and Eyal has written about the difference between helping people form habits they want and exploiting them. A practical test is whether users would endorse the habit on reflection. Products that fail it tend to attract regulation and churn."
+      },
+      {
+        question: "When does the Hook Model not apply?",
+        answer: "It fits products used frequently by design, such as social apps, messaging and games. It is a poor fit for infrequent, high-consideration purchases like insurance or tax filing, where the right goal is a smooth occasional experience rather than a daily habit."
+      }
+    ],
+  },
+  {
     slug: "what-is-the-innovators-dilemma",
     question: "What is the innovator's dilemma?",
     shortAnswer: "The innovator's dilemma is that well-run companies fail by doing exactly what good management prescribes — listening to their best customers, protecting margins, and investing in proven markets. Those behaviours make disruptive entrants look unattractive right up until they're unbeatable.",

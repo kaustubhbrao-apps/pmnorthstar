@@ -1863,6 +1863,23 @@ export const caseStudiesLite: CaseStudyLite[] = [
     ],
   },
   {
+    id: "cs-meta-threads-23",
+    company: "Meta (Threads)",
+    title: "Threads: Launching a Twitter Rival on Instagram's Graph",
+    category: "Growth",
+    description: "In July 2023 Meta launched Threads, a text-first app tied to Instagram accounts. Sign-up took a few taps and followers carried over, which solved the cold start problem that sinks most social networks.",
+    logo: "🧵",
+    outcome: "Reportedly 100M sign-ups in about five days, then a steep early drop-off, then recovery to roughly 400M monthly users by August 2025.",
+    year: 2023,
+    tags: [
+      "social",
+      "distribution",
+      "cold-start",
+      "network-effects"
+    ],
+    publishedAt: "2026-12-19",
+  },
+  {
     id: "cs-meta-vr-21",
     company: "Meta",
     title: "The Metaverse Gamble - Mark Zuckerberg's $50 Billion Pivot to Reality Labs",
@@ -1895,52 +1912,20 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
-    id: "cs-22",
-    company: "Microsoft",
-    title: "Satya Nadella's Cloud-First Cultural Turnaround",
-    category: "Strategy",
-    description: "When Nadella took over in 2014, Microsoft was seen as irrelevant. He killed the 'stack ranking' culture, embraced open source, pivoted to cloud (Azure), and rebuilt the company's identity.",
-    logo: "🪟",
-    outcome: "Market cap grew from $300B to $3T+ under Nadella.",
-    year: 2014,
+    id: "cs-3c4e5f6a",
+    company: "Robinhood",
+    title: "The GameStop Short Squeeze and How Robinhood Survived a Liquidity Nightmare",
+    category: "Strategic",
+    description: "In January 2021, unprecedented retail trading in meme stocks forced Robinhood to halt buying, sparking mass outrage. The company scrambled to raise emergency capital to meet massive clearinghouse deposit requirements.",
+    logo: "🚀",
+    outcome: "Robinhood raised $3.4 billion in emergency funds over days, survived the crisis, and IPO'd later in 2021 — but the halt inflicted lasting brand damage and a $70M FINRA fine.",
+    year: 2021,
     tags: [
-      "culture",
-      "cloud",
-      "turnaround"
+      "Crisis Management",
+      "FinTech",
+      "Liquidity"
     ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-41",
-    company: "Microsoft",
-    title: "Microsoft Zune: Too Little, Too Late",
-    category: "Failure",
-    description: "Microsoft's Zune was technically superior to the iPod in some ways — better screen, FM radio, sharing. But the iPod had network effects, iTunes, and brand. Zune was discontinued in 2011.",
-    logo: "🎵",
-    outcome: "Total market share never exceeded 10%. Discontinued in 2011.",
-    year: 2006,
-    tags: [
-      "hardware",
-      "network effects",
-      "competition"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-zune-06",
-    company: "Microsoft",
-    title: "Chasing the iPod - Why the Microsoft Zune Arrived Five Years Too Late",
-    category: "Strategy",
-    description: "Microsoft launched the Zune portable media player in 2006 to combat Apple's absolute dominance with the iPod. Despite decent hardware and innovative social features, it failed to break Apple's ecosystem lock-in.",
-    logo: "🎵",
-    outcome: "The Zune captured only single-digit market share and was discontinued in 2011, though its Metro-style UI went on to shape Windows Phone.",
-    year: 2006,
-    tags: [
-      "Hardware",
-      "Music",
-      "Ecosystem"
-    ],
-    publishedAt: "2026-09-23T15:00:00+00:00",
+    publishedAt: "2026-10-09",
   },
   {
     id: "cs-4",
@@ -1992,22 +1977,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     ],
   },
   {
-    id: "cs-8f7a2b9d",
-    company: "OmniAI",
-    title: "Surviving the Series A Mid-Pivot in the Age of Agentic AI",
-    category: "Founding-funding",
-    description: "OmniAI realized their copilot product was obsolete just weeks before their Series A pitch. They aggressively pivoted to an autonomous agent-orchestration platform to survive.",
-    logo: "🚀",
-    outcome: "Zeroed out hard-won copilot ARR to pitch an agent-infrastructure vision — betting that when individual agents commoditize, the value moves to orchestration and governance.",
-    year: 2026,
-    tags: [
-      "Pivot",
-      "Agentic AI",
-      "Fundraising"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
     id: "cs-9m0n1p2q",
     company: "PayPal",
     title: "The $20 Bribe and How PayPal Built a Financial Empire on Referrals",
@@ -2056,6 +2025,22 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-05-18",
   },
   {
+    id: "cs-22",
+    company: "Microsoft",
+    title: "Satya Nadella's Cloud-First Cultural Turnaround",
+    category: "Strategy",
+    description: "When Nadella took over in 2014, Microsoft was seen as irrelevant. He killed the 'stack ranking' culture, embraced open source, pivoted to cloud (Azure), and rebuilt the company's identity.",
+    logo: "🪟",
+    outcome: "Market cap grew from $300B to $3T+ under Nadella.",
+    year: 2014,
+    tags: [
+      "culture",
+      "cloud",
+      "turnaround"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
     id: "cs-24",
     company: "Nintendo",
     title: "Nintendo's Blue Ocean Strategy with Wii",
@@ -2070,6 +2055,38 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "positioning"
     ],
     publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-41",
+    company: "Microsoft",
+    title: "Microsoft Zune: Too Little, Too Late",
+    category: "Failure",
+    description: "Microsoft's Zune was technically superior to the iPod in some ways — better screen, FM radio, sharing. But the iPod had network effects, iTunes, and brand. Zune was discontinued in 2011.",
+    logo: "🎵",
+    outcome: "Total market share never exceeded 10%. Discontinued in 2011.",
+    year: 2006,
+    tags: [
+      "hardware",
+      "network effects",
+      "competition"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-zune-06",
+    company: "Microsoft",
+    title: "Chasing the iPod - Why the Microsoft Zune Arrived Five Years Too Late",
+    category: "Strategy",
+    description: "Microsoft launched the Zune portable media player in 2006 to combat Apple's absolute dominance with the iPod. Despite decent hardware and innovative social features, it failed to break Apple's ecosystem lock-in.",
+    logo: "🎵",
+    outcome: "The Zune captured only single-digit market share and was discontinued in 2011, though its Metro-style UI went on to shape Windows Phone.",
+    year: 2006,
+    tags: [
+      "Hardware",
+      "Music",
+      "Ecosystem"
+    ],
+    publishedAt: "2026-09-23T15:00:00+00:00",
   },
   {
     id: "cs-34",
@@ -2120,6 +2137,23 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-05-18",
   },
   {
+    id: "cs-52",
+    company: "Razorpay",
+    title: "How Razorpay Pivoted from Payment Gateway to Banking Empire",
+    category: "Strategy",
+    description: "Two IIT Roorkee graduates built India's Stripe in 2014, then made the harder bet: turn a single product into an entire neo-banking infrastructure stack for Indian businesses. Now reverse-flipping back to India for an IPO.",
+    logo: "💸",
+    outcome: "$7.5B valuation. $150B+ annual payment volume. Eight acquisitions integrated into a single platform. Reverse-flipped from Delaware to India in 2025 ahead of IPO prep.",
+    year: 2014,
+    tags: [
+      "fintech",
+      "platform",
+      "B2B"
+    ],
+    region: "India",
+    publishedAt: "2026-05-18",
+  },
+  {
     id: "cs-57",
     company: "PhonePe",
     title: "How PhonePe Beat Paytm and Google Pay at UPI",
@@ -2137,18 +2171,18 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-05-18",
   },
   {
-    id: "cs-58",
-    company: "Nykaa",
-    title: "Nykaa's 9-Year Slow Burn to a $13B IPO",
+    id: "cs-67",
+    company: "Ola",
+    title: "How Ola Lost Cabs to Uber and Bet the Company on Electric Two-Wheelers",
     category: "Strategy",
-    description: "Falguni Nayar left a 28-year banking career at age 50 to start a beauty startup. While VC-funded competitors burned billions chasing scale, Nayar built profitably for a decade and then IPO'd at $13B — making her one of India's wealthiest self-made women.",
-    logo: "💄",
-    outcome: "IPO November 2021 at $13B valuation. Founder net worth crossed $7B. Profitable from early years. Stock corrected through 2022-23 but business continues to grow.",
-    year: 2012,
+    description: "Ola Cabs raised $5B+ to win Indian ride-hailing and slowly lost the urban consumer to Uber. Then Bhavish Aggarwal made the most contrarian pivot in Indian startup history: bet the entire company on building electric scooters in a country that wasn't asking for them.",
+    logo: "🛵",
+    outcome: "Ola Electric became India's #1 electric two-wheeler company within 3 years of launch. 30%+ market share. ₹5,000+ Cr revenue. Listed publicly in August 2024. Ola Cabs is now the smaller business.",
+    year: 2010,
     tags: [
-      "e-commerce",
-      "brand",
-      "profitability"
+      "pivot",
+      "EV",
+      "manufacturing"
     ],
     region: "India",
     publishedAt: "2026-05-18",
@@ -2202,18 +2236,18 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-04T15:00:00+00:00",
   },
   {
-    id: "cs-67",
-    company: "Ola",
-    title: "How Ola Lost Cabs to Uber and Bet the Company on Electric Two-Wheelers",
+    id: "cs-58",
+    company: "Nykaa",
+    title: "Nykaa's 9-Year Slow Burn to a $13B IPO",
     category: "Strategy",
-    description: "Ola Cabs raised $5B+ to win Indian ride-hailing and slowly lost the urban consumer to Uber. Then Bhavish Aggarwal made the most contrarian pivot in Indian startup history: bet the entire company on building electric scooters in a country that wasn't asking for them.",
-    logo: "🛵",
-    outcome: "Ola Electric became India's #1 electric two-wheeler company within 3 years of launch. 30%+ market share. ₹5,000+ Cr revenue. Listed publicly in August 2024. Ola Cabs is now the smaller business.",
-    year: 2010,
+    description: "Falguni Nayar left a 28-year banking career at age 50 to start a beauty startup. While VC-funded competitors burned billions chasing scale, Nayar built profitably for a decade and then IPO'd at $13B — making her one of India's wealthiest self-made women.",
+    logo: "💄",
+    outcome: "IPO November 2021 at $13B valuation. Founder net worth crossed $7B. Profitable from early years. Stock corrected through 2022-23 but business continues to grow.",
+    year: 2012,
     tags: [
-      "pivot",
-      "EV",
-      "manufacturing"
+      "e-commerce",
+      "brand",
+      "profitability"
     ],
     region: "India",
     publishedAt: "2026-05-18",
@@ -2252,36 +2286,20 @@ export const caseStudiesLite: CaseStudyLite[] = [
     ],
   },
   {
-    id: "cs-3c4e5f6a",
-    company: "Robinhood",
-    title: "The GameStop Short Squeeze and How Robinhood Survived a Liquidity Nightmare",
-    category: "Strategic",
-    description: "In January 2021, unprecedented retail trading in meme stocks forced Robinhood to halt buying, sparking mass outrage. The company scrambled to raise emergency capital to meet massive clearinghouse deposit requirements.",
+    id: "cs-8f7a2b9d",
+    company: "OmniAI",
+    title: "Surviving the Series A Mid-Pivot in the Age of Agentic AI",
+    category: "Founding-funding",
+    description: "OmniAI realized their copilot product was obsolete just weeks before their Series A pitch. They aggressively pivoted to an autonomous agent-orchestration platform to survive.",
     logo: "🚀",
-    outcome: "Robinhood raised $3.4 billion in emergency funds over days, survived the crisis, and IPO'd later in 2021 — but the halt inflicted lasting brand damage and a $70M FINRA fine.",
-    year: 2021,
+    outcome: "Zeroed out hard-won copilot ARR to pitch an agent-infrastructure vision — betting that when individual agents commoditize, the value moves to orchestration and governance.",
+    year: 2026,
     tags: [
-      "Crisis Management",
-      "FinTech",
-      "Liquidity"
+      "Pivot",
+      "Agentic AI",
+      "Fundraising"
     ],
     publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-25",
-    company: "Shopify",
-    title: "Shopify's Bet on Merchants Over Consumers",
-    category: "Strategy",
-    description: "Shopify made a counterintuitive bet: empower merchants instead of building a consumer marketplace. While Amazon fought merchants, Shopify armed them — becoming the anti-Amazon.",
-    logo: "🛍️",
-    outcome: "$7B+ annual revenue. Powers 10% of all US e-commerce.",
-    year: 2006,
-    tags: [
-      "platform",
-      "e-commerce",
-      "ecosystem"
-    ],
-    publishedAt: "2026-05-18",
   },
   {
     id: "cs-48",
@@ -2297,23 +2315,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "democratization",
       "mobile"
     ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-52",
-    company: "Razorpay",
-    title: "How Razorpay Pivoted from Payment Gateway to Banking Empire",
-    category: "Strategy",
-    description: "Two IIT Roorkee graduates built India's Stripe in 2014, then made the harder bet: turn a single product into an entire neo-banking infrastructure stack for Indian businesses. Now reverse-flipping back to India for an IPO.",
-    logo: "💸",
-    outcome: "$7.5B valuation. $150B+ annual payment volume. Eight acquisitions integrated into a single platform. Reverse-flipped from Delaware to India in 2025 ahead of IPO prep.",
-    year: 2014,
-    tags: [
-      "fintech",
-      "platform",
-      "B2B"
-    ],
-    region: "India",
     publishedAt: "2026-05-18",
   },
   {
@@ -2524,25 +2525,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
-    id: "cs-171",
-    company: "PolicyBazaar",
-    title: "PolicyBazaar: Dismantling the Agent Cartel with Price Transparency",
-    category: "Strategy",
-    description: "How Yashish Dahiya took on commission-driven offline insurance cartels, building India's largest digital insurance marketplace.",
-    logo: "🛡️",
-    outcome: "Listed on Indian exchanges with a multi-billion-dollar market cap, driving over 90% of India's online insurance sales.",
-    year: 2008,
-    tags: [
-      "Fintech",
-      "India",
-      "Insurance",
-      "Marketplace",
-      "Transparency"
-    ],
-    region: "India",
-    publishedAt: "2026-10-09",
-  },
-  {
     id: "cs-179",
     company: "Oura",
     title: "Oura: The Anti-Smartwatch Bet on Finger-Based Sleep Intelligence",
@@ -2609,6 +2591,25 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Developer",
       "B2B"
     ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-171",
+    company: "PolicyBazaar",
+    title: "PolicyBazaar: Dismantling the Agent Cartel with Price Transparency",
+    category: "Strategy",
+    description: "How Yashish Dahiya took on commission-driven offline insurance cartels, building India's largest digital insurance marketplace.",
+    logo: "🛡️",
+    outcome: "Listed on Indian exchanges with a multi-billion-dollar market cap, driving over 90% of India's online insurance sales.",
+    year: 2008,
+    tags: [
+      "Fintech",
+      "India",
+      "Insurance",
+      "Marketplace",
+      "Transparency"
+    ],
+    region: "India",
     publishedAt: "2026-10-09",
   },
   {
@@ -2751,55 +2752,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-05-18",
   },
   {
-    id: "cs-13",
-    company: "Twitter",
-    title: "Twitter's 'Suggested Users' Retention Fix",
-    category: "Growth",
-    description: "Twitter discovered users who followed 30+ people retained far better. They redesigned onboarding around a 'suggested users' list — retention jumped overnight.",
-    logo: "🐦",
-    outcome: "Monthly active users grew from 30M to 100M in one year.",
-    year: 2009,
-    tags: [
-      "onboarding",
-      "retention",
-      "aha moment"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-61",
-    company: "Slice",
-    title: "How Slice Pivoted from Credit Cards to Banking — Twice",
-    category: "Strategy",
-    description: "Rajan Bajaj built India's first credit card for Gen Z when no bank would issue cards to under-25s. The RBI changed the rules, the business model broke, and Slice had to reinvent itself as a UPI-first bank in 18 months — twice.",
-    logo: "💳",
-    outcome: "Merged with North East Small Finance Bank in 2024 to become a full bank. ~10M+ users. Successfully pivoted twice without losing the brand. The Slice card brand survived three regulatory shifts that broke most fintech peers.",
-    year: 2016,
-    tags: [
-      "fintech",
-      "regulatory",
-      "pivot"
-    ],
-    region: "India",
-    publishedAt: "2026-05-18",
-  },
-  {
-    id: "cs-snap16-5561",
-    company: "Snap Inc.",
-    title: "The Hype Machine: The Brilliant Marketing and Flawed Execution of Snap Spectacles",
-    category: "Product",
-    description: "Snap launched its first hardware product via mysterious yellow vending machines, creating unprecedented hype. However, poor supply chain management and mismatched product-market fit led to hundreds of thousands of unsold units.",
-    logo: "🚀",
-    outcome: "Snap absorbed a roughly $40M write-off on unsold Spectacles — an expensive lesson in mistaking hype for durable demand — but kept investing in the glasses form factor.",
-    year: 2016,
-    tags: [
-      "Hardware",
-      "Marketing",
-      "Failure"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
     id: "cs-8",
     company: "Zoom",
     title: "Zoom's Obsession with Frictionless Video",
@@ -2812,6 +2764,22 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "video",
       "simplicity",
       "enterprise"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-13",
+    company: "Twitter",
+    title: "Twitter's 'Suggested Users' Retention Fix",
+    category: "Growth",
+    description: "Twitter discovered users who followed 30+ people retained far better. They redesigned onboarding around a 'suggested users' list — retention jumped overnight.",
+    logo: "🐦",
+    outcome: "Monthly active users grew from 30M to 100M in one year.",
+    year: 2009,
+    tags: [
+      "onboarding",
+      "retention",
+      "aha moment"
     ],
     publishedAt: "2026-05-18",
   },
@@ -2860,6 +2828,22 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "DTC",
       "automotive",
       "distribution"
+    ],
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-25",
+    company: "Shopify",
+    title: "Shopify's Bet on Merchants Over Consumers",
+    category: "Strategy",
+    description: "Shopify made a counterintuitive bet: empower merchants instead of building a consumer marketplace. While Amazon fought merchants, Shopify armed them — becoming the anti-Amazon.",
+    logo: "🛍️",
+    outcome: "$7B+ annual revenue. Powers 10% of all US e-commerce.",
+    year: 2006,
+    tags: [
+      "platform",
+      "e-commerce",
+      "ecosystem"
     ],
     publishedAt: "2026-05-18",
   },
@@ -2960,22 +2944,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-05-18",
   },
   {
-    id: "cs-49",
-    company: "Whatsapp",
-    title: "WhatsApp's No-Ads, No-Games, No-Gimmicks Growth",
-    category: "Product",
-    description: "WhatsApp grew to 450M users with a team of 55 people and zero marketing budget. Their philosophy: no ads, no games, no gimmicks. Pure messaging utility at the lowest possible friction.",
-    logo: "💚",
-    outcome: "Acquired by Facebook for $19B in 2014. 2B+ users today.",
-    year: 2009,
-    tags: [
-      "messaging",
-      "simplicity",
-      "international"
-    ],
-    publishedAt: "2026-05-18",
-  },
-  {
     id: "cs-53",
     company: "Zerodha",
     title: "How Zerodha Built India's Largest Broker Without Raising a Single Rupee",
@@ -2990,6 +2958,55 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "trust"
     ],
     region: "India",
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-61",
+    company: "Slice",
+    title: "How Slice Pivoted from Credit Cards to Banking — Twice",
+    category: "Strategy",
+    description: "Rajan Bajaj built India's first credit card for Gen Z when no bank would issue cards to under-25s. The RBI changed the rules, the business model broke, and Slice had to reinvent itself as a UPI-first bank in 18 months — twice.",
+    logo: "💳",
+    outcome: "Merged with North East Small Finance Bank in 2024 to become a full bank. ~10M+ users. Successfully pivoted twice without losing the brand. The Slice card brand survived three regulatory shifts that broke most fintech peers.",
+    year: 2016,
+    tags: [
+      "fintech",
+      "regulatory",
+      "pivot"
+    ],
+    region: "India",
+    publishedAt: "2026-05-18",
+  },
+  {
+    id: "cs-snap16-5561",
+    company: "Snap Inc.",
+    title: "The Hype Machine: The Brilliant Marketing and Flawed Execution of Snap Spectacles",
+    category: "Product",
+    description: "Snap launched its first hardware product via mysterious yellow vending machines, creating unprecedented hype. However, poor supply chain management and mismatched product-market fit led to hundreds of thousands of unsold units.",
+    logo: "🚀",
+    outcome: "Snap absorbed a roughly $40M write-off on unsold Spectacles — an expensive lesson in mistaking hype for durable demand — but kept investing in the glasses form factor.",
+    year: 2016,
+    tags: [
+      "Hardware",
+      "Marketing",
+      "Failure"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-49",
+    company: "Whatsapp",
+    title: "WhatsApp's No-Ads, No-Games, No-Gimmicks Growth",
+    category: "Product",
+    description: "WhatsApp grew to 450M users with a team of 55 people and zero marketing budget. Their philosophy: no ads, no games, no gimmicks. Pure messaging utility at the lowest possible friction.",
+    logo: "💚",
+    outcome: "Acquired by Facebook for $19B in 2014. 2B+ users today.",
+    year: 2009,
+    tags: [
+      "messaging",
+      "simplicity",
+      "international"
+    ],
     publishedAt: "2026-05-18",
   },
   {
@@ -3213,20 +3230,38 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
-    id: "cs-163",
-    company: "Toast",
-    title: "Toast: The Vertical SaaS Monopoly in the Restaurant Kitchen",
-    category: "Strategy",
-    description: "How Aman Narang and Steve Fredette replaced legacy restaurant POS terminals with Android tablets, capturing hardware, software, and payment processing.",
-    logo: "🍞",
-    outcome: "Powering over 100,000 restaurant locations and processing more than $120 billion in annualized gross payment volume.",
+    id: "cs-165",
+    company: "Webflow",
+    title: "Webflow: Generating Semantic Code from Visual Manipulation",
+    category: "Product",
+    description: "How Vlad Magdalin rejected drag-and-drop template site builders to build a professional visual development platform that maps directly to the CSS box model.",
+    logo: "🎨",
+    outcome: "Valued at $4B, powering millions of professional websites and pioneering the 'visual development' industry.",
+    year: 2013,
+    tags: [
+      "No-Code",
+      "Web Design",
+      "Developer Tools",
+      "Product",
+      "PLG"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-186",
+    company: "Turntable.fm",
+    title: "Turntable.fm: The Synchronous Virtual DJ Room That Music Royalties Killed",
+    category: "Failure",
+    description: "How Billy Chasen captured Silicon Valley with virtual DJ avatars and real-time voting, before music licensing fees destroyed the business.",
+    logo: "🎧",
+    outcome: "Attracted millions of music fans and venture backing from Union Square Ventures, before shutting down under crushing copyright costs.",
     year: 2011,
     tags: [
-      "Vertical SaaS",
-      "Fintech",
-      "Hardware",
-      "Hospitality",
-      "B2B"
+      "Music",
+      "Social",
+      "Failure",
+      "Copyright",
+      "Consumer"
     ],
     publishedAt: "2026-10-09",
   },
@@ -3332,6 +3367,24 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
+    id: "cs-163",
+    company: "Toast",
+    title: "Toast: The Vertical SaaS Monopoly in the Restaurant Kitchen",
+    category: "Strategy",
+    description: "How Aman Narang and Steve Fredette replaced legacy restaurant POS terminals with Android tablets, capturing hardware, software, and payment processing.",
+    logo: "🍞",
+    outcome: "Powering over 100,000 restaurant locations and processing more than $120 billion in annualized gross payment volume.",
+    year: 2011,
+    tags: [
+      "Vertical SaaS",
+      "Fintech",
+      "Hardware",
+      "Hospitality",
+      "B2B"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
     id: "cs-180",
     company: "Strava",
     title: "Strava: The Gamification of Human Endurance",
@@ -3433,42 +3486,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "M&A",
       "Growth",
       "Social"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-165",
-    company: "Webflow",
-    title: "Webflow: Generating Semantic Code from Visual Manipulation",
-    category: "Product",
-    description: "How Vlad Magdalin rejected drag-and-drop template site builders to build a professional visual development platform that maps directly to the CSS box model.",
-    logo: "🎨",
-    outcome: "Valued at $4B, powering millions of professional websites and pioneering the 'visual development' industry.",
-    year: 2013,
-    tags: [
-      "No-Code",
-      "Web Design",
-      "Developer Tools",
-      "Product",
-      "PLG"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-186",
-    company: "Turntable.fm",
-    title: "Turntable.fm: The Synchronous Virtual DJ Room That Music Royalties Killed",
-    category: "Failure",
-    description: "How Billy Chasen captured Silicon Valley with virtual DJ avatars and real-time voting, before music licensing fees destroyed the business.",
-    logo: "🎧",
-    outcome: "Attracted millions of music fans and venture backing from Union Square Ventures, before shutting down under crushing copyright costs.",
-    year: 2011,
-    tags: [
-      "Music",
-      "Social",
-      "Failure",
-      "Copyright",
-      "Consumer"
     ],
     publishedAt: "2026-10-09",
   },

@@ -629,6 +629,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#F3123C",
   },
   {
+    slug: "what-is-the-hook-model",
+    question: "What is the Hook Model?",
+    shortAnswer: "The Hook Model is a four-step framework from Nir Eyal's book Hooked (2014) describing how products form habits: a trigger prompts an action, the action yields a variable reward, and the user makes an investment that makes the next trigger more likely. It is a lens for habit-forming products, not a guarantee of retention.",
+    category: "Growth",
+    accentColor: "#7C3AED",
+    publishedAt: "2026-12-19",
+  },
+  {
     slug: "what-is-the-innovators-dilemma",
     question: "What is the innovator's dilemma?",
     shortAnswer: "The innovator's dilemma is that well-run companies fail by doing exactly what good management prescribes — listening to their best customers, protecting margins, and investing in proven markets. Those behaviours make disruptive entrants look unattractive right up until they're unbeatable.",
