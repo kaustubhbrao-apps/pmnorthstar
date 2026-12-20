@@ -297,6 +297,14 @@ export const answersLite: AnswerLite[] = [
     publishedAt: "2026-12-11",
   },
   {
+    slug: "what-is-a-design-sprint",
+    question: "What is a design sprint?",
+    shortAnswer: "A design sprint is a structured five-day process for answering a critical product question by building a realistic prototype and testing it with real customers. Developed by Jake Knapp at Google and refined at Google Ventures, it compresses weeks of debate into one week of evidence.",
+    category: "Product Management",
+    accentColor: "#7C3AED",
+    publishedAt: "2026-12-20",
+  },
+  {
     slug: "what-is-a-feature-flag",
     question: "What is a feature flag?",
     shortAnswer: "A feature flag is a switch in your code that turns a feature on or off for chosen users without shipping new code. It separates deploying software from releasing it, so teams can roll out gradually, test with real users and turn a broken feature off in seconds.",
