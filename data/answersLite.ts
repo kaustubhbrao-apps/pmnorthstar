@@ -364,6 +364,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#9B8FFF",
   },
   {
+    slug: "what-is-a-pre-mortem",
+    question: "What is a pre-mortem?",
+    shortAnswer: "A pre-mortem is a planning exercise where the team imagines the project has already failed and works backwards to explain why. Because failure is assumed, people can voice doubts they would otherwise keep quiet, and the team can fix the biggest risks before launch.",
+    category: "Product Management",
+    accentColor: "#DC2626",
+    publishedAt: "2026-12-21",
+  },
+  {
     slug: "what-is-a-product-moat",
     question: "What is a product moat?",
     shortAnswer: "A product moat is a structural advantage that makes a product increasingly difficult to displace over time. Unlike brand or regulation, a product moat is built into how the product works — network effects, switching costs, data advantages, or embedding into a customer's workflow so deeply that ripping it out is more painful than living with it.",
