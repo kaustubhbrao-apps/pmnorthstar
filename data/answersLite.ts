@@ -408,6 +408,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#EA580C",
   },
   {
+    slug: "what-is-a-take-rate",
+    question: "What is a take rate?",
+    shortAnswer: "A take rate is the percentage of each transaction's value that a marketplace or platform keeps as revenue. It is set by how much the platform does for both sides, and it is capped by how easily buyers and sellers could transact elsewhere.",
+    category: "Business Models",
+    accentColor: "#7C3AED",
+    publishedAt: "2026-12-22",
+  },
+  {
     slug: "what-is-a-technical-product-manager",
     question: "What is a technical product manager?",
     shortAnswer: "A technical product manager works on products whose users or building blocks are technical — APIs, infrastructure, developer tools, platforms. The difference isn't seniority or coding ability; it's that the customer is an engineer, so understanding their workflow requires real technical depth.",
