@@ -653,6 +653,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#F3123C",
   },
   {
+    slug: "what-is-the-cold-start-problem",
+    question: "What is the cold start problem?",
+    shortAnswer: "The cold start problem is the difficulty of getting a product that depends on other users or on data to be valuable when it has none yet. Solutions focus on a small starting network, a single-player value, or seeded supply.",
+    category: "Strategy",
+    accentColor: "#7C3AED",
+    publishedAt: "2026-12-23",
+  },
+  {
     slug: "what-is-the-hook-model",
     question: "What is the Hook Model?",
     shortAnswer: "The Hook Model is a four-step framework from Nir Eyal's book Hooked (2014) describing how products form habits: a trigger prompts an action, the action yields a variable reward, and the user makes an investment that makes the next trigger more likely. It is a lens for habit-forming products, not a guarantee of retention.",
