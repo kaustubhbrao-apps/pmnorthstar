@@ -130,7 +130,7 @@ export default function AboutPage() {
                 >
                   PracticeArea
                 </a>{" "}
-                — a free site with CBSE Class 10 practice questions, mock tests, and worked
+                — a free site with CBSE Class 10 and 12 practice questions, mock tests, and worked
                 step-by-step solutions for Indian students. No sign-up, nothing to install, same
                 no-paywall approach as northstar.
               </p>

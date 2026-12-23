@@ -161,18 +161,21 @@ export function EdCard({
   children,
   className = "",
   external,
+  sponsored,
   ariaLabel,
 }: {
   href: string;
   children: ReactNode;
   className?: string;
   external?: boolean;
+  /** Paid/affiliate link: adds rel="sponsored" as Google asks. */
+  sponsored?: boolean;
   ariaLabel?: string;
 }) {
   const cls = `card ${className}`.trim();
   if (external) {
     return (
-      <a href={href} target="_blank" rel="noopener noreferrer" className={cls} aria-label={ariaLabel}>
+      <a href={href} target="_blank" rel={sponsored ? "sponsored noopener noreferrer" : "noopener noreferrer"} className={cls} aria-label={ariaLabel}>
         {children}
       </a>
     );

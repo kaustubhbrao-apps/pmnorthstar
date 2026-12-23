@@ -53,7 +53,7 @@ export function Footer() {
               className="text-sm inline-flex items-center gap-1 transition-colors hover:opacity-80"
               style={{ color: "var(--text-muted)" }}
             >
-              Also by the maker: PracticeArea — free CBSE Class 10 practice
+              Also by the maker: PracticeArea — free CBSE Class 10 and 12 practice
               <ArrowUpRight size={11} strokeWidth={1.8} />
             </a>
           </div>

@@ -24,7 +24,14 @@ export const metadata: Metadata = {
   title: "SimulateIt — PM Case Simulations",
   description: "Step into real product crises and make the call. Time-boxed PM simulations built from actual startup decisions. Free, no signup required.",
   alternates: { canonical: "/simulate" },
-  openGraph: { title: "SimulateIt — PM Case Simulations", description: "Step into real product crises and make the call." },
+  openGraph: {
+    type: "website",
+    url: "/simulate",
+    siteName: "northstar",
+    title: "SimulateIt — PM Case Simulations",
+    description: "Step into real product crises and make the call.",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
+  },
 };
 
 export default function SimulatePage() {

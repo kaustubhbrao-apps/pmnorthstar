@@ -13,7 +13,14 @@ export const metadata: Metadata = {
   description:
     "How northstar handles data. We collect almost none, share less, and never sell anything. Plain-language privacy policy.",
   alternates: { canonical: `${SITE_URL}/privacy` },
-  robots: { index: true, follow: true },
+  openGraph: {
+    type: "website",
+    url: `${SITE_URL}/privacy`,
+    siteName: "northstar",
+    title: "Privacy Policy | northstar",
+    description: "How northstar handles data. Plain-language privacy policy.",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
+  },
 };
 
 export default function PrivacyPage() {

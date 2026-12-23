@@ -133,7 +133,7 @@ export default function BookPage({ params }: { params: { slug: string } }) {
 
             {/* Cover tile + buy routes */}
             <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] gap-6 mt-8 items-start">
-              <EdCard href={amazonUrl} external ariaLabel={`${book.title} on Amazon`}>
+              <EdCard href={amazonUrl} external sponsored ariaLabel={`${book.title} on Amazon`}>
                 <Tile tint={tintAt(0)} minH={260} chip={String(book.year)} title={book.title} size="s" img={cover} />
               </EdCard>
               <div>
@@ -144,7 +144,7 @@ export default function BookPage({ params }: { params: { slug: string } }) {
                       The short route
                     </a>
                   )}
-                  <a href={amazonUrl} target="_blank" rel="noopener noreferrer" className="btn-accent">
+                  <a href={amazonUrl} target="_blank" rel="sponsored noopener noreferrer" className="btn-accent">
                     <ShoppingCart size={14} strokeWidth={1.8} />
                     Buy on Amazon
                     <ArrowUpRight size={12} strokeWidth={1.8} />
@@ -226,7 +226,7 @@ export default function BookPage({ params }: { params: { slug: string } }) {
               <div className="lab">The long route</div>
               <p>
                 Want the full argument? Read the book.{" "}
-                <a href={amazonUrl} target="_blank" rel="noopener noreferrer" style={{ color: "#fff", textDecoration: "underline" }}>
+                <a href={amazonUrl} target="_blank" rel="sponsored noopener noreferrer" style={{ color: "#fff", textDecoration: "underline" }}>
                   Get it on Amazon →
                 </a>
               </p>

@@ -4,7 +4,7 @@ import { SITE_INFO } from "@/lib/site";
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://pmnorthstar.in";
 
 export const metadata: Metadata = {
-  title: "About",
+  title: { absolute: "About northstar: a free, curated PM library" },
   description:
     "northstar is a free, opinionated library for product managers and builders — case studies, book reviews, and simulations. No paywall, no fluff.",
   alternates: { canonical: `${SITE_URL}/about` },

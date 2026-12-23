@@ -132,16 +132,12 @@ export const metadata: Metadata = {
     title: "northstar: Product Management Library",
     description: "Free curated books, case studies and playlists for PMs and builders.",
   },
+  // index/follow is the default, so it isn't stated here: stating it put
+  // "index, follow" on the 404 page next to Next's own "noindex".
   robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
+    "max-video-preview": -1,
+    "max-image-preview": "large",
+    "max-snippet": -1,
   },
   // Favicon + apple-touch-icon are auto-routed from app/icon.tsx and
   // app/apple-icon.tsx as real PNGs. Don't set `icons` here — that

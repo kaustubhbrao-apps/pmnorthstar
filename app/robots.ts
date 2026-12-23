@@ -11,6 +11,9 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://pmnorthstar.in";
 // buckets — ~120 "not indexed" URLs from one source. The homepage self-canonical
 // alone didn't stop it; blocking the crawl does. `/` itself is unaffected.
 const DISALLOW = ["/api/", "/reset-password", "/*?q="];
+// Share images that live under /api/ (CheckIt, SimulateIt). X's card crawler
+// obeys robots.txt, so without this the /checkit card shows no picture.
+const ALLOW = ["/", "/api/checkit/og", "/api/simulate/og"];
 
 // The assistant crawlers that attribute what they read. middleware.ts already
 // exempts these from rate limiting; naming them here changes no behaviour but
@@ -44,10 +47,10 @@ const CITING_AI_CRAWLERS = [
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: "*", allow: "/", disallow: DISALLOW },
+      { userAgent: "*", allow: ALLOW, disallow: DISALLOW },
       ...CITING_AI_CRAWLERS.map((userAgent) => ({
         userAgent,
-        allow: "/",
+        allow: ALLOW,
         disallow: DISALLOW,
       })),
     ],

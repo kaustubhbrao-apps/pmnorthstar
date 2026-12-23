@@ -19,7 +19,7 @@ export const revalidate = 86400;
 
 export const metadata: Metadata = {
   description:
-    "A curated library for Indian product managers, founders, and operators. Long-form Indian case studies, head-to-heads, and the context behind building for Bharat — in the same depth as the global ones.",
+    "A free library for Indian product managers and founders: long-form Indian case studies, head-to-heads and the context behind building for Bharat.",
 };
 
 // Head-to-heads where both companies are Indian (or India is the battleground).

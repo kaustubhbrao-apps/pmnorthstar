@@ -62,7 +62,10 @@ export default function AIDecodedIndexPage() {
           PMs, marketers, founders and operators should do about them. No hype. No fluff. Just the moves worth making.
         </p>
 
-        <AIDecodedClient articles={articles} />
+        {/* The grid only shows title, date, read time and category, so the
+            full article bodies (~800 KB) are stripped before they reach the
+            client component's serialized props. */}
+        <AIDecodedClient articles={articles.map((a) => ({ ...a, htmlContent: "" }))} />
 
         <div className="max-w-2xl mt-14">
           <SubscribeForm
