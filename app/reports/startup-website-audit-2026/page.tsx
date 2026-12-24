@@ -134,7 +134,9 @@ export default function StartupWebsiteAuditReport() {
               maxValue: 100,
               description: "Weighted total across 35 technical checks",
             },
-            hasPart: {
+            // mainEntity, not hasPart: Google's Dataset rules only accept a
+            // Dataset inside hasPart and flagged the ItemList (Dec 2026).
+            mainEntity: {
               "@type": "ItemList",
               name: "Ranked scores",
               numberOfItems: S.rows.length,
