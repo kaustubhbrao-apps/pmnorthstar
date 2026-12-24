@@ -253,6 +253,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#F3123C",
   },
   {
+    slug: "what-are-embeddings",
+    question: "What are embeddings?",
+    shortAnswer: "Embeddings are lists of numbers that represent the meaning of text, images or other data so that similar things end up close together. They let software search and compare by meaning instead of exact keywords, and they power semantic search, recommendations and retrieval for AI products.",
+    category: "AI",
+    accentColor: "#7C3AED",
+    publishedAt: "2026-12-24",
+  },
+  {
     slug: "what-are-llm-evals",
     question: "What are LLM evals and why do AI products need them?",
     shortAnswer: "Evals are a test suite for model behaviour — a fixed set of inputs with expected properties, run automatically so you can tell whether a prompt, model or retrieval change made things better or worse. They exist because LLM outputs are non-deterministic, so the alternative is a team trying a few examples by hand and forming an impression.",
