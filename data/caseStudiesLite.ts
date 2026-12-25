@@ -3282,6 +3282,42 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
+    id: "cs-165",
+    company: "Webflow",
+    title: "Webflow: Generating Semantic Code from Visual Manipulation",
+    category: "Product",
+    description: "How Vlad Magdalin rejected drag-and-drop template site builders to build a professional visual development platform that maps directly to the CSS box model.",
+    logo: "🎨",
+    outcome: "Valued at $4B, powering millions of professional websites and pioneering the 'visual development' industry.",
+    year: 2013,
+    tags: [
+      "No-Code",
+      "Web Design",
+      "Developer Tools",
+      "Product",
+      "PLG"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-186",
+    company: "Turntable.fm",
+    title: "Turntable.fm: The Synchronous Virtual DJ Room That Music Royalties Killed",
+    category: "Failure",
+    description: "How Billy Chasen captured Silicon Valley with virtual DJ avatars and real-time voting, before music licensing fees destroyed the business.",
+    logo: "🎧",
+    outcome: "Attracted millions of music fans and venture backing from Union Square Ventures, before shutting down under crushing copyright costs.",
+    year: 2011,
+    tags: [
+      "Music",
+      "Social",
+      "Failure",
+      "Copyright",
+      "Consumer"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
     id: "cs-193",
     company: "Solyndra",
     title: "Solyndra: The $535M Cylindrical Solar Bet That Silicon Crushed",
@@ -3380,6 +3416,25 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Postgres",
       "PLG"
     ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-168",
+    company: "Urban Company",
+    title: "Urban Company: The Full-Stack Standardization of Home Services",
+    category: "Product",
+    description: "How Abhiraj Bhal rejected the Craigslist lead-gen model to build standardized training, fixed pricing, and vertical integration for home services.",
+    logo: "🔧",
+    outcome: "Serving over 10 million households across India and the UAE, becoming India's undisputed home services category leader.",
+    year: 2014,
+    tags: [
+      "Marketplace",
+      "India",
+      "Operations",
+      "Full-Stack",
+      "Consumer"
+    ],
+    region: "India",
     publishedAt: "2026-10-09",
   },
   {
@@ -3488,40 +3543,21 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
-    id: "cs-165",
-    company: "Webflow",
-    title: "Webflow: Generating Semantic Code from Visual Manipulation",
-    category: "Product",
-    description: "How Vlad Magdalin rejected drag-and-drop template site builders to build a professional visual development platform that maps directly to the CSS box model.",
-    logo: "🎨",
-    outcome: "Valued at $4B, powering millions of professional websites and pioneering the 'visual development' industry.",
-    year: 2013,
+    id: "cs-tinder-swipe-26",
+    company: "Tinder",
+    title: "Tinder's Swipe: Turning a Profile Into a One-Gesture Decision",
+    category: "Product Design",
+    description: "Tinder replaced long profiles and questionnaires with a stack of cards and a single gesture. Shrinking each decision to one swipe created a game-like loop that scaled faster than any dating product before it.",
+    logo: "🔥",
+    outcome: "Reportedly reached around one billion swipes a day by 2014 and became the template for mobile dating.",
+    year: 2012,
     tags: [
-      "No-Code",
-      "Web Design",
-      "Developer Tools",
-      "Product",
-      "PLG"
+      "interaction-design",
+      "consumer",
+      "marketplace",
+      "mobile"
     ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-186",
-    company: "Turntable.fm",
-    title: "Turntable.fm: The Synchronous Virtual DJ Room That Music Royalties Killed",
-    category: "Failure",
-    description: "How Billy Chasen captured Silicon Valley with virtual DJ avatars and real-time voting, before music licensing fees destroyed the business.",
-    logo: "🎧",
-    outcome: "Attracted millions of music fans and venture backing from Union Square Ventures, before shutting down under crushing copyright costs.",
-    year: 2011,
-    tags: [
-      "Music",
-      "Social",
-      "Failure",
-      "Copyright",
-      "Consumer"
-    ],
-    publishedAt: "2026-10-09",
+    publishedAt: "2026-12-25",
   },
   {
     id: "cs-uber-2011-843",
@@ -3537,25 +3573,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Growth",
       "Operations"
     ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-168",
-    company: "Urban Company",
-    title: "Urban Company: The Full-Stack Standardization of Home Services",
-    category: "Product",
-    description: "How Abhiraj Bhal rejected the Craigslist lead-gen model to build standardized training, fixed pricing, and vertical integration for home services.",
-    logo: "🔧",
-    outcome: "Serving over 10 million households across India and the UAE, becoming India's undisputed home services category leader.",
-    year: 2014,
-    tags: [
-      "Marketplace",
-      "India",
-      "Operations",
-      "Full-Stack",
-      "Consumer"
-    ],
-    region: "India",
     publishedAt: "2026-10-09",
   },
   {

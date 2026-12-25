@@ -336,6 +336,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#0F9D58",
   },
   {
+    slug: "what-is-a-guardrail-metric",
+    question: "What is a guardrail metric?",
+    shortAnswer: "A guardrail metric is a measure you monitor during an experiment or launch to make sure the change isn't causing harm elsewhere, even if your main success metric improves. It defines what you're not willing to trade away to win.",
+    category: "Metrics",
+    accentColor: "#0F766E",
+    publishedAt: "2026-12-25",
+  },
+  {
     slug: "what-is-a-moat",
     question: "What is a competitive moat?",
     shortAnswer: "A moat is a structural advantage that makes your position harder to attack over time — network effects, switching costs, proprietary data, economies of scale, or brand. Features are not moats. If a well-funded competitor could copy it in a quarter, it's a lead, not a moat.",
