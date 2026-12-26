@@ -1646,6 +1646,42 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-is-a-guardrail-metric",
+    question: "What is a guardrail metric?",
+    shortAnswer: "A guardrail metric is a measure you monitor during an experiment or launch to make sure the change isn't causing harm elsewhere, even if your main success metric improves. It defines what you're not willing to trade away to win.",
+    bodyHtml: "<h2>The idea</h2>\n<p>Every optimization has a shadow. Make signup shorter and more people sign up, but maybe fewer of them are the right people. Add a pop-up and clicks rise, but so do complaints. A guardrail metric is how you look at that shadow on purpose, before it surprises you.</p>\n<p>You pick a <strong>success metric</strong> that the change is meant to move, and a small set of <strong>guardrails</strong> that must not get meaningfully worse. The decision rule becomes: ship if the success metric improves and no guardrail is breached.</p>\n<h2>Common examples</h2>\n<ul>\n<li><strong>Quality of the outcome:</strong> paid conversion or activation, when the success metric is raw signups.</li>\n<li><strong>Longer-term health:</strong> 30- or 90-day retention, churn, repeat purchase.</li>\n<li><strong>Trust and satisfaction:</strong> support ticket volume, refund or return rate, NPS or CSAT.</li>\n<li><strong>Technical performance:</strong> page load time, error rate, app crashes.</li>\n<li><strong>Revenue and cost:</strong> revenue per user, infrastructure cost, margin.</li>\n</ul>\n<h2>How to choose them</h2>\n<p>Start from the question &quot;how could this change go wrong?&quot; and pick the metrics that would reveal it. Tie them to the things the business cannot afford to lose, often your <a href=\"/answers/what-is-a-north-star-metric\">north star metric</a> or a close proxy. Define them in the experiment plan before the test starts, not after you see results, so you can&#39;t rationalize a harmful win.</p>\n<h2>Setting thresholds</h2>\n<p>Decide in advance how much movement counts as a breach. Guardrails are usually about harm, so you typically care about a one-sided threshold, such as &quot;retention may not drop by more than a small agreed amount&quot;. Remember that a guardrail with too little data can&#39;t detect real harm. Check that your sample can see a meaningful drop, as covered in <a href=\"/answers/what-is-ab-testing\">what is A/B testing</a>.</p>\n<h2>Common mistakes</h2>\n<ul>\n<li><strong>Too many guardrails.</strong> Chance alone will flag something, and teams start ignoring alerts.</li>\n<li><strong>Short-term guardrails for long-term harm.</strong> Some damage, like churn, shows up weeks later, so a test that ends early may miss it.</li>\n<li><strong>Choosing them after the fact.</strong> This turns a safeguard into a story.</li>\n<li><strong>Ignoring them when the headline wins.</strong> The point is that they can veto a ship decision.</li>\n</ul>\n",
+    category: "Metrics",
+    metaTitle: "What Is a Guardrail Metric? Definition, Examples and How to Choose Them",
+    metaDescription: "A guardrail metric protects the things you must not break while optimizing a goal metric. What they are, examples, how to choose them and set thresholds.",
+    keywords: [
+      "what is a guardrail metric",
+      "guardrail metrics A/B testing",
+      "counter metrics",
+      "experiment guardrails"
+    ],
+    accentColor: "#0F766E",
+    relatedCaseStudyIds: [
+      "cs-72",
+      "cs-14"
+    ],
+    updatedAt: "2026-12-25",
+    publishedAt: "2026-12-25",
+    faqs: [
+      {
+        question: "What is the difference between a success metric and a guardrail metric?",
+        answer: "A success metric is the one you are trying to improve, such as signup conversion. A guardrail is one you are trying not to harm, such as retention, page speed or support tickets. A test can win on the first and still be rejected because it breaks the second."
+      },
+      {
+        question: "How many guardrail metrics should an experiment have?",
+        answer: "Few. Two to five is typical. Each extra metric raises the odds of a false alarm from random noise, so choose the ones tied to real risks such as revenue, retention, performance and user trust."
+      },
+      {
+        question: "Are guardrail metrics the same as counter metrics?",
+        answer: "In practice, yes. The terms are often used interchangeably. Both describe measures that check whether optimizing one thing is quietly damaging another."
+      }
+    ],
+  },
+  {
     slug: "what-is-a-moat",
     question: "What is a competitive moat?",
     shortAnswer: "A moat is a structural advantage that makes your position harder to attack over time — network effects, switching costs, proprietary data, economies of scale, or brand. Features are not moats. If a well-funded competitor could copy it in a quarter, it's a lead, not a moat.",
@@ -2685,6 +2721,42 @@ export const answers: Answer[] = [
       {
         question: "Isn't this a lot of overhead for a small team?",
         answer: "One thirty-minute conversation a week is less overhead than a quarter spent building the wrong thing. Small teams usually find it cheaper than research phases, because there's no ramp-up cost each time."
+      }
+    ],
+  },
+  {
+    slug: "what-is-dogfooding",
+    question: "What is dogfooding?",
+    shortAnswer: "Dogfooding means a company's own people use its product in real work before and after customers do. It surfaces bugs, friction and missing features early, and builds team empathy, but it is a biased sample and never replaces testing with real customers.",
+    bodyHtml: "<h2>What dogfooding actually is</h2>\n<p>Dogfooding is the practice of using your own product, internally and for real work, as a customer would. The name comes from the idea of &quot;eating your own dog food.&quot; It is most common in software, where a team can run its company on the thing it is building: a chat company uses its own chat, an issue tracker company tracks its work in it.</p>\n<p>The key word is real. Running a demo script is testing. Dogfooding means the product is the tool people actually rely on to get their jobs done.</p>\n<h2>Why teams do it</h2>\n<ul>\n<li><strong>Earlier bug discovery.</strong> Employees hit edge cases and performance problems before customers do.</li>\n<li><strong>Friction becomes visible.</strong> A confusing setup flow feels different when you must complete it every day.</li>\n<li><strong>Faster feedback loops.</strong> Internal users sit next to the team that can fix things.</li>\n<li><strong>Shared empathy.</strong> Engineers and designers who depend on the product make better tradeoffs about it.</li>\n<li><strong>Credibility.</strong> Saying &quot;we use it ourselves&quot; is a meaningful signal in sales conversations, especially for developer tools.</li>\n</ul>\n<h2>Where dogfooding misleads</h2>\n<p>Employees are not your customers. They know the roadmap, forgive rough edges, and often use the product in unusual power-user ways. They also work in one context, usually a tech company, which may be nothing like your buyers.</p>\n<p>Two failure modes follow. The first is building for yourselves: features that delight the team but confuse the market. The second is false confidence: assuming that because the team likes it, customers will too. Dogfooding finds defects well; it cannot confirm demand.</p>\n<h2>How to run it well</h2>\n<ol>\n<li><strong>Release to employees first, behind a flag.</strong> Combine it with a <a href=\"/answers/what-is-a-feature-flag\">feature flag</a> so you can roll out and back quickly.</li>\n<li><strong>Make feedback cheap.</strong> A visible channel and a one-click way to report issues beat a formal survey.</li>\n<li><strong>Set the bar high.</strong> Treat internal bugs like customer bugs, with owners and deadlines.</li>\n<li><strong>Pair with outside voices.</strong> Follow internal use with a <a href=\"/answers/what-is-a-beta-program\">beta program</a> and <a href=\"/answers/how-to-run-customer-interviews\">customer interviews</a> so you hear from the real market.</li>\n<li><strong>Know when to stop.</strong> If your team is not the target user, limit dogfooding to quality and usability and rely on customers for direction.</li>\n</ol>\n",
+    category: "Product Management",
+    metaTitle: "What Is Dogfooding? Meaning, Benefits and Limits for PMs",
+    metaDescription: "Dogfooding is using your own product internally. Learn why teams do it, where it misleads, and how product managers run an effective internal program.",
+    keywords: [
+      "what is dogfooding",
+      "eat your own dog food",
+      "internal product testing",
+      "dogfooding product management"
+    ],
+    accentColor: "#0F766E",
+    relatedCaseStudyIds: [
+      "cs-73",
+      "cs-50"
+    ],
+    updatedAt: "2026-12-26",
+    publishedAt: "2026-12-26",
+    faqs: [
+      {
+        question: "Where does the term dogfooding come from?",
+        answer: "The phrase \"eating your own dog food\" is commonly traced to a 1988 internal Microsoft email from Paul Maritz urging more internal use of the company's products. Other origin stories involving pet food advertising exist, but they are not well documented."
+      },
+      {
+        question: "Is dogfooding enough to validate a product?",
+        answer: "No. Employees know the product intimately, tolerate rough edges and rarely match the customer's context, so internal approval is a weak signal of market demand. Treat dogfooding as a way to find defects and friction early, then validate with real customers."
+      },
+      {
+        question: "What products are hard to dogfood?",
+        answer: "Products for roles or situations your team does not share, such as clinical tools, restaurant software or tools for a specific industry. In those cases, pair internal use with structured customer observation and embedded design partners."
       }
     ],
   },
