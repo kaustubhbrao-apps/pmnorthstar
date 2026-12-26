@@ -555,6 +555,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#9B8FFF",
   },
   {
+    slug: "what-is-dogfooding",
+    question: "What is dogfooding?",
+    shortAnswer: "Dogfooding means a company's own people use its product in real work before and after customers do. It surfaces bugs, friction and missing features early, and builds team empathy, but it is a biased sample and never replaces testing with real customers.",
+    category: "Product Management",
+    accentColor: "#0F766E",
+    publishedAt: "2026-12-26",
+  },
+  {
     slug: "what-is-feature-creep",
     question: "What is feature creep?",
     shortAnswer: "Feature creep is the gradual, uncontrolled expansion of a product's feature set beyond its original scope — typically driven by customer requests, competitor pressure, or internal enthusiasm rather than a coherent strategy. Each individual feature seems reasonable; the cumulative result is a bloated product that is hard to use, slow to ship, and expensive to maintain.",
