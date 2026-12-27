@@ -3300,6 +3300,25 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
+    id: "cs-168",
+    company: "Urban Company",
+    title: "Urban Company: The Full-Stack Standardization of Home Services",
+    category: "Product",
+    description: "How Abhiraj Bhal rejected the Craigslist lead-gen model to build standardized training, fixed pricing, and vertical integration for home services.",
+    logo: "🔧",
+    outcome: "Serving over 10 million households across India and the UAE, becoming India's undisputed home services category leader.",
+    year: 2014,
+    tags: [
+      "Marketplace",
+      "India",
+      "Operations",
+      "Full-Stack",
+      "Consumer"
+    ],
+    region: "India",
+    publishedAt: "2026-10-09",
+  },
+  {
     id: "cs-186",
     company: "Turntable.fm",
     title: "Turntable.fm: The Synchronous Virtual DJ Room That Music Royalties Killed",
@@ -3416,25 +3435,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Postgres",
       "PLG"
     ],
-    publishedAt: "2026-10-09",
-  },
-  {
-    id: "cs-168",
-    company: "Urban Company",
-    title: "Urban Company: The Full-Stack Standardization of Home Services",
-    category: "Product",
-    description: "How Abhiraj Bhal rejected the Craigslist lead-gen model to build standardized training, fixed pricing, and vertical integration for home services.",
-    logo: "🔧",
-    outcome: "Serving over 10 million households across India and the UAE, becoming India's undisputed home services category leader.",
-    year: 2014,
-    tags: [
-      "Marketplace",
-      "India",
-      "Operations",
-      "Full-Stack",
-      "Consumer"
-    ],
-    region: "India",
     publishedAt: "2026-10-09",
   },
   {
@@ -3558,6 +3558,23 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "mobile"
     ],
     publishedAt: "2026-12-25",
+  },
+  {
+    id: "cs-twitch-gaming-pivot-26",
+    company: "Twitch",
+    title: "Twitch: Shutting Down Justin.tv to Bet on Gaming",
+    category: "Strategy",
+    description: "Justin.tv was a general-purpose live video site. Its gaming category kept outgrowing everything else, so the team spun it out as Twitch, later closed Justin.tv entirely, and sold the company to Amazon.",
+    logo: "🎮",
+    outcome: "Amazon announced its acquisition of Twitch in August 2014 for roughly $970M in cash.",
+    year: 2011,
+    tags: [
+      "pivot",
+      "live-streaming",
+      "gaming",
+      "community"
+    ],
+    publishedAt: "2026-12-27",
   },
   {
     id: "cs-uber-2011-843",

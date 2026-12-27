@@ -663,6 +663,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#0F9D58",
   },
   {
+    slug: "what-is-prompt-engineering",
+    question: "What is prompt engineering?",
+    shortAnswer: "Prompt engineering is the practice of designing the instructions, context and examples given to a language model so it reliably produces the output you need. For product teams it is less about clever wording and more about specifying the task clearly, testing against real cases and iterating on measured results.",
+    category: "AI",
+    accentColor: "#7C3AED",
+    publishedAt: "2026-12-27",
+  },
+  {
     slug: "what-is-rag",
     question: "What is RAG (retrieval-augmented generation)?",
     shortAnswer: "RAG retrieves relevant documents from your own data and puts them in the model's context before it answers, so responses are grounded in your sources rather than only in training data. It's the standard way to make a general model answer accurately about specific, private or recent information.",

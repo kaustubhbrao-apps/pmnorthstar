@@ -3262,6 +3262,42 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-is-prompt-engineering",
+    question: "What is prompt engineering?",
+    shortAnswer: "Prompt engineering is the practice of designing the instructions, context and examples given to a language model so it reliably produces the output you need. For product teams it is less about clever wording and more about specifying the task clearly, testing against real cases and iterating on measured results.",
+    bodyHtml: "<h2>What it actually is</h2>\n<p>A language model produces output based on what it is given. Prompt engineering is the deliberate design of that input: the instructions, the background information, the examples and the format you want back. It is closer to writing a clear brief for a capable but literal colleague than to programming.</p>\n<h2>The core techniques</h2>\n<ul>\n<li><strong>Be specific about the task and the audience.</strong> State what the output is for, who will read it, and what a good result looks like.</li>\n<li><strong>Give examples.</strong> A few sample inputs and outputs often communicate format and tone better than a paragraph of description.</li>\n<li><strong>Specify the output format.</strong> If a downstream system parses the result, say exactly what structure it must have.</li>\n<li><strong>Provide the relevant context.</strong> The model can only use what it is given or has learned, so supply the documents, rules and constraints it needs.</li>\n<li><strong>Break complex tasks into steps.</strong> Splitting a task into stages, or asking the model to work through reasoning before answering, can improve reliability on harder problems.</li>\n<li><strong>Say what to do when unsure.</strong> Allowing the model to decline or flag uncertainty reduces confident wrong answers.</li>\n</ul>\n<h2>Why wording is the smaller part</h2>\n<p>Teams often over-invest in phrasing and under-invest in measurement. A prompt change that improves one example can quietly worsen ten others. The durable practice is to build a set of test cases, define how outputs will be judged, and change the prompt only when the results improve. See <a href=\"/answers/what-are-llm-evals\">what are LLM evals</a> for how that works in practice.</p>\n<p>Models also change. A prompt tuned tightly to one model version can behave differently on the next, so prompts should be treated as versioned assets with tests, not as one-off text.</p>\n<h2>Where prompting stops being enough</h2>\n<p>Prompts have limits. If the model lacks knowledge, retrieval may be the right fix; see <a href=\"/answers/fine-tuning-vs-rag\">fine-tuning vs RAG</a>. If it needs to take actions, you are designing an agent, not just a prompt. And if the failure is a missing capability, no amount of rewording will supply it.</p>\n<h2>What product managers should do</h2>\n<p>Own the task definition and the success criteria, since those are product decisions. Collect real user inputs for testing, including the awkward ones. Review failures rather than successes. And treat prompt changes like code changes: reviewed, tested and reversible.</p>\n",
+    category: "AI",
+    metaTitle: "What Is Prompt Engineering? A Practical Guide for Product Teams",
+    metaDescription: "Prompt engineering means designing the instructions, context and examples a model receives. What it covers, common techniques, and why evals matter more than clever wording.",
+    keywords: [
+      "what is prompt engineering",
+      "prompt engineering explained",
+      "prompting techniques",
+      "LLM prompts for product managers"
+    ],
+    accentColor: "#7C3AED",
+    relatedCaseStudyIds: [
+      "cs-29",
+      "cs-claude-5-26"
+    ],
+    updatedAt: "2026-12-27",
+    publishedAt: "2026-12-27",
+    faqs: [
+      {
+        question: "Is prompt engineering a real job or a passing trend?",
+        answer: "The skill is real and durable; the job title is less so. Writing clear task specifications, choosing examples and testing outputs is now part of the work of product managers, engineers and domain experts who build with models, rather than a standalone role at most companies."
+      },
+      {
+        question: "What is the difference between prompt engineering and context engineering?",
+        answer: "Prompt engineering focuses on the wording and structure of the instructions. Context engineering is broader: deciding everything the model sees, including retrieved documents, tool results, memory and conversation history. Good prompts are one part of good context."
+      },
+      {
+        question: "How do you know if a prompt is good?",
+        answer: "Test it against a set of representative and difficult inputs and score the outputs against criteria you defined in advance. A prompt that looks good on three hand-picked examples can fail on real traffic, so repeatable evaluation beats intuition."
+      }
+    ],
+  },
+  {
     slug: "what-is-rag",
     question: "What is RAG (retrieval-augmented generation)?",
     shortAnswer: "RAG retrieves relevant documents from your own data and puts them in the model's context before it answers, so responses are grounded in your sources rather than only in training data. It's the standard way to make a general model answer accurately about specific, private or recent information.",
