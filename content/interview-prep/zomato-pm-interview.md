@@ -7,7 +7,7 @@ title: "Zomato PM Interview: Product Sense Cases, Blinkit and Questions"
 eyebrow: "Zomato and Blinkit product manager interview guide"
 summary: "Zomato does not publish its PM process. Candidate reports describe a recruiter conversation and one or more deep product rounds on ownership, estimation and company fit, and prep guides show a heavy tilt towards product design and strategy cases on food delivery, Blinkit's quick commerce and District. Interviewers probe for clear ownership, trade-offs and metrics."
 metaTitle: "Zomato PM Interview Questions, Blinkit Cases and Prep Path (2026)"
-metaDescription: "The Zomato and Blinkit product manager interview from candidate reports: rounds, product sense and strategy cases, estimation and metrics questions with examples, plus a free study path."
+metaDescription: "Zomato and Blinkit PM interview from candidate reports: rounds, product sense and strategy cases, real questions and a free study path."
 keywords:
   - "Zomato PM interview"
   - "Zomato product manager interview"

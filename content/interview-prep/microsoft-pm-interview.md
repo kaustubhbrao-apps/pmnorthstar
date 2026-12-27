@@ -7,7 +7,7 @@ title: "Microsoft PM Interview: Rounds, the As-Appropriate Interview and Questio
 eyebrow: "Microsoft product manager interview guide"
 summary: "Microsoft's PM process usually runs a recruiter screen, a hiring manager or technical screen, then a loop of four to six interviews of 45 to 60 minutes covering technical depth, product sense, execution and behaviour. A final As-Appropriate interview with a senior leader goes to some candidates and carries real weight. Growth mindset comes up throughout."
 metaTitle: "Microsoft PM Interview Questions, Rounds and AA Interview (2026)"
-metaDescription: "The Microsoft product manager interview process: screens, the four to six round loop, the As-Appropriate interview, growth mindset, technical PM questions, real examples and a free study path."
+metaDescription: "Microsoft PM interview guide: screens, the four to six round loop, the As-Appropriate interview, technical PM questions and a study path."
 keywords:
   - "Microsoft PM interview"
   - "Microsoft product manager interview"

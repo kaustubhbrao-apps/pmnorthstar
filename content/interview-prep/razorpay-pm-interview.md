@@ -7,7 +7,7 @@ title: "Razorpay PM Interview: The Six Skills Razorpay Tests, With Questions"
 eyebrow: "Razorpay product manager interview guide"
 summary: "Razorpay has written publicly about how it hires PMs. It assesses six skill areas: product thinking, problem solving, business acumen, technology grounding, strategic thinking and planning, and data analytics. Its own sample questions range from designing a delivery app for Swiggy to diagnosing a 10 percent conversion drop on Flipkart and pricing Swiggy Super."
 metaTitle: "Razorpay PM Interview Questions and the 6 Skills It Tests (2026)"
-metaDescription: "How Razorpay hires product managers, from Razorpay's own blog: the six skill areas it assesses, its sample interview questions, the fintech context to know and a free study path."
+metaDescription: "How Razorpay hires PMs, from Razorpay's own blog: the six skills it tests, its sample interview questions and a free study path."
 keywords:
   - "Razorpay PM interview"
   - "Razorpay product manager interview"

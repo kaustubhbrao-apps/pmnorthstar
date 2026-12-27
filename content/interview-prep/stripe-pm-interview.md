@@ -7,7 +7,7 @@ title: "Stripe PM Interview: Product Critique, Technical Depth and Questions"
 eyebrow: "Stripe product manager interview guide"
 summary: "Stripe's PM process is reported as a recruiter screen, two product interviews of about 45 minutes (one scenario, one critique of an app you choose), then an onsite of four interviews covering technical and execution, estimation and analytics, product and design sense, and behaviour, plus a product concept presentation. Stripe hires PMs who are comfortable going deep on APIs."
 metaTitle: "Stripe PM Interview Questions, Process and Prep Path (2026)"
-metaDescription: "How the Stripe product manager interview works: product critique, technical and API questions, estimation, the concept presentation, real example questions and a free study path."
+metaDescription: "Stripe PM interview guide: product critique, technical and API questions, estimation, the concept presentation and a free study path."
 keywords:
   - "Stripe PM interview"
   - "Stripe product manager interview"

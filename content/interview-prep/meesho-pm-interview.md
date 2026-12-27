@@ -7,7 +7,7 @@ title: "Meesho PM Interview: SQL Assessment, Product Round and APM Questions"
 eyebrow: "Meesho product manager and APM interview guide"
 summary: "Meesho does not publish its PM process. A reported APM loop ran three rounds: an online SQL assessment, a live SQL session with an interviewer, and a product round combining product sense (a favourite product and why it grew) with a root-cause case on falling orders. SQL and structured diagnosis carry real weight."
 metaTitle: "Meesho PM Interview Questions, APM Rounds and SQL (2026)"
-metaDescription: "The Meesho product manager and APM interview from candidate reports: SQL assessment, live SQL, product sense and root-cause cases, social commerce context and a free study path."
+metaDescription: "Meesho PM and APM interview guide: SQL assessment, live SQL, product sense and root-cause rounds, real questions and a free study path."
 keywords:
   - "Meesho PM interview"
   - "Meesho product manager interview"

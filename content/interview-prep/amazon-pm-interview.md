@@ -7,7 +7,7 @@ title: "Amazon PM Interview: Leadership Principles, Writing Exercise and Loop Gu
 eyebrow: "Amazon product manager interview guide"
 summary: "Amazon's own interview prep page lays out the PM process: an hour-long phone screen with a senior leader, a writing assessment due two days before the loop, then five interviews of 55 minutes each with members of the product management community. Behavioural questions tied to the Leadership Principles run through every round, and Amazon says it will not ask brain teasers."
 metaTitle: "Amazon PM Interview Questions, Leadership Principles and Loop (2026)"
-metaDescription: "The Amazon product manager interview process from Amazon's own prep page: phone screen, writing assessment, five-round loop, Leadership Principles questions, STAR answers and a free study path."
+metaDescription: "Amazon PM interview from Amazon's own prep page: phone screen, writing assessment, five-round loop, Leadership Principles questions and a study path."
 keywords:
   - "Amazon PM interview"
   - "Amazon product manager interview"

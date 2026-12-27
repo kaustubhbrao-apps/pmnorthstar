@@ -7,7 +7,7 @@ title: "Airbnb PM Interview: Case Study Presentation, Core Values and Questions"
 eyebrow: "Airbnb product manager interview guide"
 summary: "Airbnb's PM process runs a recruiter screen, a hiring manager screen with a product case and a peer PM screen. The onsite centres on a case study you receive about a week ahead and present to a panel of around five, followed by breakouts, plus five or six cross-functional interviews including core values rounds run by senior people outside your team."
 metaTitle: "Airbnb PM Interview Questions, Case Study and Core Values (2026)"
-metaDescription: "The Airbnb product manager interview process: screens, the take-home case study presentation, core values interviews, marketplace and experimentation questions with examples, and a free study path."
+metaDescription: "Airbnb PM interview guide: screens, the take-home case presentation, core values rounds, real marketplace questions and a free study path."
 keywords:
   - "Airbnb PM interview"
   - "Airbnb product manager interview"

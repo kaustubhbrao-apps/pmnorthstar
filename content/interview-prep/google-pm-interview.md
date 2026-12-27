@@ -7,7 +7,7 @@ title: "Google PM Interview: Process, Rounds, Questions and a Study Path"
 eyebrow: "Google product manager and APM interview guide"
 summary: "Google's PM loop runs a recruiter screen, a hiring manager screen built around a product case, then three to five interviews of about 45 minutes covering product vision, product analysis, strategy, execution and Googleyness and leadership. A hiring committee, not the interviewers, makes the final call and sets your level."
 metaTitle: "Google PM Interview Questions, Rounds and Prep Path (2026)"
-metaDescription: "The Google product manager interview process round by round: product sense, estimation, metrics, strategy and Googleyness questions with real examples, plus a free study path for Google PM and APM candidates."
+metaDescription: "Google PM interview guide: rounds, product sense, estimation, metrics, strategy and Googleyness questions with examples, plus a free study path."
 keywords:
   - "Google PM interview"
   - "Google product manager interview"

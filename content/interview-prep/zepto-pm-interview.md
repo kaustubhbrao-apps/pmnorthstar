@@ -7,7 +7,7 @@ title: "Zepto PM Interview: SQL Rounds, Product Cases and Questions"
 eyebrow: "Zepto product manager interview guide"
 summary: "Zepto's PM process, as reported by candidates, runs four to five rounds over one to two weeks: a written aptitude test with problem-solving scenarios, a past-experience round with SQL, product case rounds with harder SQL, a case plus experiment design, and a short senior leadership call. Weak SQL is described as a common reason candidates are cut."
 metaTitle: "Zepto PM Interview Questions, SQL Rounds and Process (2026)"
-metaDescription: "The Zepto product manager interview from candidate reports: aptitude test, SQL rounds, product cases, experiment design and the leadership round, with real questions and a free study path."
+metaDescription: "Zepto PM interview from candidate reports: aptitude test, SQL rounds, product cases, experiment design, real questions and a study path."
 keywords:
   - "Zepto PM interview"
   - "Zepto product manager interview"

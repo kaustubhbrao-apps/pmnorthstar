@@ -7,7 +7,7 @@ title: "Atlassian PM Interview: Craft Panel, Values Interview and Questions"
 eyebrow: "Atlassian product manager interview guide"
 summary: "Atlassian publishes how it interviews PMs. After a hiring manager conversation comes a panel of three interviews covering its product management expectations, plus a separate values interview, often run by someone from another team, that tests fit with Atlassian's values rather than the role. Communication is assessed in every conversation, not in one round."
 metaTitle: "Atlassian PM Interview Questions, Values Round and Process (2026)"
-metaDescription: "The Atlassian product manager interview process from Atlassian's own careers pages: hiring manager chat, three-interview craft panel, the values interview, what PMs are graded on and a free study path."
+metaDescription: "Atlassian PM interview from Atlassian's careers pages: hiring manager chat, three-interview panel, the values interview and a free study path."
 keywords:
   - "Atlassian PM interview"
   - "Atlassian product manager interview"

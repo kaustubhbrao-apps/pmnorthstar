@@ -7,7 +7,7 @@ title: "PhonePe PM Interview: What to Expect, Questions and Prep Path"
 eyebrow: "PhonePe product manager interview guide"
 summary: "PhonePe does not publish its PM process, and public candidate reports are thin. The one recent report we found described a conversation weighted towards career history and motivation, with some product strategy. PhonePe's PM postings ask for a strong point of view on the whole business and a clear grasp of cost and revenue implications, so prepare for unit economics as much as product design."
 metaTitle: "PhonePe PM Interview Questions and Prep Guide (2026)"
-metaDescription: "How to prepare for a PhonePe product manager interview: what is publicly known about the process, what PhonePe's PM roles ask for, UPI and fintech cases, and a free study path."
+metaDescription: "How to prepare for a PhonePe PM interview: what is known about the process, what its PM roles ask for, UPI cases and a free study path."
 keywords:
   - "PhonePe PM interview"
   - "PhonePe product manager interview"

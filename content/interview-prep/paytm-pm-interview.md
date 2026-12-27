@@ -7,7 +7,7 @@ title: "Paytm PM Interview: Hiring Manager, Business and Engineering Rounds"
 eyebrow: "Paytm product manager interview guide"
 summary: "Paytm's PM process is reported as three to four rounds: a 25 to 30 minute hiring manager screen on your past work and knowledge of Paytm, a business understanding round on strategy and competition, and an engineering understanding round on technical trade-offs, tech debt and the product and software development lifecycle."
 metaTitle: "Paytm PM Interview Questions, Rounds and Prep Path (2026)"
-metaDescription: "The Paytm product manager interview process: hiring manager screen, business understanding and engineering understanding rounds, payments and super-app questions with examples, and a free study path."
+metaDescription: "Paytm PM interview guide: hiring manager, business understanding and engineering rounds, payments questions with examples and a study path."
 keywords:
   - "Paytm PM interview"
   - "Paytm product manager interview"

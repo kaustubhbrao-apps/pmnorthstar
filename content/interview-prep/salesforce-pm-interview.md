@@ -7,7 +7,7 @@ title: "Salesforce PM Interview: Panel Presentation, Rounds and Questions"
 eyebrow: "Salesforce product manager interview guide"
 summary: "Salesforce's PM process is reported as a recruiter call, a 50 to 60 minute hiring manager interview with product and technical questions, a take-home product proposal presented to a panel of stakeholders for about an hour, and team interviews that probe estimation, technical problems and decision-making. Enterprise thinking and customer focus run through all of it."
 metaTitle: "Salesforce PM Interview Questions, Presentation and Process (2026)"
-metaDescription: "The Salesforce product manager interview process: recruiter and hiring manager screens, the take-home panel presentation, enterprise SaaS questions with examples for Hyderabad and Bengaluru candidates, and a free study path."
+metaDescription: "Salesforce PM interview guide: screens, the take-home panel presentation, enterprise SaaS questions with examples and a free study path."
 keywords:
   - "Salesforce PM interview"
   - "Salesforce product manager interview"

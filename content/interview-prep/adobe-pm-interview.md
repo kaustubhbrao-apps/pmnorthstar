@@ -7,7 +7,7 @@ title: "Adobe PM Interview: Presentation Round, Product Design and Questions"
 eyebrow: "Adobe product manager interview guide"
 summary: "Adobe's PM process is reported as a recruiter call, an HR or hiring manager call with some design or strategy questions, then an onsite of about four interviews with senior PMs covering product design, strategy, analytics and behaviour. A distinctive piece is a 20-minute presentation on a past project followed by 45 minutes of questions, with about five days to prepare."
 metaTitle: "Adobe PM Interview Questions, Presentation Round and Process (2026)"
-metaDescription: "The Adobe product manager interview process: screens, onsite rounds, the 20-minute project presentation, creative and AI product questions, examples for Noida and Bengaluru candidates and a free study path."
+metaDescription: "Adobe PM interview process: screens, the 20-minute project presentation, product design, strategy and analytics questions, plus a free study path."
 keywords:
   - "Adobe PM interview"
   - "Adobe product manager interview"

@@ -7,7 +7,7 @@ title: "Flipkart PM Interview: Rounds, APM Questions, Guesstimates and Prep Path
 eyebrow: "Flipkart product manager and APM interview guide"
 summary: "Flipkart's PM process is reported as seven or eight conversations in two phases. Phase one is an exploratory chat with a hiring manager and a technical screen with a peer. Phase two covers problem solving (with estimation), product thinking, business understanding, engineering understanding, team fit and culture fit. Expect India-scale e-commerce problems throughout."
 metaTitle: "Flipkart PM Interview Questions, APM Rounds and Guesstimates (2026)"
-metaDescription: "The Flipkart product manager and APM interview process: two phases, seven to eight rounds, guesstimates, product thinking, business and engineering rounds with real questions, plus a free study path."
+metaDescription: "Flipkart PM and APM interview guide: seven to eight rounds, guesstimates, product thinking, business and engineering rounds, real questions."
 keywords:
   - "Flipkart PM interview"
   - "Flipkart product manager interview"

@@ -7,7 +7,7 @@ title: "Uber PM Interview: Business Phone Screen, Jam Session and Onsite Guide"
 eyebrow: "Uber product manager interview guide"
 summary: "Uber's PM process starts with a recruiter chat, then a Business Phone Screen with a hiring manager that decides whether you advance. Next comes a Jam Session (a live brainstorm, or a take-home and presentation for group PMs) and an onsite of three to five interviews scored on Product Insight and Vision, Impact and Execution, Leadership and Scope, and Technical Depth."
 metaTitle: "Uber PM Interview Questions, Jam Session and Rounds (2026)"
-metaDescription: "The Uber product manager interview process: TA chat, Business Phone Screen, Jam Session, onsite competencies, marketplace and metrics questions with real examples, plus a free study path."
+metaDescription: "Uber PM interview guide: TA chat, Business Phone Screen, Jam Session, the four onsite competencies, real questions and a free study path."
 keywords:
   - "Uber PM interview"
   - "Uber product manager interview"

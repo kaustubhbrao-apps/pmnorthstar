@@ -7,7 +7,7 @@ title: "Swiggy PM Interview: Rounds, Instamart Cases and Questions"
 eyebrow: "Swiggy product manager interview guide"
 summary: "Swiggy does not publish a fixed PM process, and candidate reports vary: one to four case rounds plus HR for full-time roles. The cases cluster around estimation, quick commerce, category growth, metric diagnosis and product design, followed by a resume deep dive and an HR conversation. Every answer is expected to keep customers, restaurants and delivery partners in view."
 metaTitle: "Swiggy PM Interview Questions, Rounds and Prep Path (2026)"
-metaDescription: "The Swiggy product manager interview from candidate reports: rounds, Instamart and food delivery cases, guesstimates, metric drops and product design questions, plus a free study path."
+metaDescription: "Swiggy PM interview from candidate reports: rounds, Instamart and food delivery cases, guesstimates, metric drops and a free study path."
 keywords:
   - "Swiggy PM interview"
   - "Swiggy product manager interview"

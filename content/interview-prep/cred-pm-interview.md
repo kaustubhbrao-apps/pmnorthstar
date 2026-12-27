@@ -7,7 +7,7 @@ title: "CRED PM Interview: What to Expect and How to Prepare"
 eyebrow: "CRED product manager interview guide"
 summary: "CRED does not publish its PM interview process and candidate reports are scarce, so treat any round-by-round claim with care. What its PM job postings consistently ask for is clearer: end-to-end ownership of consumer products in regulated finance, data-driven metrics and funnels, close work with risk, compliance and engineering, and a high bar on design and craft."
 metaTitle: "CRED PM Interview Questions and Prep Guide (2026)"
-metaDescription: "How to prepare for a CRED product manager interview: what CRED's PM roles ask for, the design-led product culture, fintech cases on rewards, engagement and monetisation, and a free study path."
+metaDescription: "How to prepare for a CRED PM interview: what CRED's PM roles ask for, its design-led culture, fintech practice cases and a free study path."
 keywords:
   - "CRED PM interview"
   - "CRED product manager interview"
