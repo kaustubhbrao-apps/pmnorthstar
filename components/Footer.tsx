@@ -8,6 +8,7 @@ const navLinks: Array<{ label: string; href: string }> = [
   { label: "Case studies", href: "/#casestudies" },
   { label: "Answers", href: "/answers" },
   { label: "Topics", href: "/topics" },
+  { label: "Interview prep", href: "/interview-prep" },
   { label: "Compare", href: "/compare" },
   { label: "Playlists", href: "/#playlists" },
   { label: "AI Decoded", href: "/ai-decoded" },

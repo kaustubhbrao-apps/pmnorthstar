@@ -2,7 +2,7 @@
 //
 // Run via: npx tsx scripts/sync-content.ts
 //
-// Reads every file in content/{topics,answers,comparisons,books,case-studies}/
+// Reads every file in content/{topics,answers,comparisons,books,case-studies,interview-prep}/
 // and regenerates the corresponding data/*.ts file. The data files are
 // auto-generated artifacts — markdown is the source of truth.
 //
@@ -1001,6 +1001,133 @@ function syncPlaylists() {
   }
 }
 
+// ─── INTERVIEW PREP ─────────────────────────────────────────────────────
+// Company-wise PM interview prep paths. One markdown file per company in
+// content/interview-prep/. The body is the long-form guide (process, rounds,
+// question types, what the company values) and is pre-rendered here, like
+// answers. studyPath is an ordered reading list through the site's own case
+// studies, answers and comparisons; every ref is checked below so a renamed
+// or unpublished piece fails the sync instead of shipping a dead link.
+function syncInterviewPrep() {
+  const entries = readAll(path.join(CONTENT, "interview-prep"));
+  const caseIds = new Set(
+    readAll(path.join(CONTENT, "case-studies")).map((e) => String(e.data.id))
+  );
+  const answerSlugs = new Set(
+    readAll(path.join(CONTENT, "answers")).map((e) => String(e.data.slug ?? e.slug))
+  );
+  const compareSlugs = new Set(
+    readAll(path.join(CONTENT, "comparisons")).map((e) => String(e.data.slug ?? e.slug))
+  );
+  const problems: string[] = [];
+
+  const body = entries
+    .sort((a, b) => (a.data.order ?? 999) - (b.data.order ?? 999))
+    .map((e) => {
+      const d = e.data;
+      const html = marked.parse(e.body, { async: false }) as string;
+      for (const step of d.studyPath ?? []) {
+        const ok =
+          (step.kind === "case" && caseIds.has(step.ref)) ||
+          (step.kind === "answer" && answerSlugs.has(step.ref)) ||
+          (step.kind === "compare" && compareSlugs.has(step.ref));
+        if (!ok) problems.push(`${e.slug}: unknown ${step.kind} "${step.ref}"`);
+      }
+      const fields: string[] = [];
+      fields.push(`    slug: ${ts(d.slug)}`);
+      fields.push(`    company: ${ts(d.company)}`);
+      fields.push(`    region: ${ts(d.region)}`);
+      fields.push(`    title: ${ts(d.title)}`);
+      fields.push(`    eyebrow: ${ts(d.eyebrow)}`);
+      fields.push(`    summary: ${ts(d.summary)}`);
+      fields.push(`    bodyHtml: ${ts(html)}`);
+      fields.push(`    metaTitle: ${ts(d.metaTitle)}`);
+      fields.push(`    metaDescription: ${ts(d.metaDescription)}`);
+      fields.push(`    keywords: ${tsArr(d.keywords, 6)}`);
+      fields.push(`    accentColor: ${ts(d.accentColor)}`);
+      fields.push(`    roles: ${tsArr(d.roles, 6)}`);
+      fields.push(`    rounds: ${ts(d.rounds)}`);
+      fields.push(`    focus: ${tsArr(d.focus, 6)}`);
+      fields.push(`    studyPath: ${tsObjArr(d.studyPath, 6)}`);
+      fields.push(`    sources: ${tsObjArr(d.sources, 6)}`);
+      fields.push(`    updatedAt: ${ts(d.updatedAt)}`);
+      if (d.publishedAt) fields.push(`    publishedAt: ${ts(d.publishedAt)}`);
+      if (d.faqs) fields.push(`    faqs: ${tsObjArr(d.faqs, 6)}`);
+      return `  {\n${fields.join(",\n")},\n  }`;
+    })
+    .join(",\n");
+
+  if (problems.length) {
+    throw new Error(`interview-prep: broken study path refs\n  ${problems.join("\n  ")}`);
+  }
+
+  const out = `${HEADER}
+export interface PrepFAQ {
+  question: string;
+  answer: string;
+}
+
+export interface PrepStep {
+  // case = case study id, answer = answer slug, compare = comparison slug
+  kind: "case" | "answer" | "compare";
+  ref: string;
+  // One line on why this piece is on the path for this company.
+  why: string;
+}
+
+export interface PrepSource {
+  label: string;
+  url: string;
+}
+
+export interface InterviewPrep {
+  slug: string;
+  company: string;
+  region: "Global" | "India";
+  title: string;
+  eyebrow: string;
+  // 40-60 words: the loop in one paragraph. Shown first, quotable alone.
+  summary: string;
+  bodyHtml: string;
+  metaTitle: string;
+  metaDescription: string;
+  keywords: string[];
+  accentColor: string;
+  roles: string[];
+  // Human-readable count, e.g. "5 to 7".
+  rounds: string;
+  // The three or four things the loop leans on hardest.
+  focus: string[];
+  studyPath: PrepStep[];
+  sources: PrepSource[];
+  updatedAt: string;
+  publishedAt?: string;
+  faqs?: PrepFAQ[];
+}
+
+export const interviewPreps: InterviewPrep[] = [
+${body},
+];
+
+export const isPrepPublished = (p: InterviewPrep, now: Date = new Date()): boolean =>
+  !p.publishedAt || new Date(p.publishedAt) <= now;
+
+export const publishedPreps = (now: Date = new Date()): InterviewPrep[] =>
+  interviewPreps.filter((p) => isPrepPublished(p, now));
+
+export const getPrepBySlug = (slug: string): InterviewPrep | undefined => {
+  const p = interviewPreps.find((x) => x.slug === slug);
+  return p && isPrepPublished(p) ? p : undefined;
+};
+
+export const PREP_LAST_UPDATED = ${ts(
+    entries.map((e) => String(e.data.updatedAt ?? "")).sort().pop() || new Date().toISOString().slice(0, 10)
+  )};
+`;
+  fs.writeFileSync(path.join(DATA, "interviewPrep.ts"), out, "utf8");
+  console.log(`\u2713 data/interviewPrep.ts (${entries.length} entries)`);
+}
+
 function writeInventoryCounts() {
   const out = `// ⚠️ AUTO-GENERATED - DO NOT EDIT BY HAND.
 // This file exports only the numerical counts for site inventory
@@ -1044,6 +1171,7 @@ function main() {
   syncAIDecodedManifest();
   syncDrills();
   syncPlaylists();
+  syncInterviewPrep();
   
   writeInventoryCounts();
   

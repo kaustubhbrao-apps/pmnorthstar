@@ -75,6 +75,15 @@ export function buildLlmsFull(now: Date = new Date()): string {
     out += `${t.body}\n\n---\n\n`;
   });
 
+  const prepsFull = readAll(path.join(CONTENT, "interview-prep"), now);
+  out += `## PM interview prep by company (${prepsFull.length})\n\n`;
+  prepsFull.forEach((p) => {
+    out += `### ${p.data.title}\n`;
+    out += `URL: ${SITE}/interview-prep/${p.data.slug ?? p.slug}\n`;
+    out += `Summary: ${p.data.summary}\n\n`;
+    out += `${p.body}\n\n---\n\n`;
+  });
+
   const answersFull = readAll(path.join(CONTENT, "answers"), now);
   out += `## Answers (${answersFull.length})\n\n`;
   answersFull.forEach((a) => {
@@ -149,6 +158,7 @@ export function buildLlmsIndex(now: Date = new Date()): string {
   const drills = readAll(path.join(CONTENT, "drills"), now);
   const books = readAll(path.join(CONTENT, "books"), now);
   const answers = readAll(path.join(CONTENT, "answers"), now);
+  const preps = readAll(path.join(CONTENT, "interview-prep"), now);
 
   let out = `# northstar\n\n`;
   out += `> A free, opinionated product management library: ${caseStudies.length} long-form case studies, `;
@@ -166,6 +176,7 @@ export function buildLlmsIndex(now: Date = new Date()): string {
   out += `## Sections\n\n`;
   out += `- [Case studies](${SITE}/#casestudies) (${caseStudies.length}): Long-form deep dives on real product decisions at Apple, Airbnb, Spotify, Figma, Zerodha, CRED, Razorpay and others. Each runs through company context, the core problem, the decision, execution, results, ripple effects and lessons. URLs are \`${SITE}/case-study/{slug}\`; every case study is enumerated with its summary under "Case studies" below.\n`;
   out += `- [Answers](${SITE}/answers) (${answers.length}): Direct answers to specific product questions — each opens with a self-contained definition, then covers where the idea breaks down, and links to case studies that show it in practice.\n`;
+  out += `- [PM interview prep](${SITE}/interview-prep) (${preps.length}): Company-wise product manager interview guides for Google, Meta, Amazon, Microsoft, Flipkart, Swiggy, Zomato, Razorpay and others. Each covers the interview process and rounds, question types with examples, what interviewers grade, and a study path through northstar's case studies, with sources cited.\n`;
   out += `- [Topics](${SITE}/topics) (${topics.length}): Case studies grouped by the pattern they demonstrate, for readers who want the shape of a decision across several companies rather than one.\n`;
   out += `- [Compare](${SITE}/compare) (${comparisons.length}): Two companies in the same market that made opposite bets, broken down side by side on model, positioning, execution and outcome, each ending in a verdict.\n`;
   out += `- [Books](${SITE}/book) (${books.length}): Original long-form reviews of product, startup and management books — argument, key concepts, who it is genuinely for, and what to pair it with.\n`;
@@ -187,6 +198,14 @@ export function buildLlmsIndex(now: Date = new Date()): string {
     out += `## Topic collections\n\n`;
     topics.forEach((t) => {
       out += `- [${t.data.title}](${SITE}/topics/${t.data.slug ?? t.slug}): ${t.data.metaDescription ?? t.data.eyebrow ?? ""}\n`;
+    });
+    out += `\n`;
+  }
+
+  if (preps.length) {
+    out += `## PM interview prep by company\n\n`;
+    preps.forEach((p) => {
+      out += `- [${p.data.title}](${SITE}/interview-prep/${p.data.slug ?? p.slug}): ${p.data.summary ?? ""}\n`;
     });
     out += `\n`;
   }

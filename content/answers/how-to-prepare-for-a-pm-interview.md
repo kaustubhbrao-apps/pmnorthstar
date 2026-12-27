@@ -25,6 +25,8 @@ faqs:
     answer: "Use real situations where you owned an outcome under ambiguity, whatever your title was. A migration you led, a process you changed, a product decision you influenced. Specificity beats title — a vague story from a PM role loses to a detailed one from an engineering role."
 ---
 
+Preparing for a specific company? Our [company-wise PM interview guides](/interview-prep) cover the rounds and real question types at Google, Meta, Amazon, Flipkart, Swiggy, Razorpay and more, each with a study path.
+
 ## The question types
 
 **Product sense.** Design something for someone, improve an existing product, decide between options. Testing whether you think about users before features.

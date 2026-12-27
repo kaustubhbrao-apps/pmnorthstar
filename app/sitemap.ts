@@ -11,6 +11,7 @@ import { books, getBookSlug, BOOKS_LAST_UPDATED } from "@/data/books";
 import { getAllAIDecodedArticles } from "@/lib/ai-decoded";
 import { publishedDrills } from "@/data/drills";
 import { publishedAnswers } from "@/data/answers";
+import { publishedPreps, PREP_LAST_UPDATED } from "@/data/interviewPrep";
 import { YC_STUDY } from "@/data/yc-study";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://pmnorthstar.in";
@@ -80,6 +81,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
+      url: `${SITE_URL}/interview-prep`,
+      lastModified: new Date(PREP_LAST_UPDATED),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
       url: `${SITE_URL}/compare`,
       lastModified: now,
       changeFrequency: "weekly",
@@ -127,6 +134,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     routes.push({
       url: `${SITE_URL}/answers/${answer.slug}`,
       lastModified: new Date(answer.updatedAt),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    });
+  }
+
+  // Company-wise PM interview prep guides. lastModified is each guide's own
+  // updatedAt, bumped when the guide is reviewed.
+  for (const prep of publishedPreps(now)) {
+    routes.push({
+      url: `${SITE_URL}/interview-prep/${prep.slug}`,
+      lastModified: new Date(prep.updatedAt),
       changeFrequency: "monthly",
       priority: 0.8,
     });
