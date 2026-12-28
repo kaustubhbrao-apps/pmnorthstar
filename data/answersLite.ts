@@ -671,6 +671,14 @@ export const answersLite: AnswerLite[] = [
     publishedAt: "2026-12-27",
   },
   {
+    slug: "what-is-prompt-injection",
+    question: "What is prompt injection?",
+    shortAnswer: "Prompt injection is an attack in which text the model reads, from a user or from content it retrieves, contains instructions that override or redirect what the builder intended. It works because language models do not reliably separate trusted instructions from untrusted data, so the practical defense is to limit what a compromised model can do, not to expect it to always refuse.",
+    category: "AI",
+    accentColor: "#DC2626",
+    publishedAt: "2026-12-28",
+  },
+  {
     slug: "what-is-rag",
     question: "What is RAG (retrieval-augmented generation)?",
     shortAnswer: "RAG retrieves relevant documents from your own data and puts them in the model's context before it answers, so responses are grounded in your sources rather than only in training data. It's the standard way to make a general model answer accurately about specific, private or recent information.",
