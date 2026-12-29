@@ -656,6 +656,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#F3123C",
   },
   {
+    slug: "what-is-product-sense",
+    question: "What is product sense?",
+    shortAnswer: "Product sense is the ability to consistently judge what will be valuable to users and viable for the business: who the user is, what problem matters most, which solution is worth building and how you would know it worked. It's judgment that is trained by repeated exposure to users and outcomes, not an innate taste.",
+    category: "Product Management",
+    accentColor: "#7C3AED",
+    publishedAt: "2026-12-29",
+  },
+  {
     slug: "what-is-programmatic-seo",
     question: "What is programmatic SEO?",
     shortAnswer: "Programmatic SEO generates large numbers of landing pages from a structured dataset, each targeting a specific long-tail query. It works when you own data that genuinely answers those queries, and fails as thin-content spam when the pages are templates with the nouns swapped.",

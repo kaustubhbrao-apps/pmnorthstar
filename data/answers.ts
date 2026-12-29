@@ -3227,6 +3227,42 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-is-product-sense",
+    question: "What is product sense?",
+    shortAnswer: "Product sense is the ability to consistently judge what will be valuable to users and viable for the business: who the user is, what problem matters most, which solution is worth building and how you would know it worked. It's judgment that is trained by repeated exposure to users and outcomes, not an innate taste.",
+    bodyHtml: "<h2>A working definition</h2>\n<p>Product sense is the judgment that lets a product manager decide, with incomplete data, what is worth building. It covers four linked judgments: who the user is, which of their problems is most important, which solution is worth the cost of building, and what evidence would show it worked.</p>\n<p>It shows up less in having ideas and more in what you reject. A person with good product sense can look at ten plausible features and explain why nine of them don&#39;t matter yet.</p>\n<h2>What it&#39;s made of</h2>\n<p><strong>User empathy grounded in evidence.</strong> Not imagining a user, but knowing their context, workarounds and the moments where they struggle. <a href=\"/answers/how-to-run-customer-interviews\">Customer interviews</a> are the raw material.</p>\n<p><strong>Problem selection.</strong> Most weak product decisions are good solutions to minor problems. Strong ones start from sizing how often a problem occurs, how painful it is and whether anyone is already paying to solve it.</p>\n<p><strong>Solution trade-offs.</strong> Seeing the options, their costs and what each one rules out. This is where <a href=\"/answers/rice-vs-ice-prioritization\">prioritization frameworks</a> help structure a judgment, but they don&#39;t replace it.</p>\n<p><strong>Business viability.</strong> A solution users love but that can&#39;t be monetized, distributed or supported is incomplete. <a href=\"/case-study/stripe-developer-first\">Stripe&#39;s developer-first approach</a> worked because the user experience and the go-to-market were designed together.</p>\n<p><strong>Measurement.</strong> Deciding up front what result would change your mind, for example through a <a href=\"/answers/what-is-a-north-star-metric\">north star metric</a> and supporting guardrails.</p>\n<h2>How it&#39;s tested in interviews</h2>\n<p>Product sense questions are usually open-ended: &quot;How would you improve X?&quot; or &quot;Design a product for Y.&quot; Interviewers aren&#39;t checking for a particular answer. They watch for structure: you clarify the goal, pick a specific user segment, name several problems and choose one with a reason, propose distinct solutions and weigh them, then define success. The common failure is jumping straight to features before choosing a user.</p>\n<h2>How to build it</h2>\n<ul>\n<li><strong>Talk to users regularly.</strong> Judgment decays without fresh input.</li>\n<li><strong>Write down predictions.</strong> Before launch, record what you expect to happen and why. Compare later. This is the fastest feedback loop available.</li>\n<li><strong>Take products apart.</strong> Ask why a feature exists, who it&#39;s for and what the team gave up to build it. Studies like <a href=\"/case-study/dropbox-referral-loop\">Dropbox&#39;s referral loop</a> reward this kind of reading.</li>\n<li><strong>Review failures as carefully as wins.</strong> Most of the learning is in the gap between what you expected and what happened.</li>\n<li><strong>Practice articulating trade-offs aloud.</strong> If you can&#39;t explain why you chose A over B, the judgment probably isn&#39;t yet sound.</li>\n</ul>\n<h2>Common misreadings</h2>\n<p>Product sense is not having strong opinions, and it isn&#39;t design taste alone. Confidence without evidence is just preference. The real signal is being right more often than chance over many decisions, and updating quickly when you&#39;re not.</p>\n",
+    category: "Product Management",
+    metaTitle: "What Is Product Sense? Definition, Examples and How to Build It",
+    metaDescription: "Product sense is the judgment to pick the right problem and solution for the right user. What it consists of, how interviewers test it and how to build it.",
+    keywords: [
+      "what is product sense",
+      "product sense meaning",
+      "product sense interview",
+      "how to improve product sense"
+    ],
+    accentColor: "#7C3AED",
+    relatedCaseStudyIds: [
+      "cs-5",
+      "cs-27"
+    ],
+    updatedAt: "2026-12-29",
+    publishedAt: "2026-12-29",
+    faqs: [
+      {
+        question: "Is product sense a talent you're born with?",
+        answer: "No. It's pattern recognition built from watching users, shipping, and comparing predictions with what actually happened. People who seem to have natural taste have usually just done more reps and kept the feedback."
+      },
+      {
+        question: "How is product sense tested in PM interviews?",
+        answer: "Typically through open-ended prompts such as improving a product or designing one for a user group. Interviewers look for a clear choice of user, a prioritized problem, a few distinct solutions with trade-offs, and a way to measure success, rather than a specific right answer."
+      },
+      {
+        question: "What is the difference between product sense and product taste?",
+        answer: "Taste is the aesthetic and craft judgment about what feels good. Product sense is broader and includes taste but adds user insight, business viability and prioritization. A beautiful solution to an unimportant problem shows taste without product sense."
+      }
+    ],
+  },
+  {
     slug: "what-is-programmatic-seo",
     question: "What is programmatic SEO?",
     shortAnswer: "Programmatic SEO generates large numbers of landing pages from a structured dataset, each targeting a specific long-tail query. It works when you own data that genuinely answers those queries, and fails as thin-content spam when the pages are templates with the nouns swapped.",
