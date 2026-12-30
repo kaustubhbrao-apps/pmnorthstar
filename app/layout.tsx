@@ -10,6 +10,7 @@ import {
 import { ConsentBanner } from "@/components/ConsentBanner";
 import { NotificationToaster } from "@/components/NotificationToaster";
 import { UserStateProvider } from "@/components/UserStateProvider";
+import { ADSENSE_CLIENT } from "@/lib/adsense";
 import "./globals.css";
 
 // Self-hosted fonts via next/font/local, from the woff2 files in app/fonts/
@@ -177,6 +178,13 @@ export default function RootLayout({
         />
         <script
           dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }}
+        />
+        {/* Google AdSense loader and site verification code, as Google
+            gives it, in the head of every page. */}
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
+          crossOrigin="anonymous"
         />
       </head>
       <body>

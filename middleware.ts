@@ -84,7 +84,7 @@ function isGlobalRateLimited(ip: string, limit: number): boolean {
 // since the cost of throttling a real Googlebot is far higher than the
 // cost of a spoofer getting a larger quota.
 const SEARCH_CRAWLER_REGEX =
-  /googlebot|google-inspectiontool|google-extended|storebot-google|adsbot-google|bingbot|duckduckbot|yandexbot|baiduspider|applebot|slurp|petalbot/i;
+  /googlebot|google-inspectiontool|google-extended|storebot-google|adsbot-google|mediapartners-google|bingbot|duckduckbot|yandexbot|baiduspider|applebot|slurp|petalbot/i;
 
 // ─── AI assistants ───
 // Same treatment as search crawlers, for the same reason. Referrer data now
@@ -110,6 +110,7 @@ const AI_AGENT_REGEX =
 // SCRAPER_REGEX below would refuse, and both responses are small and cached.
 const ALWAYS_ALLOW = new Set([
   "/robots.txt",
+  "/ads.txt",
   "/sitemap.xml",
   "/feed.xml",
   `/${INDEXNOW_KEY}.txt`,

@@ -31,6 +31,7 @@ const NAV: { id: string; label: string; href: string; count?: number }[] = [
 
 // Surfaces that live behind the Menu pill rather than in the primary row.
 const MENU_EXTRA: { label: string; href: string; external?: boolean }[] = [
+  { label: "Directories", href: "/directories" },
   { label: "Topics", href: "/topics" },
   { label: "Answers", href: "/answers" },
   { label: "AI Decoded", href: "/ai-decoded" },
