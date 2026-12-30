@@ -72,4 +72,6 @@ export interface Directory {
   related?: string[]; // slugs of directories to link from this one
   // Questions built from an entry's facts, added to its hand-written FAQs.
   faqFor?: (e: DirEntry) => DirFaq[];
+  // Page title for an entry; a generic one is used when absent.
+  entryTitle?: (e: DirEntry) => string;
 }

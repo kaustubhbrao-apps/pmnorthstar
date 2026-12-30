@@ -260,6 +260,7 @@ export const hrSoftware: Directory = {
   related: ["saas-pricing", "pm-tools"],
   schemaType: "SoftwareApplication",
   disclaimer: "NorthStar is independent and is not paid by any vendor listed here. Prices change; confirm on the vendor's page or quote before you buy.",
+  entryTitle: (e) => `${e.name} Pricing: Cost for 20, 50 and 100 Employees`,
   faqFor: (e) => {
     const f = (l: string) => e.facts.find((x) => x.label === l)?.value;
     return [

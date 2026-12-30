@@ -750,6 +750,7 @@ export const executiveProgrammes: Directory = {
   updatedAt: C,
   related: ["pm-courses", "certifications"],
   schemaType: "Course",
+  entryTitle: (e) => `${e.org} ${e.name}: Fee, Duration, Eligibility`,
   faqFor: (e) => {
     const f = (l: string) => e.facts.find((x) => x.label === l)?.value;
     const out = [] as { question: string; answer: string }[];

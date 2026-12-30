@@ -312,6 +312,7 @@ export const pmCourses: Directory = {
   related: ["executive-programmes", "certifications"],
   schemaType: "Course",
   disclaimer: "NorthStar is independent and is not paid by any provider listed here. Fees and batches change; confirm on the provider's page before you pay.",
+  entryTitle: (e) => `${e.org} ${e.name}: Fee, Duration, Who It Suits`,
   faqFor: (e) => {
     const f = (l: string) => e.facts.find((x) => x.label === l)?.value;
     return [

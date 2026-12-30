@@ -247,6 +247,7 @@ export const mbaStipends: Directory = {
   related: ["executive-programmes", "pm-courses"],
   schemaType: "Thing",
   disclaimer: "Figures are as published by each school or reported from its release. NorthStar is independent and not affiliated with any school listed.",
+  entryTitle: (e) => `${e.org} Summer Placements ${e.facts.find((f) => f.label === "Batch")?.value ?? ""}: Stipends and Recruiters`,
   faqFor: (e) => {
     const f = (l: string) => e.facts.find((x) => x.label === l)?.value;
     return [

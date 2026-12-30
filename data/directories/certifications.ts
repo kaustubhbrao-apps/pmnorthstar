@@ -223,6 +223,7 @@ export const certifications: Directory = {
   related: ["pm-courses", "executive-programmes"],
   schemaType: "Course",
   disclaimer: "NorthStar is independent and is not paid by any certifying body listed here. Fees change; confirm on the issuing body's page before you book.",
+  entryTitle: (e) => `${e.name} Cost in India, Exam and Validity`,
   faqFor: (e) => {
     const f = (l: string) => e.facts.find((x) => x.label === l)?.value;
     return [

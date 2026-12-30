@@ -395,6 +395,7 @@ export const pmTools: Directory = {
   related: ["saas-pricing", "hr-payroll-software"],
   schemaType: "SoftwareApplication",
   disclaimer: "NorthStar is independent and is not paid by any vendor listed here. Prices change often; confirm on the vendor's page before you buy.",
+  entryTitle: (e) => `${e.name} Pricing in India (INR), Free Plan Limits`,
   faqFor: (e) => {
     const f = (l: string) => e.facts.find((x) => x.label === l)?.value;
     return [

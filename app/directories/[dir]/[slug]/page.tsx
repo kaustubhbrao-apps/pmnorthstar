@@ -20,6 +20,7 @@ export function generateStaticParams() {
 }
 
 function entryTitle(d: Directory, e: DirEntry): string {
+  if (d.entryTitle) return d.entryTitle(e);
   const fee = e.facts.find((f) => /fee|price|stipend/i.test(f.label));
   const tail = d.schemaType === "Course" ? "Fees, Duration, Eligibility" : fee ? `${fee.label}, Details` : "Details";
   return `${e.org} ${e.name}: ${tail}`;
