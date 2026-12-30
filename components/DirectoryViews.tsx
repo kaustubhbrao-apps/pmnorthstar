@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { affiliateFor, AFFILIATE_DISCLOSURE } from "@/data/directories/affiliates";
 import type { Directory, DirEntry } from "@/data/directories";
 import { factValue, liveOptions, fmtChecked } from "@/data/directories";
 
@@ -56,6 +57,7 @@ export function DirTable({ dir, entries }: { dir: Directory; entries: DirEntry[]
                   <span className="dir-title">{e.name}</span>
                 </Link>
                 <StatusBadge status={e.status} />
+                <VisitLink dir={dir.slug} entry={e} compact />
               </th>
               {dir.columns.map((c) => (
                 <td key={c} data-h={c}>
@@ -148,4 +150,20 @@ export function DirCards({ dir, entries }: { dir: Directory; entries: DirEntry[]
       ))}
     </div>
   );
+}
+
+// Paid outbound link for an entry, shown only when an affiliate link is set
+// in data/directories/affiliates.ts. Marked sponsored for search engines.
+export function VisitLink({ dir, entry, compact = false }: { dir: string; entry: DirEntry; compact?: boolean }) {
+  const url = affiliateFor(dir, entry.slug);
+  if (!url) return null;
+  return (
+    <a href={url} target="_blank" rel="sponsored nofollow noopener" className={compact ? "dir-visit compact" : "dir-visit"}>
+      Visit {entry.org.replace(/ on Coursera$/, "")}
+    </a>
+  );
+}
+
+export function AffiliateDisclosure() {
+  return <p className="dir-disclosure">{AFFILIATE_DISCLOSURE}</p>;
 }

@@ -5,7 +5,8 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Footer } from "@/components/Footer";
 import Link from "next/link";
 import { SectionHead, FaqList } from "@/components/Editorial";
-import { DirTable, FacetNav } from "@/components/DirectoryViews";
+import { DirTable, FacetNav, AffiliateDisclosure } from "@/components/DirectoryViews";
+import { directoryHasAffiliates } from "@/data/directories/affiliates";
 import { AdSlot } from "@/components/AdSlot";
 import { directories, getDirectory, sortEntries, fmtChecked } from "@/data/directories";
 import { clampDescription, titleField } from "@/lib/seo";
@@ -95,6 +96,7 @@ export default function DirectoryPage({ params }: { params: { dir: string } }) {
 
         <FacetNav dir={d} />
         <DirTable dir={d} entries={list} />
+        {directoryHasAffiliates(d.slug) && <AffiliateDisclosure />}
         <AdSlot />
 
         <SectionHead title="How we check" />

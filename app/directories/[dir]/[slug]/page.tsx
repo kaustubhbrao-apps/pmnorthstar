@@ -5,7 +5,8 @@ import { SidebarShell } from "@/components/SidebarShell";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Footer } from "@/components/Footer";
 import { SectionHead, FaqList } from "@/components/Editorial";
-import { DirTable, FactTable, Paras, SourceNote, StatusBadge } from "@/components/DirectoryViews";
+import { AffiliateDisclosure, DirTable, FactTable, Paras, SourceNote, StatusBadge, VisitLink } from "@/components/DirectoryViews";
+import { affiliateFor } from "@/data/directories/affiliates";
 import { AdSlot } from "@/components/AdSlot";
 import { directories, getDirectory, getEntry, entryOptions, relatedEntries } from "@/data/directories";
 import type { Directory, DirEntry } from "@/data/directories";
@@ -127,6 +128,12 @@ export default function EntryPage({ params }: { params: { dir: string; slug: str
         {e.statusNote && <p className="dir-meta">{e.statusNote}</p>}
 
         <FactTable entry={e} />
+        {affiliateFor(d.slug, e.slug) && (
+          <div className="dir-cta">
+            <VisitLink dir={d.slug} entry={e} />
+            <AffiliateDisclosure />
+          </div>
+        )}
         <SourceNote entry={e} />
 
         {tags.length > 0 && (
