@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Nunito_Sans, JetBrains_Mono, Archivo, Newsreader } from "next/font/google";
+import localFont from "next/font/local";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { AnalyticsWrapper } from "@/components/AnalyticsWrapper";
 import {
@@ -12,50 +12,43 @@ import { NotificationToaster } from "@/components/NotificationToaster";
 import { UserStateProvider } from "@/components/UserStateProvider";
 import "./globals.css";
 
-// Self-hosted fonts via next/font. Eliminates the render-blocking
-// fonts.googleapis.com roundtrip that PSI flagged for ~1.9s LCP
-// savings. display:swap keeps the page paintable while fonts arrive;
-// the metric-similar system-ui fallback prevents visible reflow.
+// Self-hosted fonts via next/font/local, from the woff2 files in app/fonts/
+// (see app/fonts/README.md for why they are no longer fetched from Google
+// Fonts at build time). Same families, weights and CSS variables as before,
+// so nothing in globals.css changes. display:swap keeps the page paintable
+// while fonts arrive, and next/font still generates size-adjusted fallbacks
+// to keep layout shift down.
 //
-// Avenir fallback. Avenir and Avenir Next are Monotype licences and are
-// not redistributable, so they cannot be self-hosted here — the stack in
-// globals.css asks for them first (they ship with macOS and iOS, which is
-// a large share of this audience) and lands on Nunito Sans everywhere
-// else. Nunito Sans is the closest freely-licensed match: geometric
-// skeleton, humanist detailing, similar x-height and open apertures.
-//
-// This replaces Space Grotesk, which was loaded on every page and
-// referenced by no CSS rule — a font download nobody rendered.
-const avenirFallback = Nunito_Sans({
-  subsets: ["latin"],
-  weight: ["300", "400", "600", "700", "800"],
-  display: "swap",
-  variable: "--font-avenir-fallback",
-});
+// Nunito Sans is gone: it was loaded as an Avenir fallback, but no CSS rule
+// reads --font-avenir-fallback any more (--font-avenir is now an alias of
+// the display face), so it was a download nobody rendered.
 
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+const jetbrainsMono = localFont({
+  src: [{ path: "./fonts/jetbrains-mono-latin.woff2", weight: "400 600", style: "normal" }],
   display: "swap",
   variable: "--font-jetbrains-mono",
+  fallback: ["Courier New", "monospace"],
 });
 
 // Editorial display + reading faces for the publication reskin. Archivo
 // (grotesque, with italic) sets headlines; Newsreader (serif) sets long-form
 // article body. Scoped via CSS to headings and article prose, not UI chrome.
-const archivo = Archivo({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
-  style: ["normal", "italic"],
+const archivo = localFont({
+  src: [
+    { path: "./fonts/archivo-latin.woff2", weight: "400 900", style: "normal" },
+    { path: "./fonts/archivo-italic-latin.woff2", weight: "400 900", style: "italic" },
+  ],
   display: "swap",
   variable: "--font-archivo",
+  fallback: ["system-ui", "Arial", "sans-serif"],
 });
 
-const newsreader = Newsreader({
-  subsets: ["latin"],
-  weight: ["400", "500"],
+const newsreader = localFont({
+  src: [{ path: "./fonts/newsreader-latin.woff2", weight: "400 500", style: "normal" }],
   display: "swap",
   variable: "--font-newsreader",
+  fallback: ["Georgia", "Times New Roman", "serif"],
+  adjustFontFallback: "Times New Roman",
 });
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://pmnorthstar.in";
@@ -170,7 +163,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${avenirFallback.variable} ${jetbrainsMono.variable} ${archivo.variable} ${newsreader.variable}`}
+      className={`${jetbrainsMono.variable} ${archivo.variable} ${newsreader.variable}`}
     >
       <head>
         {/* Feed autodiscovery. Set here rather than in metadata.alternates,
