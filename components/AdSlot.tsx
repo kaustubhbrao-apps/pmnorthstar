@@ -2,10 +2,11 @@
 
 import { useEffect } from "react";
 
-// Renders a Google AdSense unit only when NEXT_PUBLIC_ADSENSE_CLIENT
-// (ca-pub-…) and a slot id are set; otherwise renders nothing, so pages
-// look the same until ads are switched on.
-const CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
+import { ADSENSE_CLIENT as CLIENT } from "@/lib/adsense";
+
+// Renders a Google AdSense unit only once an ad unit slot id is set
+// (NEXT_PUBLIC_ADSENSE_SLOT_DIRECTORY); otherwise renders nothing, so pages
+// look the same until ad units are created.
 
 declare global {
   interface Window {

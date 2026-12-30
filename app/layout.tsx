@@ -10,6 +10,7 @@ import {
 import { ConsentBanner } from "@/components/ConsentBanner";
 import { NotificationToaster } from "@/components/NotificationToaster";
 import { UserStateProvider } from "@/components/UserStateProvider";
+import { ADSENSE_CLIENT } from "@/lib/adsense";
 import "./globals.css";
 
 // Self-hosted fonts via next/font/local, from the woff2 files in app/fonts/
@@ -178,15 +179,13 @@ export default function RootLayout({
         <script
           dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }}
         />
-        {/* Google AdSense loader. Off until NEXT_PUBLIC_ADSENSE_CLIENT
-            (ca-pub-…) is set in Vercel, so nothing loads before then. */}
-        {process.env.NEXT_PUBLIC_ADSENSE_CLIENT && (
-          <script
-            async
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${process.env.NEXT_PUBLIC_ADSENSE_CLIENT}`}
-            crossOrigin="anonymous"
-          />
-        )}
+        {/* Google AdSense loader and site verification code, as Google
+            gives it, in the head of every page. */}
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
+          crossOrigin="anonymous"
+        />
       </head>
       <body>
         {/* Site-wide JSON-LD: the Organization behind the site and the
