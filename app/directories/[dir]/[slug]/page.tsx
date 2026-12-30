@@ -134,7 +134,7 @@ export default function EntryPage({ params }: { params: { dir: string; slug: str
             <AffiliateDisclosure />
           </div>
         )}
-        <SourceNote entry={e} />
+        <SourceNote dir={d.slug} entry={e} />
 
         {tags.length > 0 && (
           <div className="dir-chips dir-tags">

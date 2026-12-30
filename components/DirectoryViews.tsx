@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { affiliateFor, AFFILIATE_DISCLOSURE } from "@/data/directories/affiliates";
+import { sponsorFor, ADVERTISE_EMAIL } from "@/data/directories/sponsors";
+import { goHref } from "@/lib/directory-outbound";
 import type { Directory, DirEntry } from "@/data/directories";
 import { factValue, liveOptions, fmtChecked } from "@/data/directories";
 
@@ -116,18 +118,18 @@ export function FactTable({ entry }: { entry: DirEntry }) {
   );
 }
 
-export function SourceNote({ entry }: { entry: DirEntry }) {
+export function SourceNote({ dir, entry }: { dir: string; entry: DirEntry }) {
   return (
     <p className="dir-source">
       Checked on {fmtChecked(entry.checkedOn)} against{" "}
-      <a href={entry.sourceUrl} target="_blank" rel="noopener noreferrer nofollow">
+      <a href={goHref(dir, entry.slug, "source")} target="_blank" rel="nofollow noopener">
         {entry.sourceLabel}
       </a>
-      {entry.extraSources?.map((s) => (
+      {entry.extraSources?.map((s, i) => (
         <span key={s.url}>
           {" "}
           and{" "}
-          <a href={s.url} target="_blank" rel="noopener noreferrer nofollow">
+          <a href={goHref(dir, entry.slug, `source-${i}`)} target="_blank" rel="nofollow noopener">
             {s.label}
           </a>
         </span>
@@ -158,7 +160,7 @@ export function VisitLink({ dir, entry, compact = false }: { dir: string; entry:
   const url = affiliateFor(dir, entry.slug);
   if (!url) return null;
   return (
-    <a href={url} target="_blank" rel="sponsored nofollow noopener" className={compact ? "dir-visit compact" : "dir-visit"}>
+    <a href={goHref(dir, entry.slug, "visit")} target="_blank" rel="sponsored nofollow noopener" className={compact ? "dir-visit compact" : "dir-visit"}>
       Visit {entry.org.replace(/ on Coursera$/, "")}
     </a>
   );
@@ -166,4 +168,27 @@ export function VisitLink({ dir, entry, compact = false }: { dir: string; entry:
 
 export function AffiliateDisclosure() {
   return <p className="dir-disclosure">{AFFILIATE_DISCLOSURE}</p>;
+}
+
+// Paid slot at the top of a directory. Shows the sponsor while a slot is sold;
+// otherwise a one-line offer to advertisers, once a contact address exists.
+export function SponsorSlot({ dir }: { dir: Directory }) {
+  const s = sponsorFor(dir.slug);
+  if (s) {
+    return (
+      <a href={goHref(dir.slug, "sponsored", "visit")} target="_blank" rel="sponsored nofollow noopener" className="dir-sponsor">
+        <span className="dir-sponsor-tag">Sponsored</span>
+        <span className="dir-org">{s.org}</span>
+        <span className="dir-title">{s.name}</span>
+        <span className="dir-sponsor-blurb">{s.blurb}</span>
+      </a>
+    );
+  }
+  if (!ADVERTISE_EMAIL) return null;
+  return (
+    <p className="dir-sponsor-offer">
+      Want your {dir.entryNoun} featured at the top of this page?{" "}
+      <Link href="/advertise">Advertise on northstar</Link>.
+    </p>
+  );
 }

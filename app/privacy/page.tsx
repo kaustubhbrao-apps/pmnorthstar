@@ -122,6 +122,12 @@ export default function PrivacyPage() {
                 we know what content is useful. We can&apos;t tie any of this
                 back to you as an individual.
               </p>
+              <p className="mt-3">
+                Links from our directories to other sites pass through a short
+                redirect on pmnorthstar.in that adds one to a click count for
+                that link. It stores no IP address, cookie or anything else
+                about you, only the total number of clicks per link.
+              </p>
             </Block>
 
             <Block title="Cookies">

@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Footer } from "@/components/Footer";
 import Link from "next/link";
 import { SectionHead, FaqList } from "@/components/Editorial";
-import { DirTable, FacetNav, AffiliateDisclosure } from "@/components/DirectoryViews";
+import { DirTable, FacetNav, AffiliateDisclosure, SponsorSlot } from "@/components/DirectoryViews";
 import { directoryHasAffiliates } from "@/data/directories/affiliates";
 import { AdSlot } from "@/components/AdSlot";
 import { directories, getDirectory, sortEntries, fmtChecked } from "@/data/directories";
@@ -94,6 +94,7 @@ export default function DirectoryPage({ params }: { params: { dir: string } }) {
           {d.sortLabel ? ` · sorted by ${d.sortLabel.toLowerCase()}` : ""}
         </p>
 
+        <SponsorSlot dir={d} />
         <FacetNav dir={d} />
         <DirTable dir={d} entries={list} />
         {directoryHasAffiliates(d.slug) && <AffiliateDisclosure />}
