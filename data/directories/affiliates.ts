@@ -17,8 +17,9 @@ export const affiliateLinks: Record<string, string> = {
   "pm-tools/clickup": "",
   // Coursera affiliate programme on Impact
   "certifications/ibm-ai-product-manager-coursera": "",
-  // upGrad and Simplilearn through Cuelinks
+  // upGrad through Cuelinks
   "pm-courses/upgrad-duke-ce-pg-certificate-product-management": "",
+  // Simplilearn: no confirmed programme yet (31 Dec 2026)
   "pm-courses/sp-jain-simplilearn-professional-certification-product-management": "",
   // Shiprocket affiliate partnership
   "saas-pricing/shiprocket": "",
@@ -32,6 +33,13 @@ export const affiliateLinks: Record<string, string> = {
   "saas-pricing/interakt": "",
   // Keka referral partners (approval needed)
   "hr-payroll-software/keka": "",
+  // Zimyo partner programme (approval needed)
+  "hr-payroll-software/zimyo": "",
+  // PayU partner portal referral link
+  "saas-pricing/payu-payment-gateway": "",
+  // Razorpay partner programme (approval needed)
+  "saas-pricing/razorpay-payment-gateway": "",
+  "hr-payroll-software/razorpayx-payroll": "",
 };
 
 export function affiliateFor(dir: string, slug: string): string | undefined {
