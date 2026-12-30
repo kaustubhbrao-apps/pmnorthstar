@@ -9,6 +9,7 @@ metaTitle: "Quibi vs Clubhouse — Two Startup Failures"
 metaDescription: "Quibi spent $1.75B; Clubhouse went viral for free. Both collapsed within two years. Compare two opposite paths to the same failure and what killed each."
 accentColor: "#E53935"
 publishedAt: "2026-07-23"
+updatedAt: '2026-11-14'
 keywords:
   - "Quibi vs Clubhouse"
   - "startup failure analysis"

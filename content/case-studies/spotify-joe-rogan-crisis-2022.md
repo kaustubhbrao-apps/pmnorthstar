@@ -24,6 +24,7 @@ faqs:
   - question: Did the boycott hurt Spotify?
     answer: Only briefly. It weathered a stock dip, internal unrest, and PR backlash, but user churn was negligible and most boycotting artists quietly returned their catalogs — signaling that users valued the aggregation of all audio over the moral stance of the protest.
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-17'
 ---
 
 **The Joe Rogan boycott is the definitive case of a platform-versus-publisher choice decided by economics as much as principle. In 2022 Spotify's roughly $200 million exclusive with the world's biggest podcast collided with a protest, led by Neil Young and Joni Mitchell, demanding it drop Rogan over his COVID-19 vaccine claims or lose their music. The decision looked like a values question, but underneath it was strategic: major labels capture around 70% of Spotify's music revenue, so exclusive podcasts were its only real path to escape that margin trap. Spotify kept Rogan, added advisory labels, and declared itself a neutral platform, not a publisher. The lesson is that content-moderation crises are often business-model decisions in disguise, and a company will usually choose the answer that protects the economics it's betting its future on.**

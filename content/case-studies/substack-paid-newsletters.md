@@ -8,6 +8,7 @@ description: "Substack bet that writers, not platforms, should own the relations
 outcome: "Grew to over 4M paid subscriptions and reshaped how independent writers earn a living."
 year: 2017
 publishedAt: "2026-06-09"
+updatedAt: '2026-11-17'
 tags:
   - "creator economy"
   - "subscriptions"

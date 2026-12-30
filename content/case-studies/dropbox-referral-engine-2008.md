@@ -25,6 +25,7 @@ faqs:
   - question: "How did Dropbox prevent referral fraud?"
     answer: "The 250MB reward was granted only when a referred user actually downloaded and installed the desktop client on a unique machine — not when an invite was sent or an account created. That gate ensured referrals produced active, retained users rather than inflated signup numbers."
 publishedAt: '2026-08-09T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **Dropbox's referral engine is the founding case of modern product-led growth, and its core insight is that the best referral reward is not cash — it is more of the product itself. Paying nearly $300 to acquire a customer for a $99-a-year product through search ads, Dropbox was in a death spiral. It escaped by offering referrer and referee 250MB of free storage each, a reward that was cheap to give, impossible to arbitrage for cash, and tied directly to the product's core value. The loop took Dropbox from 100,000 to 4 million users in fifteen months. The lesson is that when your reward deepens engagement with the product instead of bribing people away from it, growth and retention compound together.**

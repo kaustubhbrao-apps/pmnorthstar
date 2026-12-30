@@ -8,6 +8,7 @@ description: "Roblox bet that the most valuable game company would build none of
 outcome: "Grew to over 70M daily active users and paid creators more than $700M in a single year."
 year: 2006
 publishedAt: "2026-06-16"
+updatedAt: '2026-11-17'
 tags:
   - "platform"
   - "UGC"

@@ -9,6 +9,7 @@ metaTitle: "Kodak vs BlackBerry — Why Two Dominant Incumbents Collapsed"
 metaDescription: "Kodak invented digital photography; BlackBerry pioneered the smartphone. Both were disrupted by the shift they saw coming. A comparison of two classic failures."
 accentColor: "#FBC02D"
 publishedAt: "2026-07-30"
+updatedAt: '2026-11-14'
 keywords:
   - "Kodak vs BlackBerry"
   - "innovators dilemma"

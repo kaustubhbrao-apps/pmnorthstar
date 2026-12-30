@@ -25,6 +25,7 @@ faqs:
     answer: >-
       Kodak emerged from bankruptcy in 2013 as a much smaller company focused on commercial printing, imaging chemicals, and licensing. The brand still exists but the company is a fraction of its 1996 peak ($30B+ market cap). Their story is a powerful lesson in why owning the IP doesn't matter if you can't navigate the commercial shift.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-15'
 ---
 
 **Kodak did not fail because it missed digital photography or hid it in a vault. It failed because it could not escape its own business model — and that is a more uncomfortable lesson than the myth, because Kodak did almost everything the myth says it didn't. It invented the technology, invested billions in it, and led the early market. None of that saved it, because the problem was never invention. It was that digital destroyed the profit engine (film and processing) that made Kodak Kodak, and a company cannot build the thing that kills its own margins with any urgency. Business model inertia, not technological blindness, is what bankrupts incumbents.**

@@ -47,6 +47,7 @@ faqs:
     answer: "Probably not. Cred's positioning depends on India's specific market dynamics: a massive top-of-funnel of credit card users + a structurally underserved premium segment + a culture where status-signaling on apps has high resonance. Most Western markets don't have the same combination — Monzo's approach (broader audience, design-as-signal) translates better outside India."
   - question: "Which is more profitable — Cred or Monzo?"
     answer: "Monzo turned profitable in 2024 — its first full-year profitable quarter came after ~10 years of operating losses. Cred is still in monetization-build mode; the brand asset is genuine but the revenue lines (Cred Cash, Cred Money, Cred Garage) are scaling from a smaller base. Monzo is meaningfully more profitable in absolute terms today."
+updatedAt: '2026-11-14'
 ---
 
 **Cred and Monzo prove the same thesis from opposite ends: in consumer fintech, where the underlying product is trivially copyable, design is not decoration — it is the moat. What makes them a useful pair is that they wielded design in contradictory directions. Cred used it to build exclusivity, gating entry by credit score to make a rewards app feel aspirational. Monzo used it to build inclusivity, opening to everyone and turning a single color choice into a status object. Both strategies worked, which tells you the lever is design itself, not the particular way it is pointed.**

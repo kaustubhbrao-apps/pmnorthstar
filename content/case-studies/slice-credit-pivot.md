@@ -46,6 +46,7 @@ faqs:
       out of credit cards because traditional Indian banks viewed them as too
       risky and unprofitable to serve.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-17'
 ---
 
 **Slice is a case study in what actually survives a pivot. Twice — once when a regulator outlawed its core product overnight, once when it had to become a bank to escape dependency — Slice had to tear out and rebuild the thing it was known for, and both times the brand came through intact. The reason is the central lesson: Slice built a cultural identity ("for me, against the old banks"), not a feature identity ("credit card"), and cultural identity is the one asset that transfers when the product underneath it has to be replaced. A company defined by what it does dies when it can no longer do it; a company defined by who it is for can swap the what.**

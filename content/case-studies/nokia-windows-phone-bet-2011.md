@@ -25,6 +25,7 @@ faqs:
   - question: Does Nokia still make phones?
     answer: Not directly as it once did. After the Microsoft sale, Nokia survived primarily as a telecommunications-infrastructure company, and the Nokia brand has appeared on budget Android phones made under license by other manufacturers.
 publishedAt: '2026-10-04T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **Nokia's collapse is the definitive lesson that in a platform war, the best hardware cannot save a barren software ecosystem. Standing on what CEO Stephen Elop called a "burning platform," Nokia made a fateful contrarian choice in 2011: instead of joining the booming Android wave, it bet exclusively on Microsoft's Windows Phone to avoid becoming a commodity manufacturer. The Lumia hardware was gorgeous and the Live Tiles interface genuinely fresh — and none of it mattered, because developers had no reason to build apps for a platform with single-digit share, and consumers wouldn't buy phones missing the apps they wanted. The lesson is that once a market shifts from hardware battles to ecosystem battles, differentiation has to be fought on developers, not design.**

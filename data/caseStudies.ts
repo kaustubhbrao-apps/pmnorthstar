@@ -24,6 +24,7 @@ export interface CaseStudy {
   // Optional shorter SEO title. Falls back to the title field, which doubles
   // as the page's H1 and is free to run past what a search result will show.
   metaTitle?: string;
+  metaDescription?: string;
   category: string;
   description: string;
   outcome: string;
@@ -39,6 +40,7 @@ export interface CaseStudy {
   // everything. Detail/list pages are force-dynamic so the date takes
   // effect at request time without a redeploy (mirrors SimulateIt drills).
   publishedAt?: string;
+  updatedAt?: string;
 }
 
 export const caseStudies: CaseStudy[] = [

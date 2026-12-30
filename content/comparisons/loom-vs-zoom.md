@@ -9,6 +9,7 @@ metaTitle: "Loom vs Zoom — Asynchronous vs Real-Time Video Compared"
 metaDescription: "Zoom owns live meetings; Loom owns recorded async video. Compare the two video companies' opposite bets on how teams communicate and their business models."
 accentColor: "#625DF5"
 publishedAt: "2026-08-06"
+updatedAt: '2026-11-14'
 keywords:
   - "Loom vs Zoom"
   - "async vs sync video"

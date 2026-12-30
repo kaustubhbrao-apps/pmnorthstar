@@ -25,6 +25,7 @@ faqs:
   - question: "How is this different from GEO/AEO?"
     answer: "They are two sides of the same shift. GEO/AEO is about making your content the cited answer; the referral collapse is the economic consequence — fewer clicks — that pushes publishers to monetize data licensing and agent transactions directly. See the companion piece on the SEO-to-GEO pivot."
 publishedAt: '2026-07-01T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **The AI search shift broke the twenty-year social contract of the web — index my content, send me the click — and forced publishers to stop selling pageviews and start selling the underlying data and actions to the agents themselves. As multimodal agents began answering queries directly in chat, informational referral traffic fell sharply and the economic engine of ad- and affiliate-funded publishing stalled. The instinctive defense, blocking the crawlers, backfired: the models simply cited whoever stayed open, so blocking only made premium publishers invisible. The lesson is that when the unit of value moves from the pageview a human reads to the data an agent consumes, survival means repricing around that new unit — licensing your data and exposing agent-ready interfaces — rather than defending clicks that are no longer coming.**

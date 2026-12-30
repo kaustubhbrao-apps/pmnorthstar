@@ -40,6 +40,7 @@ faqs:
       OS you're on. The Instagram acquisition strategy made far more sense than
       Facebook Home ever did.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-15'
 ---
 
 **Facebook Home failed because it confused a product people loved to visit with a product people wanted to live inside. Even Facebook's most engaged users — people who spent hours a day in the feed — did not want Facebook to become their phone's operating system, because a phone's home screen is personal territory and Home annexed it. The distinction is the whole lesson: visiting a product and surrendering your device to it are different acts of consent, and no amount of love for the former buys the latter. User agency over their own device is non-negotiable, and a product that removes it will be rejected regardless of how popular its content is.**

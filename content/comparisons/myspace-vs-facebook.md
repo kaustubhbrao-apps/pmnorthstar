@@ -16,6 +16,7 @@ keywords:
   - "social network history"
   - "first mover disadvantage"
 publishedAt: "2026-08-22"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2003"

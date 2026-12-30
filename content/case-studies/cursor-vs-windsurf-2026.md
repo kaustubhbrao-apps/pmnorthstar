@@ -25,6 +25,7 @@ faqs:
   - question: "How does agentic coding change team economics?"
     answer: "It compresses headcount. Small teams can plausibly produce the output that once required a much larger engineering org, shifting the scarce human skill from writing boilerplate toward systems design, product taste, and review. (Specific company valuations in this fast-moving market are uncertain and change quickly.)"
 publishedAt: '2026-08-02T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **The Cursor–Windsurf rivalry is the clearest illustration of the IDE becoming an ADE — an Agentic Development Environment — and of two coherent, opposite philosophies for building one. As models moved from predicting the next line to planning the next architectural decision, spawning sub-agents to test it, and delivering repo-wide diffs, the editor stopped being a text tool and became an agent control center. Cursor bet on deep, single-thread orchestration — a mind-reading pair-programmer that keeps total context (the "developer-as-pilot"); Windsurf bet on parallel "contextual swarms" of specialized micro-agents (the "developer-as-manager"). The lesson is that when a category shifts paradigms, there's often more than one winning architecture, and the right one depends less on raw latency than on which model of human control fits the team's culture.**

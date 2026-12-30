@@ -24,6 +24,7 @@ faqs:
   - question: What is the core lesson of Vine vs Instagram?
     answer: That a format is not a moat. Vine invented the six-second loop but owned none of the durable advantages — network, monetization, and continuous adaptation — that Instagram used to clone the format and distribute it to a far larger audience.
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-17'
 ---
 
 **Vine is the definitive proof that a format is not a moat. It invented the six-second looping video and birthed an entire comedic language and a generation of internet stars — and still lost, because Instagram cloned the core format, wrapped it in editing tools, and shipped it to an audience Vine could never reach. The deeper failure was that Vine owned none of the things that actually defend a product: a large network, monetization for its creators, and the willingness to keep adapting. The lesson is that inventing a beloved format buys you a head start, not a defensible position — the moat is distribution, creator economics, and continuous evolution, and whoever holds those can take your format and win with it.**

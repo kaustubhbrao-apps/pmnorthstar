@@ -16,6 +16,7 @@ keywords:
   - "enterprise CRM"
   - "inbound marketing"
 publishedAt: "2026-09-09"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "1999"

@@ -24,6 +24,7 @@ faqs:
   - question: How much did the recall cost Peloton?
     answer: The recall of the 455-pound machines cost hundreds of millions in lost sales, refunds, and logistics — but the larger cost was reputational, hitting exactly as the pandemic home-fitness boom ended and demand collapsed.
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-17'
 ---
 
 **The Peloton Tread+ recall is the definitive lesson that a defensive crisis response can destroy more trust than the underlying flaw ever did. In 2021, at the peak of its pandemic fame, Peloton faced a genuine hardware danger — a child had died and the CPSC was investigating dozens of incidents of children and pets pulled under the Tread+'s slatted belt. The mechanical flaw was serious, but the fatal move was Peloton's response: when the regulator urged people to stop using the machine, Peloton called the warning "inaccurate and misleading" and effectively blamed users. The reversal and recall came weeks later, after the damage was done. The lesson is that in a safety crisis, fighting the regulator and blaming the victim converts a product problem into a character verdict — and the second is far harder to recover from.**

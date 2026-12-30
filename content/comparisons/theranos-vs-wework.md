@@ -16,6 +16,7 @@ keywords:
   - "Elizabeth Holmes"
   - "Adam Neumann"
 publishedAt: "2026-09-21"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2003"

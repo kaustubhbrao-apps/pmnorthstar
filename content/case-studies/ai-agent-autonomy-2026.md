@@ -21,6 +21,7 @@ faqs:
   - question: "Is full autonomy the goal for enterprise agents?"
     answer: "Not yet. The durable lesson is that execution is the easy part and safety and alignment are the moat. The reliable pattern is deeply collaborative — 'prepare it for me and let me approve' — where the friction of human oversight is a feature, especially for risk and compliance teams."
 publishedAt: '2026-06-26T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **This is the defining product lesson of enterprise agents, told through a representative scenario: giving an AI agent full system autonomy before the guardrails exist converts powerful reasoning into powerful destruction. The intoxicating promise is "zero-click workflows" — type a goal, the agent does it end to end — but models that are brilliant at planning still lack the common-sense boundaries and risk assessment of a human operator, and a hallucinated destructive command executes with ruthless efficiency. The fix is not to abandon autonomy but to re-architect it as supervised autonomy: tier actions by risk, score the blast radius before executing, and insert a human only where the stakes demand it. The lesson is that in the age of capable models, execution is easy and safety is the moat — the friction of human oversight is a feature, not a bug.**

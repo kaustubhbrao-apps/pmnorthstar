@@ -16,6 +16,7 @@ keywords:
   - "D2C electronics India"
   - "challenger brand strategy"
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2016 (India)"

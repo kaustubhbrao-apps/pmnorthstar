@@ -25,6 +25,7 @@ faqs:
   - question: "How did Apple fix Apple Maps?"
     answer: "Apple stopped relying on third-party data and built its own foundational map data from the ground up, deploying sensor-laden vans worldwide for street-level imagery and using anonymized iPhone data to improve routing. The rebuilt 'New Map' rolled out region by region from 2018 onward."
 publishedAt: '2026-07-15T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **Apple Maps is the definitive case that a humiliating failure can be the right strategic move executed badly — and that owning a core data asset is worth enduring the humiliation to get. By 2012 Apple could no longer depend on its fiercest rival, Google, for a core iOS feature, especially with Google withholding turn-by-turn navigation from the iOS app to advantage Android. So Apple evicted Google Maps and shipped its own — rushed, stitched from two dozen mismatched data sources, and so broken it put cities in the ocean and drivers on runways. The strategic logic was sound; the execution was a disaster. The lesson is that vertical control of a critical dependency can justify short-term pain, but only if you're willing to then do the grinding, multi-year work the shortcut tried to skip.**

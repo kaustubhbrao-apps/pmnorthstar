@@ -41,6 +41,7 @@ faqs:
       timing. The pandemic timing accelerated the death; the underlying model
       was likely doomed anyway.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-15'
 ---
 
 **Quibi spent nearly $2 billion to learn something it could have learned for almost nothing: nobody had asked for premium, mobile-only short video. It is the most expensive product-validation lesson ever recorded, and its cause is counterintuitive — the money was the problem. A legendary founder and $1.75 billion let Quibi skip the cheap, humbling steps that capital-starved startups are forced to take, so it built, at full scale and full confidence, a product based entirely on what Hollywood assumed users wanted rather than what any user had demonstrated. Access to capital was not an asset here. It was the thing that funded conviction straight past validation.**

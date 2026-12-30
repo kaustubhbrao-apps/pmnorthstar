@@ -20,6 +20,7 @@ faqs:
   - question: What did Sony learn from the defeat?
     answer: That distribution and partner networks beat raw product superiority. Sony applied the lesson decades later in the Blu-ray versus HD DVD fight, building a broad coalition of studios and manufacturers rather than guarding the format alone — and won.
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-17'
 ---
 
 **Betamax versus VHS is the archetypal lesson that the best technology does not win — the best-distributed technology does. Sony's Betamax, launched in 1975, was genuinely superior: sharper picture, better sound, a more compact cassette. JVC's VHS was bulkier and slightly worse, but it got two things right that specs couldn't beat: it recorded long enough to hold a full movie, and it was licensed openly to the whole industry. Within a few years the "inferior" format owned the market. The lesson is that in a platform or format war, a wide partner network and a job done fully for the user will crush isolated product excellence.**

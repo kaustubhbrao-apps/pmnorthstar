@@ -16,6 +16,7 @@ keywords:
   - "portal vs search"
   - "internet history"
 publishedAt: "2026-08-25"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "1995"

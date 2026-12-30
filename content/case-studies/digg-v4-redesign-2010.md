@@ -20,6 +20,7 @@ faqs:
   - question: "What happened to Digg afterward?"
     answer: "Once valued at over $160 million and reportedly courted by Google, Digg was sold for parts to Betaworks in 2012 for roughly $500,000. Reddit absorbed the disenfranchised community and went on to become the default town square of the internet and a major IPO."
 publishedAt: '2026-08-05T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **Digg v4 is the canonical lesson that a community product is owned by its community, not its cap table — and that redesigning against your most passionate users is a way to hand them, and your traffic, to a competitor. Facing investor pressure to monetize, Digg rewrote the social contract of "the front page of the internet": it stripped power users of the tools they used to govern the site and piped in publisher content to look advertiser-friendly. The users didn't just leave; they weaponized Digg's own mechanics to flood its homepage with links to [Reddit](/case-study/reddit-community-moderation) on the way out. The lesson is that when you wage war on the people who create your value, they can take the value with them overnight.**

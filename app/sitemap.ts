@@ -13,6 +13,7 @@ import { publishedDrills } from "@/data/drills";
 import { publishedAnswers } from "@/data/answers";
 import { publishedPreps, PREP_LAST_UPDATED } from "@/data/interviewPrep";
 import { YC_STUDY } from "@/data/yc-study";
+import { COMPARISONS_LAST_UPDATED } from "@/data/inventory-counts";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://pmnorthstar.in";
 
@@ -122,7 +123,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const study of publishedCaseStudies(now)) {
     routes.push({
       url: `${SITE_URL}/case-study/${getCaseStudySlug(study.id)}`,
-      lastModified: casesUpdated,
+      // The study's own date (last rewrite, else publish) rather than one
+      // corpus-wide date: when every URL claims the same lastmod, crawlers
+      // learn to ignore the field, and a rewritten page never looks new.
+      lastModified: study.updatedAt || study.publishedAt
+        ? new Date((study.updatedAt || study.publishedAt) as string)
+        : casesUpdated,
       changeFrequency: "monthly",
       priority: 0.7,
     });
@@ -174,7 +180,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
     routes.push({
       url: `${SITE_URL}/compare/${cmp.slug}`,
-      lastModified: now,
+      // Was `now`, so every comparison claimed to change on every build.
+      lastModified: new Date(cmp.updatedAt ?? cmp.publishedAt ?? COMPARISONS_LAST_UPDATED),
       changeFrequency: "monthly",
       priority: 0.75,
     });

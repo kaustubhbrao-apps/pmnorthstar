@@ -55,6 +55,7 @@ faqs:
     answer: "Groww targets the audience Zerodha never optimized for — first-time investors, mobile-first users, mutual fund buyers before stock traders. By 2024, Groww overtook Zerodha in active users by serving demand Zerodha left on the table. Zerodha's deeper trader audience is still more profitable per user, but Groww's volume is bigger."
   - question: "Should I use Zerodha or Groww in 2026?"
     answer: "For active traders and F&O users: Zerodha — better tools, more mature platform. For first-time investors and mutual fund-led portfolios: Groww — easier onboarding, mobile-first UX. Many Indian investors use both — Zerodha for stocks/derivatives, Groww for MFs. Switching costs are low; pick based on your current investing style."
+updatedAt: '2026-11-14'
 ---
 
 **Zerodha and Groww are India's two largest retail-investing platforms, built on opposite philosophies, and the striking thing is that both are winning. Zerodha bootstrapped to roughly ₹4,700 crore in profit by refusing VC money and serving serious traders with pricing discipline. Groww raised aggressively to build the simplest possible first-time-investor app, then overtook Zerodha on user count. One won by spending nothing and letting the product be the marketing; the other won by spending smartly on experience for an underserved segment. The lesson is that capital efficiency and capital deployment are both viable strategies — but they are not the same game, and each carries a different moat.**

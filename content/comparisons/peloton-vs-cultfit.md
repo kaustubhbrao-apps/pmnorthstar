@@ -16,6 +16,7 @@ keywords:
   - "fitness subscription"
   - "India fitness market"
 publishedAt: "2026-10-04"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2012 (US)"

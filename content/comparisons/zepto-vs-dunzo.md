@@ -16,6 +16,7 @@ keywords:
   - "10 minute delivery India"
   - "hyperlocal delivery"
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2021"

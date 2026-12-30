@@ -45,6 +45,7 @@ faqs:
       otherwise to investors, patients, and partners — which is what made it a
       criminal fraud rather than just a failure.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-14'
 ---
 
 **Theranos is usually told as a story about a liar. It is more useful as a story about a boundary — the exact line where an ambitious vision becomes a criminal fraud — and about the organizational machinery that let a company sit on the wrong side of that line for over a decade without being caught.** Elizabeth Holmes raised more than $900 million at a $9 billion valuation on a genuinely compelling promise. The promise was not the crime. Claiming to have delivered it when she had not, and then putting that claim inside real patients' medical decisions, was.

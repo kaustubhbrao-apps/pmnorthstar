@@ -9,6 +9,7 @@ metaTitle: "Stripe vs Adyen — API Wrappers vs Full-Stack Acquiring"
 metaDescription: "Compare Stripe and Adyen. Learn how Stripe used developer-first PLG to win startups, while Adyen used top-down enterprise sales to win global giants like Uber."
 accentColor: "#635BFF"
 publishedAt: "2026-07-08"
+updatedAt: '2026-11-17'
 keywords:
   - "Stripe vs Adyen"
   - "payment gateways"

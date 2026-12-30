@@ -61,6 +61,7 @@ faqs:
       conversions AND lose organic traffic. Performance compounds in two
       directions at once.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-15'
 ---
 
 **Walmart's performance team spent years as a cost center that kept the site online, until a single study turned page speed from an engineering hygiene concern into a board-level revenue lever. The finding — every 1-second improvement in load time lifted conversions by 2% — mattered less as a number than as a reframing: performance was not a quality attribute you either had or lacked, it was a continuous function where each marginal millisecond carried a dollar value. That reframing is the real lesson. The moment speed could be defended in the same financial language as marketing spend, it got funded like marketing spend, and it compounded for a decade.**

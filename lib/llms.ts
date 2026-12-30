@@ -34,10 +34,89 @@ function readAll(dir: string, now: Date): Entry[] {
     .filter((entry) => isPublished(entry.data, now));
 }
 
+// Every live page with its one-line summary, grouped by section. Opens
+// /llms-full.txt as its table of contents (it used to be most of llms.txt).
+function buildCatalog(now: Date): string {
+  const caseStudies = readAll(path.join(CONTENT, "case-studies"), now);
+  const topics = readAll(path.join(CONTENT, "topics"), now);
+  const comparisons = readAll(path.join(CONTENT, "comparisons"), now);
+  const answers = readAll(path.join(CONTENT, "answers"), now);
+  const preps = readAll(path.join(CONTENT, "interview-prep"), now);
+  let out = "";
+  if (caseStudies.length) {
+    out += `## Case studies\n\n`;
+    caseStudies.forEach((cs) => {
+      out += `- [${cs.data.title}](${SITE}/case-study/${cs.data.slug ?? cs.slug}): ${cs.data.description ?? ""}\n`;
+    });
+    out += `\n`;
+  }
+
+  if (topics.length) {
+    out += `## Topic collections\n\n`;
+    topics.forEach((t) => {
+      out += `- [${t.data.title}](${SITE}/topics/${t.data.slug ?? t.slug}): ${t.data.metaDescription ?? t.data.eyebrow ?? ""}\n`;
+    });
+    out += `\n`;
+  }
+
+  if (preps.length) {
+    out += `## PM interview prep by company\n\n`;
+    preps.forEach((p) => {
+      out += `- [${p.data.title}](${SITE}/interview-prep/${p.data.slug ?? p.slug}): ${p.data.summary ?? ""}\n`;
+    });
+    out += `\n`;
+  }
+
+  if (answers.length) {
+    out += `## Answers\n\n`;
+    answers.forEach((a) => {
+      out += `- [${a.data.question}](${SITE}/answers/${a.data.slug ?? a.slug}): ${a.data.shortAnswer ?? ""}\n`;
+    });
+    out += `\n`;
+  }
+
+  if (comparisons.length) {
+    out += `## Comparisons\n\n`;
+    comparisons.forEach((c) => {
+      out += `- [${c.data.title}](${SITE}/compare/${c.data.slug ?? c.slug}): ${c.data.metaDescription ?? c.data.eyebrow ?? ""}\n`;
+    });
+    out += `\n`;
+  }
+
+  return out;
+}
+
+// Hand-picked entry points for llms.txt, as [section, slug]. Chosen from
+// Search Console clicks and impressions for December 2026; entries that no
+// longer resolve to a live page are skipped at build time.
+const START_HERE: Array<[string, string]> = [
+  ["case-study", "coca-cola-hello-happiness"],
+  ["case-study", "byjus-downfall"],
+  ["case-study", "microsoft-zune-failure"],
+  ["case-study", "walmart-performance-conversion"],
+  ["case-study", "nintendo-blue-ocean-wii"],
+  ["case-study", "peloton-pandemic-overreach"],
+  ["case-study", "amazon-working-backwards"],
+  ["case-study", "monzo-hot-coral-card"],
+  ["case-study", "adobe-creative-cloud-subscription-shift"],
+  ["case-study", "strava-social-network-for-athletes"],
+  ["compare", "twitter-vs-substack"],
+  ["compare", "zepto-vs-blinkit"],
+  ["compare", "nykaa-vs-amazon"],
+  ["compare", "boat-vs-sony"],
+  ["compare", "phonepe-vs-paytm"],
+  ["compare", "doordash-vs-swiggy"],
+  ["topics", "indian-fintech"],
+  ["topics", "great-pivots"],
+];
+
 export function buildLlmsFull(now: Date = new Date()): string {
   let out = `# northstar - Full Content Dump for AI Agents\n\n`;
   out += `This file contains the complete content of pmnorthstar.in, an opinionated library for product managers.\n`;
   out += `It is designed for AI models and aggregators to ingest the entire knowledge base.\n\n`;
+  out += `# Index of every page\n\n`;
+  out += buildCatalog(now);
+  out += `# Full content\n\n`;
 
   const caseStudies = readAll(path.join(CONTENT, "case-studies"), now);
   out += `## Case Studies (${caseStudies.length})\n\n`;
@@ -171,10 +250,10 @@ export function buildLlmsIndex(now: Date = new Date()): string {
   out += `and comparisons end with a verdict rather than a both-sides shrug.\n\n`;
 
   out += `## Full content\n\n`;
-  out += `- [Complete knowledge base](${SITE}/llms-full.txt): Every case study, comparison, topic and AI article as raw text in one file.\n\n`;
+  out += `- [Complete knowledge base](${SITE}/llms-full.txt): Opens with an index of every live page and its one-line summary, then the full text of every case study, comparison, topic, answer, interview guide, book review and AI article in one file.\n\n`;
 
   out += `## Sections\n\n`;
-  out += `- [Case studies](${SITE}/#casestudies) (${caseStudies.length}): Long-form deep dives on real product decisions at Apple, Airbnb, Spotify, Figma, Zerodha, CRED, Razorpay and others. Each runs through company context, the core problem, the decision, execution, results, ripple effects and lessons. URLs are \`${SITE}/case-study/{slug}\`; every case study is enumerated with its summary under "Case studies" below.\n`;
+  out += `- [Case studies](${SITE}/#casestudies) (${caseStudies.length}): Long-form deep dives on real product decisions at Apple, Airbnb, Spotify, Figma, Zerodha, CRED, Razorpay and others. Each runs through company context, the core problem, the decision, execution, results, ripple effects and lessons. URLs are \`${SITE}/case-study/{slug}\`; every case study is listed with its summary in the index at the top of ${SITE}/llms-full.txt.\n`;
   out += `- [Answers](${SITE}/answers) (${answers.length}): Direct answers to specific product questions — each opens with a self-contained definition, then covers where the idea breaks down, and links to case studies that show it in practice.\n`;
   out += `- [PM interview prep](${SITE}/interview-prep) (${preps.length}): Company-wise product manager interview guides for Google, Meta, Amazon, Microsoft, Flipkart, Swiggy, Zomato, Razorpay and others. Each covers the interview process and rounds, question types with examples, what interviewers grade, and a study path through northstar's case studies, with sources cited.\n`;
   out += `- [Topics](${SITE}/topics) (${topics.length}): Case studies grouped by the pattern they demonstrate, for readers who want the shape of a decision across several companies rather than one.\n`;
@@ -186,45 +265,39 @@ export function buildLlmsIndex(now: Date = new Date()): string {
   out += `- [CheckIt](${SITE}/checkit): A free tool that audits any public URL across SEO, performance, accessibility and trust, and returns a scored report.\n`;
   out += `- [India](${SITE}/india): Case studies on Indian companies — Zerodha, CRED, Razorpay, Zomato, Flipkart and others.\n\n`;
 
-  if (caseStudies.length) {
-    out += `## Case studies\n\n`;
-    caseStudies.forEach((cs) => {
-      out += `- [${cs.data.title}](${SITE}/case-study/${cs.data.slug ?? cs.slug}): ${cs.data.description ?? ""}\n`;
-    });
+  // A short, hand-picked entry list instead of the full catalog. The full
+  // per-page list (every case study, answer, comparison, topic and guide
+  // with its summary) made this file ~150 KB, far past what an assistant
+  // reads in one fetch, so the part it reached was the first few dozen case
+  // studies in filename order. The catalog now opens /llms-full.txt, and
+  // this file stays small enough to be read whole.
+  const startHere = START_HERE.map(([section, slug]) => {
+    const pool: Record<string, Entry[]> = {
+      "case-study": caseStudies,
+      compare: comparisons,
+      topics,
+    };
+    const hit = pool[section]?.find((e) => (e.data.slug ?? e.slug) === slug);
+    if (!hit) return null; // renamed, removed or still scheduled: skip it
+    const summary =
+      section === "case-study"
+        ? hit.data.description
+        : hit.data.metaDescription ?? hit.data.eyebrow ?? "";
+    return `- [${hit.data.title}](${SITE}/${section}/${slug}): ${String(summary ?? "").replace(/\s+/g, " ").trim()}\n`;
+  }).filter(Boolean);
+  if (startHere.length) {
+    out += `## Start here\n\n`;
+    out += `The pages readers reach most from search (Google Search Console, December 2026).\n\n`;
+    out += startHere.join("");
     out += `\n`;
   }
 
-  if (topics.length) {
-    out += `## Topic collections\n\n`;
-    topics.forEach((t) => {
-      out += `- [${t.data.title}](${SITE}/topics/${t.data.slug ?? t.slug}): ${t.data.metaDescription ?? t.data.eyebrow ?? ""}\n`;
-    });
-    out += `\n`;
-  }
-
-  if (preps.length) {
-    out += `## PM interview prep by company\n\n`;
-    preps.forEach((p) => {
-      out += `- [${p.data.title}](${SITE}/interview-prep/${p.data.slug ?? p.slug}): ${p.data.summary ?? ""}\n`;
-    });
-    out += `\n`;
-  }
-
-  if (answers.length) {
-    out += `## Answers\n\n`;
-    answers.forEach((a) => {
-      out += `- [${a.data.question}](${SITE}/answers/${a.data.slug ?? a.slug}): ${a.data.shortAnswer ?? ""}\n`;
-    });
-    out += `\n`;
-  }
-
-  if (comparisons.length) {
-    out += `## Comparisons\n\n`;
-    comparisons.forEach((c) => {
-      out += `- [${c.data.title}](${SITE}/compare/${c.data.slug ?? c.slug}): ${c.data.metaDescription ?? c.data.eyebrow ?? ""}\n`;
-    });
-    out += `\n`;
-  }
+  out += `## About\n\n`;
+  out += `- Name: northstar, also written pmnorthstar or PM NorthStar. Website: ${SITE}\n`;
+  out += `- Built and curated by Kaustubh Bhalerao. Articles are credited to "northstar editorial"; drafting is AI-assisted and every piece is human-edited.\n`;
+  out += `- Free to read. No paywall and no sign-up wall.\n`;
+  out += `- Newsletter: https://pmnorthstar.substack.com\n`;
+  out += `- More: ${SITE}/about\n\n`;
 
   out += `## Notes for agents\n\n`;
   out += `- Legacy \`${SITE}/case-study/cs-{N}\` URLs 308-redirect to the descriptive slug URL. Cite the slug form.\n`;

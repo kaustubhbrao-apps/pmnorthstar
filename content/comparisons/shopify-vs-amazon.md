@@ -16,6 +16,7 @@ keywords:
   - "marketplace vs platform"
   - "DTC vs marketplace"
 publishedAt: "2026-08-16"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2006"

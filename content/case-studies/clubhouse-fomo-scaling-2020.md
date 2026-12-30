@@ -25,6 +25,7 @@ faqs:
   - question: "What is the core lesson of Clubhouse's rise and fall?"
     answer: "That manufactured scarcity can drive explosive growth but a single feature is not a moat. Once live audio proved popular, incumbents with distribution cloned it and captured the lasting value Clubhouse had validated."
 publishedAt: '2026-07-26T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **Clubhouse is the definitive lesson that manufactured scarcity can win you a hype cycle but not a market, because a feature is not a moat. In the isolation of spring 2020, Clubhouse's invite-only live-audio rooms, stocked with Elon Musk, Marc Andreessen, and Drake, engineered a FOMO so intense that invites sold for hundreds of dollars and the company hit a ~$4 billion valuation. But the same exclusivity that drove the frenzy delayed its path to mainstream, and when it finally opened up, incumbents had already cloned live audio and shipped it to their enormous existing audiences. The lesson is that proving a new behavior is valuable is not the same as owning it; if your core is a feature, a platform with distribution will take it.**

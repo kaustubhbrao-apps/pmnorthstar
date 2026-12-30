@@ -24,6 +24,7 @@ faqs:
   - question: How do you test agent-readiness before launch?
     answer: Measure how easily an autonomous agent can parse your pricing, discover your capabilities, and execute a test API call without human intervention — the kind of check the open-source CheckIt approach formalizes — rather than judging readiness by how polished the human-facing dashboard looks.
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-17'
 ---
 
 **This scenario captures the defining launch risk of the agentic web: a product can look like the future to humans and be invisible to the machines that increasingly do the buying. As autonomous procurement agents take over more B2B software evaluation, a beautiful, "vibe-coded" product — all CSS polish and human onboarding, but hostile to machine logic — fails the only audience that matters at launch. Procurement agents hit obfuscated markup, CAPTCHA-gated docs, and missing capability files, find no machine-readable contract, and bounce to an API-first competitor, producing busy dashboards and zero automated conversion. The lesson is that launch readiness is no longer how pretty your dashboard is; it's how easily an agent can parse your pricing, discover your capabilities, and complete a test transaction without a human — because in an agentic market, API clarity is the competitive advantage.**

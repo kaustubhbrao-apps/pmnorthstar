@@ -39,6 +39,7 @@ faqs:
       survives as a nostalgic reference and a cautionary tale about social
       platform durability.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-17'
 ---
 
 **MySpace lost its 100-million-user lead to a college network for one underlying reason: it extracted more value from its ecosystem than it created, and [Facebook](/compare/myspace-vs-facebook) did the opposite. The most visible symptom was a chaotic, ad-choked product, but the decisive error was strategic — MySpace refused to open a developer platform, guarding its advertising control, while [Facebook](/case-study/facebook-home-failure) turned developers into an engine that gave users fresh reasons to return every day. A user base is not a moat. A platform that creates more value than it captures is, and MySpace proved the difference by losing 100 million users in under three years.**

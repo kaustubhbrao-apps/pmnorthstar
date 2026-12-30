@@ -8,6 +8,7 @@ description: "Calendly built virality into its core action: every time a user sh
 outcome: "Bootstrapped to a roughly $3B valuation with tens of millions of users and strong profitability."
 year: 2013
 publishedAt: "2026-07-14"
+updatedAt: '2026-11-17'
 tags:
   - "product-led growth"
   - "virality"

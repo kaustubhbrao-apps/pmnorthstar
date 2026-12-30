@@ -8,6 +8,7 @@ description: "Dunzo pioneered hyperlocal delivery in India with a beloved 'get a
 outcome: "Collapsed from a celebrated unicorn to delayed salaries, mass exits, and a fire sale."
 year: 2022
 publishedAt: "2026-08-04"
+updatedAt: '2026-11-17'
 tags:
   - "quick commerce"
   - "unit economics"

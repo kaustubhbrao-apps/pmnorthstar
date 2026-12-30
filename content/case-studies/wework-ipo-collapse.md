@@ -39,6 +39,7 @@ faqs:
       Fund history — and contributed to broader credibility damage for the
       Vision Fund as a whole.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-14'
 ---
 
 **WeWork did not collapse because public investors discovered a fraud. It collapsed because they read the same document private investors had, and refused to accept the one reframing the whole $47 billion valuation depended on: that a real-estate company holding long leases was really a zero-marginal-cost technology platform.** The S-1 that was meant to be a victory lap instead became the exhibit. Within six weeks the IPO was dead, the valuation was cut by more than 80 percent, and the founder was gone. The remarkable thing is that nothing in the filing was secret — the market simply priced the facts differently than SoftBank had.

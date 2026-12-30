@@ -8,6 +8,7 @@ description: "Miro spent years building a multiplayer infinite canvas almost nob
 outcome: "Reached tens of millions of users and a $17.5B valuation as remote collaboration exploded."
 year: 2011
 publishedAt: "2026-07-21"
+updatedAt: '2026-11-17'
 tags:
   - "collaboration"
   - "remote work"

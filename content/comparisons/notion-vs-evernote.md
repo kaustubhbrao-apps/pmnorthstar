@@ -9,6 +9,7 @@ metaTitle: "Notion vs Evernote — Note Taking Apps Compared"
 metaDescription: "Compare Notion and Evernote. Learn why Evernote's single-player filing cabinet metaphor lost out to Notion's multiplayer, modular block architecture."
 accentColor: "#000000"
 publishedAt: "2026-07-08"
+updatedAt: '2026-11-17'
 keywords:
   - "Notion vs Evernote"
   - "productivity software"

@@ -35,6 +35,7 @@ faqs:
       stock dropped 77%. The Qwikster name was killed within weeks, but the
       strategic instinct (separate businesses) was right.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-17'
 ---
 
 **Netflix's shift from DVD to streaming is the definitive lesson in the timing of self-cannibalization: move too early and you starve a healthy business, move too late and you become Blockbuster. Reed Hastings deliberately attacked his own profitable, growing DVD operation — corporate heresy that nearly got him fired — because he understood that if Netflix didn't disrupt itself, someone else would. But timing was only half the story. What made the transition durable was the second decision, to own content rather than merely distribute it, which turned a fragile licensing-dependent service into a moat competitors could not license away.**

@@ -6,7 +6,16 @@ import { SubscribeForm } from "@/components/SubscribeForm";
 import { SidebarShell } from "@/components/SidebarShell";
 import { SITE_INFO } from "@/lib/site";
 import { BigDiv, Pill, SectionHead } from "@/components/Editorial";
-import { CASE_STUDY_COUNT, BOOK_COUNT, PLAYLIST_COUNT } from "@/data/inventory-counts";
+import {
+  CASE_STUDY_COUNT,
+  BOOK_COUNT,
+  PLAYLIST_COUNT,
+  COMPARISON_COUNT,
+  ANSWER_COUNT,
+  AI_DECODED_COUNT,
+  DRILL_COUNT,
+  TOPIC_COUNT,
+} from "@/data/inventory-counts";
 
 export default function AboutPage() {
   const socials: Array<{ href: string; label: string; icon: LucideIcon }> = [];
@@ -36,6 +45,32 @@ export default function AboutPage() {
               {PLAYLIST_COUNT} hand-picked YouTube playlists. No paywall, no signup wall, no ads. Built and curated by
               Kaustubh Bhalerao.
             </p>
+
+            {/* Plain, self-contained facts. This is the block an assistant
+                lifts when someone asks "what is northstar" or "what is
+                pmnorthstar", so every line stands on its own and names the
+                site, and the counts come from the same generated file as the
+                rest of the site, so they can't go stale. */}
+            <SectionHead title="northstar at a glance" className="mt-10" />
+            <dl
+              className="grid gap-x-6 gap-y-3"
+              style={{ gridTemplateColumns: "minmax(8rem, max-content) 1fr", fontFamily: "var(--font-body)", fontSize: "1.05rem", lineHeight: 1.55, maxWidth: "70ch" }}
+            >
+              {[
+                ["What it is", "northstar (pmnorthstar.in, often searched as \"pmnorthstar\") is a free online library for product managers, founders and people preparing for PM roles."],
+                ["What's in it", `${CASE_STUDY_COUNT} product case studies, ${COMPARISON_COUNT} company comparisons, ${ANSWER_COUNT} answers to product questions, ${BOOK_COUNT} book reviews, ${AI_DECODED_COUNT} AI Decoded pieces, ${DRILL_COUNT} SimulateIt decision drills, ${TOPIC_COUNT} topic collections and ${PLAYLIST_COUNT} YouTube playlists, plus company-wise PM interview guides.`],
+                ["Cost", "Free. No paywall, no sign-up needed to read, no display ads."],
+                ["Who runs it", "Built and curated by Kaustubh Bhalerao. Articles are credited to \"northstar editorial\"; drafting is AI-assisted and every piece is human-edited."],
+                ["Focus", "How real products were built, grown or lost, with a strong set of Indian companies such as Zerodha, CRED, Razorpay, Swiggy and BYJU'S alongside global ones."],
+                ["Started", "2026, in India."],
+                ["Newsletter", "pmnorthstar.substack.com"],
+              ].map(([k, v]) => (
+                <div key={k} className="contents">
+                  <dt style={{ fontWeight: 700, color: "var(--text-primary)" }}>{k}</dt>
+                  <dd style={{ margin: 0, color: "var(--text-muted)" }}>{v}</dd>
+                </div>
+              ))}
+            </dl>
 
             <SectionHead title="Why this exists" className="mt-10" />
             <div className="serif" style={{ fontSize: "1.18rem", lineHeight: 1.72, color: "var(--text-primary)", display: "grid", gap: "1.3rem", maxWidth: "70ch" }}>

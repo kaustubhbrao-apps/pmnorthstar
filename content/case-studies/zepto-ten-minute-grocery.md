@@ -8,6 +8,7 @@ description: "College dropouts Aadit Palicha and Kaivalya Vohra bet India's groc
 outcome: "Reached unicorn status in under a year and built one of India's fastest-growing quick-commerce networks."
 year: 2021
 publishedAt: "2026-07-28"
+updatedAt: '2026-11-17'
 tags:
   - "quick commerce"
   - "logistics"

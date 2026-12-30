@@ -100,7 +100,7 @@ export default function CompareLayout({
             // passage that answers "which won" without the surrounding table.
             abstract: cmp.verdict,
             datePublished: cmp.publishedAt ?? COMPARISONS_LAST_UPDATED,
-            dateModified: cmp.publishedAt ?? COMPARISONS_LAST_UPDATED,
+            dateModified: cmp.updatedAt ?? cmp.publishedAt ?? COMPARISONS_LAST_UPDATED,
             keywords: cmp.keywords.join(", "),
             mainEntityOfPage: { "@type": "WebPage", "@id": url },
           }),

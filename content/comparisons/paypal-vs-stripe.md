@@ -16,6 +16,7 @@ keywords:
   - "payments infrastructure"
   - "developer first fintech"
 publishedAt: "2026-08-19"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "1998"

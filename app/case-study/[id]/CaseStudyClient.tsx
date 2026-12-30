@@ -155,13 +155,14 @@ export function CaseStudyClient({
         url: `${SITE_URL}/logo-icon.svg`,
       },
     },
-    // Both derive from the study's own date, falling back to the corpus date
-    // sync computes. dateModified deliberately mirrors datePublished rather
-    // than reporting a site-wide "last reviewed" constant: we do not track
-    // per-study edits, and claiming every study was revised on the same day
-    // is a freshness signal that is simply not true.
+    // Both derive from the study's own dates, falling back to the corpus date
+    // sync computes. dateModified is the study's own updatedAt when it was
+    // rewritten after publishing (set per file, from the commit that did the
+    // rewrite), and otherwise mirrors datePublished. Never a site-wide
+    // "last reviewed" constant: claiming every study was revised on the same
+    // day is a freshness signal that is simply not true.
     datePublished: study.publishedAt || CASE_STUDIES_LAST_UPDATED,
-    dateModified: study.publishedAt || CASE_STUDIES_LAST_UPDATED,
+    dateModified: study.updatedAt || study.publishedAt || CASE_STUDIES_LAST_UPDATED,
     // The entity the study is about, stated as a thing rather than left for a
     // reader to infer from prose.
     about: {
@@ -234,7 +235,7 @@ export function CaseStudyClient({
               <p className="lede">{study.description}</p>
 
               <div className="flex items-center justify-between flex-wrap gap-4 mt-6">
-                <Byline label="Written" date={study.publishedAt || CASE_STUDIES_LAST_UPDATED} />
+                <Byline label="Written" date={study.updatedAt || study.publishedAt || CASE_STUDIES_LAST_UPDATED} />
                 <div className="flex items-center gap-3">
                   <SmartSaveButton
                     resource={{

@@ -24,6 +24,7 @@ faqs:
   - question: Why is PayPal's referral program considered the origin of growth hacking?
     answer: Because it proved that paying cash to acquire users at a deliberate loss can be rational when the product has strong network effects. It reframed customer acquisition cost as the price of a node in a compounding network rather than a one-off marketing expense.
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-17'
 ---
 
 **PayPal's $20-per-signup referral program is the origin story of growth hacking, and its real lesson is counterintuitive: in a network-effects business, paying to acquire users at a loss can be the most rational move on the board. Confinity gave every new user $20, and another $20 for each friend they brought, deliberately burning millions in venture capital on the bet that in digital payments the only durable moat is density. Growth hit 7 to 10 percent per day, PayPal crossed a million users within months, and the network it bought became so entrenched on eBay that eBay was eventually forced to acquire it for $1.5 billion. The lesson is that a high acquisition cost is only reckless if you misjudge the lifetime value of the network you are buying.**

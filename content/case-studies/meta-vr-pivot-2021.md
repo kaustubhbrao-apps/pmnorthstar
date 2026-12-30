@@ -25,6 +25,7 @@ faqs:
   - question: Did the Quest strategy actually work?
     answer: On hardware, largely yes. By subsidizing price, the Quest 2 and Quest 3 captured the large majority of the standalone VR market, and when Apple launched the $3,500 Vision Pro in 2024, Meta positioned the ~$500 Quest as the accessible mass-market alternative.
 publishedAt: '2026-09-16T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **Meta's metaverse pivot is the definitive case of a company spending staggering sums not for a product but for independence — to stop being a tenant on rivals' platforms and become a landlord of its own. In 2021, blinded by Apple's privacy change (a reported ~$10 billion hit) and losing young users to [TikTok](/case-study/tiktok-algorithm), Mark Zuckerberg grasped [Facebook](/case-study/facebook-home-failure)'s core vulnerability: it was entirely dependent on hardware and operating systems Apple and Google controlled. So he renamed the company Meta and committed roughly $10 billion a year to build the next computing platform. The sci-fi "metaverse" flopped and Reality Labs lost tens of billions — but the Quest line quietly won standalone VR. The lesson is that owning your distribution platform can be worth an enormous, unpopular bet, even when the headline vision fails.**

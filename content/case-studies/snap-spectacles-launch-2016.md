@@ -25,6 +25,7 @@ faqs:
   - question: Did Snap give up on Spectacles after the failure?
     answer: No. CEO Evan Spiegel treated the write-off as tuition for learning the hardware business and kept investing in the glasses form factor, reasoning that overlaying digital content on the real world required Snap to control the hardware rather than depend on Apple and Google.
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-17'
 ---
 
 **Snap Spectacles is the definitive lesson that flawless marketing cannot manufacture product-market fit — and that hype and demand are not the same thing. In 2016 Snap executed a masterclass in guerrilla launch: mysterious yellow vending machines, artificial scarcity, $130 glasses reselling for $1,000. Then it mistook that frenzy for deep, durable demand, over-produced hundreds of thousands of units, and discovered that people had bought the novelty of an exclusive drop, not a product they needed every day. Fewer than half were still using them a month later, and Snap ate a roughly $40 million write-off. The lesson is that a viral launch tells you people are curious, not that they will keep using the thing — and retention, not hype, is the only signal that scaling is safe.**

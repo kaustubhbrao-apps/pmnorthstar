@@ -9,6 +9,7 @@ metaTitle: "Linear vs Jira — Compare Issue Trackers and PM Tools"
 metaDescription: "Linear vs Jira. Why do developers hate Jira and love Linear? A deep dive into opinionated software vs infinitely configurable enterprise bloat."
 accentColor: "#5E6AD2"
 publishedAt: "2026-07-08"
+updatedAt: '2026-11-17'
 keywords:
   - "Linear vs Jira"
   - "issue trackers"

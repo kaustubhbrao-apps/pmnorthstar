@@ -38,6 +38,7 @@ faqs:
       2024-25, Tesla opened the network to other manufacturers (Ford, GM,
       Rivian) — turning a moat into a revenue line through charging fees.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-15'
 ---
 
 **Tesla's direct-to-consumer model is the clearest modern proof of two linked ideas: that distribution is product strategy, and that an incumbent's constraints can be a new entrant's most durable moat. By selling cars directly — fixed prices, online ordering, Apple-style showrooms — Tesla eliminated the adversarial dealership experience customers despise and captured the margin and data that dealers normally take. The deeper advantage is structural: franchise laws legally bar GM, Ford, and Toyota from copying it, so Tesla's edge is protected not by a patent but by its competitors' own century-old contracts. The most defensible moats are often the ones your rivals are legally unable to cross.**

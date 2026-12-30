@@ -48,7 +48,7 @@ export async function generateMetadata(
 
   return {
     title: titleField(study.metaTitle ?? study.title),
-    description: clampDescription(study.description),
+    description: clampDescription(study.metaDescription ?? study.description),
     keywords: [
       study.company,
       ...study.tags,
@@ -64,17 +64,18 @@ export async function generateMetadata(
       type: "article",
       url,
       title: study.title,
-      description: clampDescription(study.description),
+      description: clampDescription(study.metaDescription ?? study.description),
       siteName: "northstar",
       // The study's publish date, not study.year — that is when the events
       // described happened, which is not when this article went up.
       publishedTime: study.publishedAt ?? CASE_STUDIES_LAST_UPDATED,
+      modifiedTime: study.updatedAt ?? study.publishedAt ?? CASE_STUDIES_LAST_UPDATED,
       tags: study.tags,
     },
     twitter: {
       card: "summary_large_image",
       title: study.title,
-      description: clampDescription(study.description),
+      description: clampDescription(study.metaDescription ?? study.description),
     },
   };
 }

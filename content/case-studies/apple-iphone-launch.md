@@ -44,6 +44,7 @@ faqs:
       than all of Microsoft's products combined. The App Store ecosystem added
       hundreds of billions in additional value.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-15'
 ---
 
 **The iPhone is remembered as a feat of design, but its deeper lesson is about two kinds of courage most companies never show: the courage to subtract, and the courage to attack an industry's structure rather than just its products. Apple shipped a phone with no physical keyboard, no stylus, no copy-paste, and no carrier bloatware — violating every assumption the industry ran on — and simultaneously forced the carrier to surrender control it had never relinquished to any manufacturer. The device was magical because of what Apple left out and what it refused to concede, not only because of what it built. Reinventing a category usually means rewriting its rules, not out-speccing its incumbents.**

@@ -25,6 +25,7 @@ faqs:
   - question: "Why didn't the Fire Phone have Google apps?"
     answer: "Amazon ran a heavily forked version of Android (Fire OS) without the Google Play Store, so the phone lacked Google Maps, YouTube, and many popular apps. Consumers wouldn't pay a premium for a substandard app experience."
 publishedAt: '2026-07-05T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **The Fire Phone is the definitive lesson that a product built to serve the company instead of the customer will fail no matter how much money or technology is behind it. Amazon, wanting to own the mobile endpoint and fearing Apple and Google as gatekeepers, poured hundreds of millions into a phone whose flagship features — a 3D-ish interface and a button that scanned the world and sent you to buy it on Amazon — were designed around Amazon's bottom line, not any real user need. It launched at iPhone pricing, lacked Google's apps, and collapsed into a $170 million write-down within months. The lesson is that a distribution giant cannot force consumers into a closed, self-serving device; the hardware has to earn its place by serving the user first.**

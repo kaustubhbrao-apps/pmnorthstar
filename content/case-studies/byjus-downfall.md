@@ -3,6 +3,14 @@ id: cs-54
 slug: byjus-downfall
 company: Byju's
 title: How BYJU'S Lost $20 Billion in Two Years
+# Search title and snippet. "byjus downfall" is the page's biggest query
+# (6.5k impressions at position 8 in Dec 2026, no clicks), and the old
+# <title> never used the word.
+metaTitle: "BYJU'S Downfall: How It Lost $20 Billion in Two Years"
+metaDescription: >-
+  Why BYJU'S fell from a $22B valuation to insolvency in two years: 12
+  debt-funded acquisitions, loan-financed sales, Deloitte's exit and a frozen
+  $1.2B loan.
 category: Failure
 description: >-
   BYJU'S became India's most valuable startup at $22B by aggressively acquiring
@@ -48,6 +56,7 @@ faqs:
       reality was unmanageable conglomerate complexity that none of these
       businesses integrated into.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-14'
 ---
 
 **BYJU'S did not fail because the market disappeared or a competitor out-built it. It failed because the business model only worked while it was growing, and the moment growth paused, every mechanism that had powered the ascent — loan-financed contracts, debt-funded acquisitions, aggressive sales — reversed into a mechanism of collapse.** By 2022 the company was worth $22 billion, employed more than 50,000 people, and owned a dozen edtech businesses. By 2024 the founder had been removed from the board, lenders had frozen the Irish subsidiary, and regulators in two countries were investigating. The arc from most valuable Indian startup to NCLT insolvency took barely two years, and it is one of the largest destructions of equity value in startup history.

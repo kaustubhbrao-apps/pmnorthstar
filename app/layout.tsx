@@ -60,6 +60,18 @@ const newsreader = Newsreader({
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://pmnorthstar.in";
 
+// Every way people write the brand. Search Console (Dec 2026) shows
+// "pmnorthstar" as the most-clicked branded query, and "north star library"
+// spelled as two words also appears. Shared by the Organization and WebSite
+// nodes below.
+const BRAND_ALTERNATE_NAMES = [
+  "pmnorthstar",
+  "pmnorthstar.in",
+  "PM NorthStar",
+  "NorthStar PM",
+  "North Star PM library",
+];
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
@@ -166,24 +178,57 @@ export default function RootLayout({
         />
       </head>
       <body>
-        {/* Site-wide JSON-LD: WebSite schema for search */}
+        {/* Site-wide JSON-LD: the Organization behind the site and the
+            WebSite it publishes, in one graph. The Organization names every
+            form of the brand people actually type ("pmnorthstar" is the
+            top branded query in Search Console, and "northstar" alone is a
+            common word that matches many other companies), so search engines
+            and assistants can resolve all of them to this site. */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "WebSite",
-              name: "northstar",
-              alternateName: "northstar PM",
-              url: SITE_URL,
-              description:
-                "Free curated library of books, case studies, and YouTube playlists for product managers.",
-              inLanguage: "en-US",
-              potentialAction: {
-                "@type": "SearchAction",
-                target: `${SITE_URL}/?q={search_term_string}`,
-                "query-input": "required name=search_term_string",
-              },
+              "@graph": [
+                {
+                  "@type": "Organization",
+                  "@id": `${SITE_URL}/#organization`,
+                  name: "northstar",
+                  alternateName: BRAND_ALTERNATE_NAMES,
+                  url: SITE_URL,
+                  logo: {
+                    "@type": "ImageObject",
+                    url: `${SITE_URL}/logo-icon.svg`,
+                  },
+                  description:
+                    "northstar (pmnorthstar.in) is a free, no-paywall library for product managers and founders: long-form product case studies, book reviews, company comparisons, PM interview guides and direct answers to product questions.",
+                  founder: { "@type": "Person", name: "Kaustubh Bhalerao" },
+                  sameAs: ["https://pmnorthstar.substack.com"],
+                  knowsAbout: [
+                    "Product management",
+                    "Product strategy",
+                    "Startup case studies",
+                    "Product manager interviews",
+                    "Indian startups",
+                  ],
+                },
+                {
+                  "@type": "WebSite",
+                  "@id": `${SITE_URL}/#website`,
+                  name: "northstar",
+                  alternateName: BRAND_ALTERNATE_NAMES,
+                  url: SITE_URL,
+                  description:
+                    "Free curated library of case studies, book reviews, comparisons and playlists for product managers.",
+                  inLanguage: "en-US",
+                  publisher: { "@id": `${SITE_URL}/#organization` },
+                  potentialAction: {
+                    "@type": "SearchAction",
+                    target: `${SITE_URL}/?q={search_term_string}`,
+                    "query-input": "required name=search_term_string",
+                  },
+                },
+              ],
             }),
           }}
         />

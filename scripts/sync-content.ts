@@ -322,6 +322,10 @@ function syncComparisons() {
       fields.push(`    accentColor: ${ts(d.accentColor)}`);
       fields.push(`    rows: ${tsObjArr(d.rows, 6)}`);
       if (d.publishedAt) fields.push(`    publishedAt: ${ts(d.publishedAt)}`);
+      // Optional. The date of the last real rewrite, when one happened after
+      // publishing. Feeds dateModified, the visible "Updated" line and the
+      // sitemap, so the date a crawler sees is the date the page changed.
+      if (d.updatedAt) fields.push(`    updatedAt: ${ts(d.updatedAt)}`);
       if (d.faqs) fields.push(`    faqs: ${tsObjArr(d.faqs, 6)}`);
       return `  {\n${fields.join(",\n")},\n  }`;
     })
@@ -349,6 +353,8 @@ export interface Comparison {
   // ISO date. Optional: no publishedAt = always live. A future date
   // hides the comparison until then in production (dev sees all).
   publishedAt?: string;
+  // ISO date of the last substantive rewrite after publishing, if any.
+  updatedAt?: string;
   faqs?: ComparisonFAQ[];
 }
 
@@ -536,6 +542,10 @@ function syncCaseStudies() {
       // is allowed to run long; metaTitle is the <title>, which a result cuts
       // at around 60 characters. Only set where the two need to differ.
       if (d.metaTitle) fields.push(`    metaTitle: ${ts(d.metaTitle)}`);
+      // Optional search snippet. description is the editorial summary shown
+      // on the page and in llms.txt; metaDescription only replaces it in the
+      // <meta> tag, for pages whose summary doesn't match what people search.
+      if (d.metaDescription) fields.push(`    metaDescription: ${ts(d.metaDescription)}`);
       fields.push(`    category: ${ts(d.category)}`);
       fields.push(`    description: ${ts(d.description)}`);
       fields.push(`    outcome: ${ts(d.outcome)}`);
@@ -545,6 +555,7 @@ function syncCaseStudies() {
       fields.push(`    logo: ${ts(d.logo)}`);
       if (d.region) fields.push(`    region: ${ts(d.region)}`);
       if (d.publishedAt) fields.push(`    publishedAt: ${ts(d.publishedAt)}`);
+      if (d.updatedAt) fields.push(`    updatedAt: ${ts(d.updatedAt)}`);
       return `  {\n${fields.join(",\n")},\n  }`;
     })
     .join(",\n");
@@ -581,6 +592,8 @@ export interface CaseStudy {
   // Optional shorter SEO title. Falls back to the title field, which doubles
   // as the page's H1 and is free to run past what a search result will show.
   metaTitle?: string;
+  // Optional search snippet; falls back to description.
+  metaDescription?: string;
   category: string;
   description: string;
   outcome: string;
@@ -596,6 +609,8 @@ export interface CaseStudy {
   // everything. Detail/list pages are force-dynamic so the date takes
   // effect at request time without a redeploy (mirrors SimulateIt drills).
   publishedAt?: string;
+  // ISO date of the last substantive rewrite after publishing, if any.
+  updatedAt?: string;
 }
 
 export const caseStudies: CaseStudy[] = [

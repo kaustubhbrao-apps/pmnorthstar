@@ -8,6 +8,7 @@ description: "Reddit built one of the internet's largest communities by handing 
 outcome: "Grew to one of the world's most-visited sites and IPO'd in 2024, despite recurring user revolts."
 year: 2005
 publishedAt: "2026-08-11"
+updatedAt: '2026-11-17'
 tags:
   - "community"
   - "governance"

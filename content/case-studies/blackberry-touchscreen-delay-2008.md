@@ -25,6 +25,7 @@ faqs:
   - question: "Who led BlackBerry during its decline and turnaround?"
     answer: "Co-CEOs Mike Lazaridis and Jim Balsillie led during the fateful 2008 period and dismissed the iPhone threat. John Chen later took over and pivoted the company away from phones into enterprise security and QNX automotive software."
 publishedAt: '2026-07-19T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **BlackBerry is the textbook Innovator's Dilemma: a dominant company killed not by a better product on its own terms, but by a shift in who got to decide the terms. RIM owned corporate communication — over half the US smartphone market, addictive enough to be nicknamed "CrackBerry" — and scoffed at the iPhone as a fragile consumer toy with a clumsy virtual keyboard and no enterprise security. What it missed was the consumerization of IT: executives bought iPhones personally, loved them, and forced their IT departments to support them, inverting the power dynamic RIM's entire business depended on. The lesson is that disruption often arrives by changing who holds the buying decision, and defending your product's strengths is no defense against that.**

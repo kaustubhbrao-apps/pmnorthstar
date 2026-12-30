@@ -16,6 +16,7 @@ keywords:
   - "subscription entertainment"
   - "Netflix vs Spotify revenue"
 publishedAt: "2026-08-07"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "1997"

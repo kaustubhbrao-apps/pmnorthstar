@@ -16,6 +16,7 @@ keywords:
   - "Twitter vs LinkedIn for marketing"
   - "B2B social media"
 publishedAt: "2026-09-18"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2003"

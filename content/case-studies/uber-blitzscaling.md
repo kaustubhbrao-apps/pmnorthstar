@@ -39,6 +39,7 @@ faqs:
       approach after Uber's 2017 culture crisis. The duopoly outcome (vs
       winner-takes-all) was worse for Uber than expected.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-17'
 ---
 
 **The consensus reads Uber as proof that blitzscaling works — spend fast enough and the market tips to a single winner. Uber's own ledger says something more uncomfortable: the playbook was brilliant at manufacturing liquidity and far weaker at manufacturing returns. Its real innovation was not the app but turning market entry into a factory process. Proving ride-hailing worked in San Francisco after its 2010 launch was the easy part; the hard part was solving the same chicken-and-egg marketplace problem hundreds of times, in cities with different regulators, competitors, and transport cultures. Uber's answer was a repeatable launch sequence built on one counterintuitive rule: buy supply before demand. That single decision is what let Uber reach 70+ countries faster than any rival could follow — and the same machine burned more than $25 billion of investor capital, never produced the winner-take-all monopoly the strategy was financed against, and did not post a full-year operating profit until 2023, fourteen years after it launched.**

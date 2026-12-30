@@ -21,6 +21,7 @@ faqs:
   - question: What makes an AI product defensible against the foundation models?
     answer: Depth, not cleverness. Defensibility comes from read/write access to proprietary data systems, deep integration into messy enterprise workflows, and owning the end-to-end execution of a business objective — things a general model cannot replicate with a prompt.
 publishedAt: '2026-08-19T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **This is the defining strategic risk of the AI application layer: if your entire value proposition can be replicated by a single good prompt in the next model release, you don't have a product — you have a feature the platform will eventually ship. The "thin wrapper" startups of 2022–2023 reached unicorn valuations by putting a friendly interface and prompt templates on top of raw LLM APIs, solving a real UX gap. But that model assumed the foundation-model providers would permanently ignore the application layer, and they didn't. As native chat, memory, and prompt libraries arrived in first-party apps, the standalone wrapper's value evaporated. The lesson is that defensibility in the AI era comes not from clever prompting or a slick UI but from embedding into proprietary data and messy enterprise workflows the model can't reach on its own.**

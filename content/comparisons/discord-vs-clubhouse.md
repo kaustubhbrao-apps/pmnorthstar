@@ -47,6 +47,7 @@ faqs:
     answer: "Only with a major architectural pivot. The ephemeral live-audio format was the wrong primitive for community-building — it optimized for FOMO instead of compound usage. Clubhouse waited too long to add recording and persistent rooms; by the time they did, Discord had already absorbed the audience."
   - question: "What's the lesson from Discord vs Clubhouse?"
     answer: "In community products, the year-1 architectural decision determines the next decade. Discord chose persistence + bots + cross-platform from day one — those compounded into a moat competitors couldn't replicate. Clubhouse chose live-only + invite-only + iOS-only — those compounded into a ceiling. Architectural decisions are strategic, not technical."
+updatedAt: '2026-11-14'
 ---
 
 **Discord and Clubhouse made the same bet — that people want to gather online around shared interests — and arrived at opposite fates because of a single architectural choice made at the foundation: whether the gathering persists or disappears. Discord built for persistence, with servers, channels, and history that stay. Clubhouse built for ephemerality, with live rooms that vanished when they ended. Five years later Discord is a roughly $15 billion company still growing, and Clubhouse pivoted and faded. The decision that looked like a product detail turned out to be the whole business.**
