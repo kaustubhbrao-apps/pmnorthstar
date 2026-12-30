@@ -59,7 +59,7 @@ export default function AboutPage() {
               {[
                 ["What it is", "northstar (pmnorthstar.in, often searched as \"pmnorthstar\") is a free online library for product managers, founders and people preparing for PM roles."],
                 ["What's in it", `${CASE_STUDY_COUNT} product case studies, ${COMPARISON_COUNT} company comparisons, ${ANSWER_COUNT} answers to product questions, ${BOOK_COUNT} book reviews, ${AI_DECODED_COUNT} AI Decoded pieces, ${DRILL_COUNT} SimulateIt decision drills, ${TOPIC_COUNT} topic collections and ${PLAYLIST_COUNT} YouTube playlists, plus company-wise PM interview guides.`],
-                ["Cost", "Free. No paywall, no sign-up needed to read, no display ads."],
+                ["Cost", "Free. No paywall and no sign-up needed to read. Paid for by ads and affiliate links."],
                 ["Who runs it", "Built and curated by Kaustubh Bhalerao. Articles are credited to \"northstar editorial\"; drafting is AI-assisted and every piece is human-edited."],
                 ["Focus", "How real products were built, grown or lost, with a strong set of Indian companies such as Zerodha, CRED, Razorpay, Swiggy and BYJU'S alongside global ones."],
                 ["Started", "2026, in India."],
@@ -133,8 +133,9 @@ export default function AboutPage() {
                 The newsletter is opt-in only.
               </li>
               <li>
-                <strong style={{ color: "var(--text-primary)" }}>No display ads.</strong> The only monetization is
-                Amazon affiliate links on book pages, which help fund continued work.
+                <strong style={{ color: "var(--text-primary)" }}>Ads and affiliate links pay for it.</strong> Google AdSense
+                ads and affiliate links (Amazon on book pages, software and course links in the directories) fund the
+                work. They never change what we list or how it ranks.
               </li>
               <li>
                 <strong style={{ color: "var(--text-primary)" }}>No fake personal byline.</strong> Every piece is
@@ -148,7 +149,7 @@ export default function AboutPage() {
               </li>
               <li>
                 <strong style={{ color: "var(--text-primary)" }}>No reselling your data.</strong> We don&apos;t collect
-                emails for resale. Analytics is privacy-friendly, with no third-party trackers.
+                emails for resale. Our own analytics is privacy-friendly; Google AdSense sets its own cookies to show ads.
               </li>
             </ul>
 
