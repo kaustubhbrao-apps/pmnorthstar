@@ -33,6 +33,10 @@ export const affiliateLinks: Record<string, string> = {
   "saas-pricing/interakt": "",
   // Keka referral partners (approval needed)
   "hr-payroll-software/keka": "",
+  // Amplitude affiliate programme on PartnerStack (approval needed)
+  "pm-tools/amplitude": "",
+  // Dovetail referral partner programme
+  "pm-tools/dovetail": "",
   // Zimyo partner programme (approval needed)
   "hr-payroll-software/zimyo": "",
   // PayU partner portal referral link
