@@ -11,7 +11,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://pmnorthstar.in";
 export const metadata: Metadata = {
   title: "Directories: Programmes, Tools, Stipends and Prices, Checked",
   description:
-    "NorthStar's directories: executive programmes, PM tools in rupees, HR software, APM programmes, certifications, MBA stipends and Indian SaaS prices. Every row checked at the source.",
+    "NorthStar's directories: IIM and ISB executive programmes, PM courses, certifications, MBA stipends, PM tools in rupees, HR and payroll software and Indian SaaS prices. Every row checked at the source.",
   alternates: { canonical: `${SITE_URL}/directories` },
 };
 

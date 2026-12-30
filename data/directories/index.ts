@@ -5,11 +5,12 @@ import { hrSoftware } from "./hr-software";
 import { pmCourses } from "./pm-courses";
 import { certifications } from "./certifications";
 import { mbaStipends } from "./mba-stipends";
+import { saasPricing } from "./saas-pricing";
 
 export type { Directory, DirEntry, DirFacet, DirFacetOption } from "./types";
 
 // Order here is the order on the /directories hub.
-export const directories: Directory[] = [executiveProgrammes, pmCourses, certifications, mbaStipends, pmTools, hrSoftware];
+export const directories: Directory[] = [executiveProgrammes, pmCourses, certifications, mbaStipends, pmTools, hrSoftware, saasPricing];
 
 // A filter page needs at least this many entries, so no page is a list of one.
 export const MIN_FACET_ENTRIES = 2;
