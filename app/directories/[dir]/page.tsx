@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { SidebarShell } from "@/components/SidebarShell";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Footer } from "@/components/Footer";
+import Link from "next/link";
 import { SectionHead, FaqList } from "@/components/Editorial";
 import { DirTable, FacetNav } from "@/components/DirectoryViews";
 import { AdSlot } from "@/components/AdSlot";
@@ -105,6 +106,25 @@ export default function DirectoryPage({ params }: { params: { dir: string } }) {
         </div>
 
         <FaqList faqs={d.faqs} className="mt-10" />
+
+        {(d.related ?? []).length > 0 && (
+          <>
+            <SectionHead title="Related directories" />
+            <div className="heads wide">
+              {(d.related ?? [])
+                .map((slug) => getDirectory(slug))
+                .filter((x): x is NonNullable<typeof x> => Boolean(x))
+                .map((r) => (
+                  <Link key={r.slug} href={`/directories/${r.slug}`} className="vsbox">
+                    <div className="vs" style={{ fontSize: "1.15rem" }}>
+                      {r.shortTitle}
+                    </div>
+                    <div className="m">{r.metaDescription}</div>
+                  </Link>
+                ))}
+            </div>
+          </>
+        )}
       </div>
       <Footer />
     </SidebarShell>

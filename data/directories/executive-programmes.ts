@@ -748,6 +748,7 @@ export const executiveProgrammes: Directory = {
     },
   ],
   updatedAt: C,
+  related: ["pm-courses", "certifications"],
   schemaType: "Course",
   faqFor: (e) => {
     const f = (l: string) => e.facts.find((x) => x.label === l)?.value;

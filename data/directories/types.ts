@@ -69,6 +69,7 @@ export interface Directory {
   updatedAt: string; // ISO date
   schemaType: "Course" | "SoftwareApplication" | "Occupation" | "Thing";
   disclaimer?: string;
+  related?: string[]; // slugs of directories to link from this one
   // Questions built from an entry's facts, added to its hand-written FAQs.
   faqFor?: (e: DirEntry) => DirFaq[];
 }

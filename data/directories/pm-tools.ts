@@ -392,6 +392,7 @@ export const pmTools: Directory = {
     { question: "Why do these pages show dollars?", answer: "Pricing pages localise by country. Outside India they show US dollars; some vendors bill Indian cards in rupees. We convert at the RBI reference rate so the figures are comparable." },
   ],
   updatedAt: C,
+  related: ["saas-pricing", "hr-payroll-software"],
   schemaType: "SoftwareApplication",
   disclaimer: "NorthStar is independent and is not paid by any vendor listed here. Prices change often; confirm on the vendor's page before you buy.",
   faqFor: (e) => {

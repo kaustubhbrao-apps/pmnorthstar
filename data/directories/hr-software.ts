@@ -257,6 +257,7 @@ export const hrSoftware: Directory = {
     { question: "Is GST extra on HR software?", answer: "Yes. All prices here are before 18% GST, which a GST-registered business can usually claim back as input credit." },
   ],
   updatedAt: C,
+  related: ["saas-pricing", "pm-tools"],
   schemaType: "SoftwareApplication",
   disclaimer: "NorthStar is independent and is not paid by any vendor listed here. Prices change; confirm on the vendor's page or quote before you buy.",
   faqFor: (e) => {
