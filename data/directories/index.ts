@@ -1,10 +1,12 @@
 import type { Directory, DirEntry, DirFacet, DirFacetOption } from "./types";
 import { executiveProgrammes } from "./executive-programmes";
+import { pmTools } from "./pm-tools";
+import { hrSoftware } from "./hr-software";
 
 export type { Directory, DirEntry, DirFacet, DirFacetOption } from "./types";
 
 // Order here is the order on the /directories hub.
-export const directories: Directory[] = [executiveProgrammes];
+export const directories: Directory[] = [executiveProgrammes, pmTools, hrSoftware];
 
 // A filter page needs at least this many entries, so no page is a list of one.
 export const MIN_FACET_ENTRIES = 2;
