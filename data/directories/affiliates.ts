@@ -22,6 +22,16 @@ export const affiliateLinks: Record<string, string> = {
   "pm-courses/sp-jain-simplilearn-professional-certification-product-management": "",
   // Shiprocket affiliate partnership
   "saas-pricing/shiprocket": "",
+  // Miro affiliate programme on PartnerStack
+  "pm-tools/miro": "",
+  // Freshworks affiliate programme (Freshdesk)
+  "saas-pricing/freshdesk": "",
+  // Cashfree affiliate programme
+  "saas-pricing/cashfree-payment-gateway": "",
+  // Interakt referral partnership (approval needed)
+  "saas-pricing/interakt": "",
+  // Keka referral partners (approval needed)
+  "hr-payroll-software/keka": "",
 };
 
 export function affiliateFor(dir: string, slug: string): string | undefined {
