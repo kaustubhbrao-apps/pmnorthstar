@@ -53,6 +53,12 @@ interface CompareClientProps {
 
 const MORE_SHOWN = 9;
 
+function foundedYears(rows: Comparison["rows"]): { a: string | null; b: string | null } {
+  const row = rows.find((r) => /^(founded|origin)/i.test(r.label.trim()));
+  const year = (text?: string) => text?.match(/\b(1[89]\d{2}|20\d{2})\b/)?.[1] ?? null;
+  return { a: year(row?.a), b: year(row?.b) };
+}
+
 export function CompareClient({ cmp, a, b, otherComps, relatedAnswers }: CompareClientProps) {
   // "Airbnb vs Booking.com — Two ways to solve…" → the part after the dash
   // becomes the lede; the pair itself is the title.
@@ -63,6 +69,11 @@ export function CompareClient({ cmp, a, b, otherComps, relatedAnswers }: Compare
   // Zomato's), so their company names made the heading contradict the title.
   const fromTitle = splitVs(cmp.title);
   const heading = fromTitle.b ? fromTitle : { a: a.company, b: b.company };
+  // The linked case studies carry the year of the case, not the year the
+  // company was founded (Peloton's case is 2021, Blinkit's is Zomato's 2008),
+  // so "founded" comes from the comparison's own Founded or Origin row and is
+  // left out when that row has no year.
+  const founded = foundedYears(cmp.rows);
   const aHref = `/case-study/${getCaseStudySlug(a.id)}`;
   const bHref = `/case-study/${getCaseStudySlug(b.id)}`;
 
@@ -74,7 +85,7 @@ export function CompareClient({ cmp, a, b, otherComps, relatedAnswers }: Compare
           items={[
             { label: "northstar", href: "/" },
             { label: "Head-to-Head", href: "/compare" },
-            { label: `${a.company} vs ${b.company}` },
+            { label: `${heading.a} vs ${heading.b}` },
           ]}
         />
         <BigDiv>Head-to-Head · {cmp.rows.length} dimensions</BigDiv>
@@ -133,7 +144,7 @@ export function CompareClient({ cmp, a, b, otherComps, relatedAnswers }: Compare
             />
 
             <SectionHead title="Side by side" className="mt-10" />
-            <CmpTable a={a.company} b={b.company} rows={cmp.rows} />
+            <CmpTable a={heading.a} b={heading.b} rows={cmp.rows} />
 
             {/* Verdict — the artifact's red "play" block. */}
             <div className="play mt-10">
@@ -196,14 +207,18 @@ export function CompareClient({ cmp, a, b, otherComps, relatedAnswers }: Compare
                 <span className="sn">{cmp.rows.length}</span>
                 <span className="sl">Dimensions compared</span>
               </div>
-              <div className="statrow">
-                <span className="sn">{a.year}</span>
-                <span className="sl">{a.company} founded</span>
-              </div>
-              <div className="statrow">
-                <span className="sn">{b.year}</span>
-                <span className="sl">{b.company} founded</span>
-              </div>
+              {founded.a && (
+                <div className="statrow">
+                  <span className="sn">{founded.a}</span>
+                  <span className="sl">{heading.a} founded</span>
+                </div>
+              )}
+              {founded.b && (
+                <div className="statrow">
+                  <span className="sn">{founded.b}</span>
+                  <span className="sl">{heading.b} founded</span>
+                </div>
+              )}
               {cmp.faqs && cmp.faqs.length > 0 && (
                 <div className="statrow">
                   <span className="sn">{cmp.faqs.length}</span>

@@ -12,9 +12,7 @@ description: >-
   became more valuable than ever. The second act was a $568M acquisition of
   Blinkit when quick commerce looked unviable — a bet that aged perfectly.
 outcome: >-
-  Profitable by FY24. ₹4,000+ Cr annualized profit run rate. Quick commerce
-  (Blinkit) became more profitable per order than food delivery. Stock recovered
-  to all-time highs by 2026.
+  Profitable by FY24. Renamed Eternal in 2025. Blinkit turned adjusted EBITDA positive and became the group's growth engine, with 2,751 dark stores by September 2026.
 year: 2008
 tags:
   - post-IPO
@@ -47,20 +45,12 @@ faqs:
       higher AOVs and lower variable delivery cost per order.
   - question: Is quick commerce in India profitable?
     answer: >-
-      By 2025-26, top-3 quick commerce players (Blinkit, Zepto, Instamart) all
-      hit contribution margin profitability per order in mature cities. Blinkit
-      specifically reported positive EBITDA in metro markets through a
-      combination of higher AOV, ad revenue from brands, and dark-store density
-      that drove down per-order delivery cost. The 'quick commerce is unviable'
-      narrative collapsed in 2024-25.
+      Only partly. Blinkit turned adjusted EBITDA positive in the January to March 2026 quarter and earned ₹184 crore in the quarter ended September 2026, helped by higher order values, brand advertising and dark-store density. In the March 2026 quarter, Zepto and Swiggy Instamart were still losing over ₹1,000 crore each on an adjusted EBITDA basis, so profitability depends heavily on scale and density.
   - question: How big is Zomato now?
     answer: >-
-      By 2026, Zomato's market cap is back above its IPO peak. Annualized
-      revenue crossed ₹20,000 Cr. Profitability hit ₹4,000+ Cr run rate. Blinkit
-      became more valuable as a standalone unit than Zomato's food delivery
-      business per most analyst estimates. The company is one of India's
-      most-watched post-IPO turnaround stories.
+      The listed company is now called Eternal Ltd, with Zomato and Blinkit as its biggest brands. For the quarter ended September 2026, Eternal reported ₹24,138 crore in revenue from operations and a net profit of ₹125 crore, and Blinkit ran 2,751 dark stores. Blinkit is now the group's main growth engine.
 publishedAt: '2026-05-18'
+updatedAt: '2026-12-30'
 ---
 
 Zomato's IPO in July 2021 was the moment Indian tech finally arrived on the public market stage. The company listed at a $12 billion valuation, oversubscribed 38x, and the stock popped 65% on day one. For a few months, it looked like the validation Indian internet entrepreneurs had been waiting for. Then the same forces that lifted it started reversing. The Federal Reserve started raising rates, global tech multiples compressed, and Indian retail investors realized that food delivery was structurally hard to make profitable. By mid-2022, Zomato was trading 75% below its IPO peak. Most narratives stopped there: "the food delivery IPO crashed." But the actual interesting story is what Zomato did next.
@@ -71,7 +61,9 @@ Between 2022 and 2024, Zomato made a series of quieter but equally important dec
 
 The quick commerce thesis started paying off in 2023-24, faster than even Zomato had projected. Blinkit's unit economics flipped positive in mature metro markets through a combination of higher average order values (₹600+ vs ₹350 for food delivery), ad revenue from brands paying to be featured in the app, and dark-store density that drove down per-order delivery cost. The "quick commerce is structurally unviable" narrative — held by most Indian investors as recently as 2023 — collapsed. Blinkit went from being the embarrassing acquisition that had punished the stock in 2022 to being Zomato's most valuable business unit by 2025. The same analysts who had called the deal desperate were now writing notes about how Goyal had timed the category bet perfectly.
 
-The financial vindication came in waves through 2024 and 2025. Zomato hit positive EBITDA in multiple quarters. Annualized profit reached ₹4,000+ crore run rate by late 2025. The stock recovered past its IPO peak, then kept climbing. Quick commerce, the category that nearly killed the stock when Zomato bet on it, became the reason institutional investors started writing buy ratings again. Blinkit alone was being valued by some analysts at more than Zomato's entire pre-acquisition market cap. The lesson the market was finally absorbing was that Indian consumer internet companies can survive post-IPO drawdowns and emerge stronger, but only if leadership uses the down period to make hard portfolio decisions instead of defending the original story.
+The financial vindication came in waves through 2024 and 2025. Zomato hit positive EBITDA in multiple quarters and reported its first full-year profit for FY24. The stock recovered past its IPO price, then kept climbing. Quick commerce, the category that nearly killed the stock when Zomato bet on it, became the reason institutional investors started writing buy ratings again. Blinkit alone was being valued by some analysts at more than Zomato's entire pre-acquisition market cap. The lesson the market was finally absorbing was that Indian consumer internet companies can survive post-IPO drawdowns and emerge stronger, but only if leadership uses the down period to make hard portfolio decisions instead of defending the original story.
+
+In 2025 the listed company renamed itself Eternal Ltd, with Zomato, Blinkit, District and Hyperpure as brands underneath it. The new name matched where the business had moved: by the quarter ended September 2026, Blinkit's net order value was ₹20,940 crore, it ran 2,751 dark stores, and it posted an adjusted EBITDA profit of ₹184 crore, a year after losing ₹156 crore in the same quarter. Eternal reported ₹24,138 crore in revenue from operations and a net profit of ₹125 crore for that quarter. Zomato is now one of the brands, not the name on the share certificate.
 
 Zomato's second act reshaped how the Indian VC and public market ecosystem thinks about post-IPO turnarounds. The default assumption used to be that a 75% drawdown was terminal for new-economy companies. Zomato proved that profitability and category bets can rebuild trust even after the worst possible debut. The company also changed how Indian consumer founders think about platform vs single-product strategies. The [Swiggy](/case-study/swiggy-instamart-bet) IPO in late 2024 was priced more conservatively partly because the market had absorbed Zomato's lesson: focus and ruthless prioritization beat broad super-app aspirations.
 
