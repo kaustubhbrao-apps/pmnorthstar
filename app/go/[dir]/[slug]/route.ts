@@ -33,7 +33,9 @@ export async function GET(req: NextRequest, { params }: { params: { dir: string;
   }
 
   const ua = req.headers.get("user-agent") || "";
-  if (!BOT_UA.test(ua)) {
+  const isBot = BOT_UA.test(ua);
+  console.info(`outbound ${params.dir}/${params.slug} ${to} counted=${!isBot}`);
+  if (!isBot) {
     const kind = params.slug === "sponsored" ? "sponsored" : to;
     const eventKey = `directory_outbound_clicked|${params.dir}|${params.slug}|${kind}`;
     try {
