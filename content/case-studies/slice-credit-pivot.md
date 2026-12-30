@@ -3,6 +3,8 @@ id: cs-61
 slug: slice-credit-pivot
 company: Slice
 title: How Slice Pivoted from Credit Cards to Banking — Twice
+metaDescription: "How Slice built a credit card for under-25s, lost its model to an RBI rule change, went UPI-first and merged with North East Small Finance Bank in 2024."
+metaTitle: "Slice History: From Gen Z Credit Card to a Bank"
 category: Strategy
 description: >-
   Rajan Bajaj built India's first credit card for Gen Z when no bank would issue

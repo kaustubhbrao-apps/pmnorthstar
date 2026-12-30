@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
+import { INDEXNOW_KEY } from "@/lib/indexnow";
 
 // Sliding window rate limit store (In-memory on the Edge)
 // Note: This is per-edge-region and per-instance. It's not a global sync
@@ -104,7 +105,15 @@ const AI_AGENT_REGEX =
 
 // Crawl-critical endpoints. Never throttled for anyone — if Google can't
 // read these, nothing else about the site's SEO matters.
-const ALWAYS_ALLOW = new Set(["/robots.txt", "/sitemap.xml"]);
+// The RSS feed and the IndexNow key file are here too: feed readers and
+// IndexNow's ownership check often use generic HTTP-client user agents that
+// SCRAPER_REGEX below would refuse, and both responses are small and cached.
+const ALWAYS_ALLOW = new Set([
+  "/robots.txt",
+  "/sitemap.xml",
+  "/feed.xml",
+  `/${INDEXNOW_KEY}.txt`,
+]);
 
 // Strip invisible Unicode characters (non-breaking space, zero-width space,
 // BOM) that occasionally end up in pasted URLs and turn legitimate paths

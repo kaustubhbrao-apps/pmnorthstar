@@ -173,6 +173,15 @@ export default function RootLayout({
       className={`${avenirFallback.variable} ${jetbrainsMono.variable} ${archivo.variable} ${newsreader.variable}`}
     >
       <head>
+        {/* Feed autodiscovery. Set here rather than in metadata.alternates,
+            because every route that sets its own canonical replaces the
+            whole alternates object and would drop this link. */}
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title="northstar: new case studies, comparisons and AI Decoded"
+          href={`${SITE_URL}/feed.xml`}
+        />
         <script
           dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }}
         />

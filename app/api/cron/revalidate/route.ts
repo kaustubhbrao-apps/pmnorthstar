@@ -20,6 +20,9 @@ import { publishedTopics } from "@/data/topics";
 import { publishedComparisons } from "@/data/comparisons";
 import { publishedDrills } from "@/data/drills";
 import { publishedAIDecoded } from "@/data/aiDecodedManifest";
+import { submitToIndexNow } from "@/lib/indexnow";
+
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://pmnorthstar.in";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -31,6 +34,7 @@ const ALWAYS_REVALIDATE = [
   "/simulate",
   "/india",
   "/sitemap.xml",
+  "/feed.xml",
 ];
 
 // Look back further than a single day so one failed run doesn't strand a
@@ -63,7 +67,7 @@ export async function GET(req: NextRequest) {
     const paths = [...ALWAYS_REVALIDATE];
 
     for (const c of publishedCaseStudies()) {
-      if (publishedWithinLookback(c.publishedAt)) {
+      if (publishedWithinLookback(c.publishedAt) || publishedWithinLookback(c.updatedAt)) {
         paths.push(`/case-study/${getCaseStudySlug(c.id)}`);
       }
     }
@@ -71,7 +75,9 @@ export async function GET(req: NextRequest) {
       if (publishedWithinLookback(t.publishedAt)) paths.push(`/topics/${t.slug}`);
     }
     for (const c of publishedComparisons()) {
-      if (publishedWithinLookback(c.publishedAt)) paths.push(`/compare/${c.slug}`);
+      if (publishedWithinLookback(c.publishedAt) || publishedWithinLookback(c.updatedAt)) {
+        paths.push(`/compare/${c.slug}`);
+      }
     }
     for (const d of publishedDrills()) {
       if (publishedWithinLookback(d.publishedAt)) paths.push(`/simulate/${d.slug}`);
@@ -82,8 +88,17 @@ export async function GET(req: NextRequest) {
 
     for (const p of paths) revalidatePath(p);
 
-    console.log(`cron/revalidate: revalidated ${paths.length} paths`);
-    return NextResponse.json({ ok: true, count: paths.length, paths });
+    // Announce only the pages that actually went live or changed in the
+    // window, plus the home page and the feed when there are any, so Bing
+    // (and with it ChatGPT search and Copilot) hears about new pages the
+    // same day instead of on its next crawl.
+    const fresh = paths.slice(ALWAYS_REVALIDATE.length);
+    const indexNow = fresh.length
+      ? await submitToIndexNow(["/", "/feed.xml", ...fresh].map((p) => `${SITE_URL}${p === "/" ? "" : p}`))
+      : { submitted: 0 };
+
+    console.log(`cron/revalidate: revalidated ${paths.length} paths, indexnow ${JSON.stringify(indexNow)}`);
+    return NextResponse.json({ ok: true, count: paths.length, paths, indexNow });
   } catch (err) {
     console.error("cron/revalidate error:", err);
     return NextResponse.json({ error: "Revalidation failed" }, { status: 500 });

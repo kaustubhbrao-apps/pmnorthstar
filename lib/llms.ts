@@ -311,6 +311,7 @@ export function buildLlmsIndex(now: Date = new Date()): string {
 
   out += `## Optional\n\n`;
   out += `- [Sitemap](${SITE}/sitemap.xml): All indexable URLs.\n`;
+  out += `- [RSS feed](${SITE}/feed.xml): The 60 newest case studies, comparisons, AI Decoded pieces and answers.\n`;
   out += `- [Robots](${SITE}/robots.txt): Crawler rules.\n`;
 
   return out;

@@ -3,6 +3,8 @@ id: cs-41
 slug: microsoft-zune-failure
 company: Microsoft
 title: 'Microsoft Zune: Too Little, Too Late'
+metaDescription: "Zune had a bigger screen, FM radio and wireless sharing, yet lost to the iPod's network effects, iTunes and brand. It was discontinued in 2011."
+metaTitle: "Why Did Microsoft Zune Fail? The Story of the iPod Rival"
 category: Failure
 description: >-
   Microsoft's Zune was technically superior to the iPod in some ways — better

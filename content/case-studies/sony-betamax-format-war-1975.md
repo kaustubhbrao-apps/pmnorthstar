@@ -3,6 +3,8 @@ id: cs-sony75-1122
 slug: sony-betamax-format-war-1975
 company: Sony
 title: "The Superiority Trap: Why Sony's Betamax Lost to JVC's VHS"
+metaDescription: "Betamax had the better picture, but JVC licensed VHS widely and its 2-hour tapes fit a whole movie. How openness beat quality in the format war."
+metaTitle: "Why Did VHS Beat Betamax? Sony's Format War Lesson"
 category: Strategy
 description: Sony's Betamax was technologically superior to JVC's VHS format, but Sony's proprietary control and shorter recording times doomed it. This format war became the definitive lesson in ecosystem building over raw specs.
 outcome: Betamax lost the home-video market to VHS despite better specs; Sony absorbed the lesson and applied open-ecosystem thinking decades later to win the Blu-ray format war.
