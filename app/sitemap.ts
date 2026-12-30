@@ -14,6 +14,7 @@ import { publishedAnswers } from "@/data/answers";
 import { publishedPreps, PREP_LAST_UPDATED } from "@/data/interviewPrep";
 import { YC_STUDY } from "@/data/yc-study";
 import { COMPARISONS_LAST_UPDATED } from "@/data/inventory-counts";
+import { directories, liveOptions } from "@/data/directories";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://pmnorthstar.in";
 
@@ -227,6 +228,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.75,
     });
+  }
+
+  // Directories: hub, each directory, every entry, and filter pages with
+  // enough entries to stand alone.
+  routes.push({ url: `${SITE_URL}/directories`, lastModified: now, changeFrequency: "weekly", priority: 0.8 });
+  for (const d of directories) {
+    const updated = new Date(d.updatedAt);
+    routes.push({ url: `${SITE_URL}/directories/${d.slug}`, lastModified: updated, changeFrequency: "weekly", priority: 0.8 });
+    for (const e of d.entries) {
+      routes.push({ url: `${SITE_URL}/directories/${d.slug}/${e.slug}`, lastModified: new Date(e.checkedOn), changeFrequency: "monthly", priority: 0.6 });
+    }
+    for (const f of d.facets) {
+      for (const { option } of liveOptions(d, f)) {
+        routes.push({ url: `${SITE_URL}/directories/${d.slug}/${f.key}/${option.slug}`, lastModified: updated, changeFrequency: "weekly", priority: 0.6 });
+      }
+    }
   }
 
   return routes;

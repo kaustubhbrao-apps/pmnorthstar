@@ -10,6 +10,7 @@ const navLinks: Array<{ label: string; href: string }> = [
   { label: "Topics", href: "/topics" },
   { label: "Interview prep", href: "/interview-prep" },
   { label: "Compare", href: "/compare" },
+  { label: "Directories", href: "/directories" },
   { label: "Playlists", href: "/#playlists" },
   { label: "AI Decoded", href: "/ai-decoded" },
   { label: "SimulateIt", href: "/simulate" },
