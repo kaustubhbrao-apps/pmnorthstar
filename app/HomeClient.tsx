@@ -785,8 +785,8 @@ export default function HomeClient() {
                   Product lessons from the companies that shipped — and the ones that didn&apos;t.
                 </h1>
                 <p className="serif mt-4 text-xl leading-snug" style={{ color: "var(--text-muted)", maxWidth: "92ch" }}>
-                  {caseStudies.length} long-form case studies, {comparisons.length} head-to-heads, {DRILL_COUNT} decision
-                  drills, {books.length} book reviews and {answers.length} straight answers. Hand-picked and opinionated.
+                  Real product stories, from the bets that paid off to the ones that sank. Read how the calls got
+                  made, then practise making your own.
                 </p>
                 <div className="flex flex-wrap gap-2.5 mt-5">
                   <button type="button" onClick={() => setActiveNav("casestudies")} className="btn-primary">
