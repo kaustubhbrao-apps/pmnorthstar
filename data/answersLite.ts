@@ -490,6 +490,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#9B8FFF",
   },
   {
+    slug: "what-is-an-open-core-business-model",
+    question: "What is an open-core business model?",
+    shortAnswer: "Open core means publishing the core of your product as open source, then charging for what surrounds it: a managed cloud service, enterprise features such as SSO, audit logs and advanced permissions, or support. The free code drives adoption and trust; the paid layer captures the budget.",
+    category: "Strategy",
+    accentColor: "#3ECF8E",
+    publishedAt: "2026-12-30",
+  },
+  {
     slug: "what-is-an-opportunity-solution-tree",
     question: "What is an opportunity solution tree?",
     shortAnswer: "An opportunity solution tree is a visual map connecting one desired outcome to the customer opportunities that could produce it, then to candidate solutions, then to the experiments that would test them. Its purpose is structural: it makes visible whether you are exploring several ways to reach an outcome or have quietly committed to one idea and are now only elaborating it.",
