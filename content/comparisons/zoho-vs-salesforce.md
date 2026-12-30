@@ -16,6 +16,7 @@ keywords:
   - "Indian SaaS"
   - "CRM alternatives"
 publishedAt: "2026-10-07"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "1996 (Chennai, India)"

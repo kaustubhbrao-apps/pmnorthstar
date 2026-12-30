@@ -24,6 +24,7 @@ faqs:
   - question: What ultimately happened to WeWork?
     answer: Its 2019 IPO was pulled amid scrutiny of its losses and governance, CEO Adam Neumann was ousted, and the valuation collapsed. The pandemic exposed the short-lease risk directly, and the company filed for Chapter 11 bankruptcy in 2023 before restructuring into a much smaller business.
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-17'
 ---
 
 **WeWork is the definitive lesson that a valuation multiple cannot change the physics of a business. In 2017, armed with billions from SoftBank's Vision Fund, WeWork scaled explosively while insisting it was a technology company — a "physical social network" — rather than what it was: a real-estate arbitrage that signed long, fixed leases and re-rented the space on short, cancelable ones. That asset-liability mismatch was a structural bomb no software narrative could defuse. When the public markets finally saw the financials in 2019, the story collapsed. The lesson is that calling a business "tech" does not grant it software margins or software scaling; the underlying economics eventually assert themselves, usually at the worst possible moment.**

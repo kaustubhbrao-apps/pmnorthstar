@@ -9,6 +9,7 @@ metaTitle: "Robinhood vs Zerodha — US vs India Brokerage"
 metaDescription: "Robinhood and Zerodha both made trading cheap and accessible, but with opposite philosophies on monetization, funding, and engagement. A detailed comparison."
 accentColor: "#00C805"
 publishedAt: "2026-07-16"
+updatedAt: '2026-11-14'
 keywords:
   - "Robinhood vs Zerodha"
   - "discount brokerage comparison"

@@ -17,6 +17,7 @@ faqs:
   - question: How much did the mobile transition matter financially?
     answer: Enormously. At the 2012 IPO, mobile revenue was effectively zero and the stock lost roughly half its value within months as investors doubted the mobile story. After the native rewrite, in-feed mobile ads ignited, and mobile went on to generate the overwhelming majority of the company's advertising revenue.
 publishedAt: '2026-08-12T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **[Facebook](/case-study/facebook-home-failure)'s mobile pivot is the definitive case on platform transitions: when the ground shifts, porting your old architecture onto it is not a shortcut — it is the trap. In 2012 Facebook had roughly 900 million users and close to zero mobile revenue, because its mobile app was an HTML5 web wrapper chasing "write once, run anywhere" and delivering a slow, crash-prone experience everywhere instead. The fix was not optimization; it was demolition. Facebook halted web development, rewrote its iOS and Android apps in native code, and reorganized the entire company around "mobile first." The lesson is that a new computing platform demands a product built for its constraints, not your old one translated onto it.**

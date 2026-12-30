@@ -16,6 +16,7 @@ keywords:
   - "Vine shutdown"
   - "social video history"
 publishedAt: "2026-09-24"
+updatedAt: '2026-11-14'
 rows:
   - label: "Launched"
     a: "January 2013"

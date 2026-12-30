@@ -25,6 +25,7 @@ faqs:
   - question: "How did Prime change Amazon's logistics?"
     answer: "The two-day promise forced Amazon to build an unprecedented network of fulfillment centers near population centers. What looked like a fatal cost burden became a competitive moat competitors found nearly impossible to replicate."
 publishedAt: '2026-07-08T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **Amazon Prime is the definitive case on buying behavior change with short-term losses: Bezos spent years losing money on shipping to permanently rewire how customers shop, and it worked. By charging $79 a year for unlimited two-day delivery, Amazon turned shipping from a per-order friction into a sunk cost members felt compelled to maximize — and in doing so converted occasional book-buyers into habitual everyday shoppers. Internal models warned heavy users would cost the company hundreds of dollars each and that Prime could bankrupt it. Bezos forced it through anyway, because he was optimizing lifetime value, not transaction margin. The lesson is that the most powerful growth lever is often a deliberate loss that changes customer behavior in a way competitors cannot afford to match.**

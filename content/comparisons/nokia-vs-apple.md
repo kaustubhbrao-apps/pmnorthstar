@@ -16,6 +16,7 @@ keywords:
   - "mobile phone disruption"
   - "Nokia decline"
 publishedAt: "2026-09-12"
+updatedAt: '2026-11-14'
 rows:
   - label: "Mobile market share (2007)"
     a: "~40% of global handsets"

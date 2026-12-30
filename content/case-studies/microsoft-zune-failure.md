@@ -3,6 +3,8 @@ id: cs-41
 slug: microsoft-zune-failure
 company: Microsoft
 title: 'Microsoft Zune: Too Little, Too Late'
+metaDescription: "Zune had a bigger screen, FM radio and wireless sharing, yet lost to the iPod's network effects, iTunes and brand. It was discontinued in 2011."
+metaTitle: "Why Did Microsoft Zune Fail? The Story of the iPod Rival"
 category: Failure
 description: >-
   Microsoft's Zune was technically superior to the iPod in some ways — better
@@ -39,6 +41,7 @@ faqs:
       (entering tablets at differentiation, not parity) and Xbox Game Pass
       (ecosystem play, not just hardware).
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-14'
 ---
 
 **The Zune is the clearest proof that "better product" is not a strategy. On several specs Microsoft's player beat the iPod, and it still failed — because by 2006 the thing customers were actually buying was not a music player, it was five years of accumulated iTunes purchases, playlists and habit that no amount of hardware could refund.** Microsoft brought a dedicated hardware team, a large marketing budget and the balance sheet of the world's biggest software company, and it bought under 5 million units of market share over the product's life. The device was competent. The entry was hopeless.

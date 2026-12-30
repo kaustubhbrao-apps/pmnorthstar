@@ -21,6 +21,7 @@ faqs:
   - question: "How should pricing change in a vertical AI pivot?"
     answer: "Per-seat pricing is a losing battle against a free bundle. Aligning price with heavy, specialized workloads — compute or agent-execution usage — ties revenue to the exact value the giant's generic tool can't deliver, rather than to a seat count the giant gives away."
 publishedAt: '2026-06-15T19:00:00+05:30'
+updatedAt: '2026-11-17'
 ---
 
 **This is the defining competitive nightmare of the AI era, told through one representative scenario: a tech giant bundles your entire product into its platform, for free, overnight — and the only survivable response is to go so deep into a vertical that the giant's generalist tool can't follow. When a horizontal platform commoditizes general intelligence, competing on features or price is a guaranteed loss against infinite distribution and a free bundle. The escape is to read your usage data for the segment that stays sticky and rebuild around the specialized context — proprietary formats, domain workflows, data the generic model can't understand — that a giant has no incentive to serve. The lesson, updated for the AI era: an AI tool for everyone is a feature; an AI tool for a specific, complex workflow is a business.**

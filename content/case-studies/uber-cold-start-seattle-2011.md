@@ -24,6 +24,7 @@ faqs:
   - question: What was the downside of the subsidy playbook?
     answer: Manufacturing liquidity with cash masked weak underlying unit economics and entrenched a growth-at-all-costs culture. That approach drove rapid expansion but also fed years of heavy losses, regulatory battles, and the scandals that eventually forced leadership change.
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-17'
 ---
 
 **Uber's Seattle launch is the definitive lesson that in a two-sided marketplace, liquidity is the product — and sometimes you have to manufacture it before it can sustain itself. Expanding beyond San Francisco for the first time in 2011, Uber hit the cold-start wall: riders won't come without cars, and drivers won't come without riders. Its answer was financial brute force — paying Seattle drivers guaranteed hourly rates just to keep the app open and circulate, so every early rider who opened the app saw a car minutes away. That engineered the "magical" first experience that sparked word of mouth, and once rider volume could support drivers on fares alone, the subsidies came off. The lesson is that you can jump-start a marketplace by buying liquidity — but the same tactic can mask the economics underneath.**

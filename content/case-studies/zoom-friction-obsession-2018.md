@@ -24,6 +24,7 @@ faqs:
   - question: How did Zoom handle the 2020 pandemic surge?
     answer: Its cloud architecture, built on distributed multimedia routers rather than legacy multipoint units, scaled dynamically from about 10 million to 300 million daily meeting participants in months — while incumbents' heavier architectures struggled to provide the same elasticity.
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-17'
 ---
 
 **Zoom is the definitive case that obsessively eliminating friction can be a structural moat in a market everyone thinks is saturated. In 2018, disrupting video conferencing — owned by Cisco's WebEx and Microsoft's Skype for Business — looked hopeless. Zoom won not on features but on a single metric: the time and clicks it took to join a call. By letting attendees join from a browser link with no account and no download, it bypassed the IT gatekeepers the incumbents depended on and spread like a consumer product inside the enterprise. The lesson is that in a crowded market dominated by giants, the ultimate disruptor is not the one with the most features but the one who makes the fundamental interaction feel effortless — and whose architecture lets that effortlessness scale.**

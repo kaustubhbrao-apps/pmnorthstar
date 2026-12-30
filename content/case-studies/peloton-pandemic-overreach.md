@@ -8,6 +8,7 @@ description: "Peloton read a temporary lockdown surge as permanent demand, scale
 outcome: "Lost over 90% of its peak market value and cycled through CEOs as demand normalized."
 year: 2021
 publishedAt: "2026-06-23"
+updatedAt: '2026-11-17'
 tags:
   - "demand forecasting"
   - "scaling"

@@ -52,6 +52,7 @@ faqs:
     answer: "Razorpay reached operating profitability earlier in its lifecycle (around 2021-22) but at much smaller scale. Stripe was profitable on a smaller basis earlier in its history but reinvested aggressively. Both are now profitable; Stripe's absolute profit numbers are dramatically larger given its global TPV."
   - question: "Why did Razorpay reverse-flip to India?"
     answer: "Razorpay's parent entity was originally incorporated in Delaware (US). In 2024-25, they reverse-flipped the parent back to Bengaluru, paying nearly $200M in tax — one of the largest such bills in Indian startup history. The motivation: enable an Indian IPO on NSE/BSE, which is increasingly the preferred exit path for Indian-revenue-dominant companies."
+updatedAt: '2026-11-14'
 ---
 
 **Razorpay and Stripe began from the same playbook — win developers first with clean APIs and fast integration — and ended in very different places, because a playbook transfers across markets but product scope does not. Stripe could stay a focused payments API and go global. Razorpay could not stay focused, because a payment gateway alone was too commoditized in India; the market demanded a fuller financial-operations stack. The lesson is precise: the go-to-market wedge is portable, but what you must expand into after the wedge is dictated by the structure of the market you are in.**

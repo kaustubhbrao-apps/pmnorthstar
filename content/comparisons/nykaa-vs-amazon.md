@@ -5,8 +5,8 @@ companyB: "cs-21"
 title: "Nykaa vs Amazon — Vertical Beauty vs Horizontal Everything"
 eyebrow: "When going narrow beats going wide, and why vertical commerce has a future"
 verdict: "Amazon sells everything and knows a lot about what you buy. Nykaa sells only beauty and wellness, and knows everything about how you shop for it — which shades suit your skin tone, which ingredients you're allergic to, which influencer you trust. That depth of category expertise built a ₹50,000 crore brand in a market Amazon also plays in. Nykaa didn't beat Amazon. It made Amazon irrelevant for a category Amazon can't go deep enough on."
-metaTitle: "Nykaa vs Amazon — Vertical Beauty Commerce vs Horizontal Marketplace"
-metaDescription: "Nykaa dominated Indian beauty e-commerce even with Amazon in the market. Compare the vertical specialist vs the horizontal giant and what it teaches about niche commerce."
+metaTitle: "Nykaa or Amazon: Which Is Better for Beauty Shopping?"
+metaDescription: "Amazon sells everything; Nykaa sells only beauty and knows shades, skin types and ingredients. How that depth built a ₹50,000 crore brand."
 accentColor: "#FC2779"
 keywords:
   - "Nykaa vs Amazon"
@@ -16,6 +16,7 @@ keywords:
   - "niche vs horizontal marketplace"
   - "Nykaa vs Myntra"
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2012 (India)"
@@ -45,6 +46,8 @@ rows:
     a: "Primarily Nykaa"
     b: "Rarely — trust gap for premium brands"
 faqs:
+  - question: "Is Nykaa or Amazon better for buying beauty products?"
+    answer: "For premium and luxury beauty, Nykaa is usually the safer choice: it buys stock directly as an authorized retailer, so authenticity and shade information are its strengths. Amazon often wins on delivery speed and on everyday products bought alongside other items, but its open marketplace lets unauthorized sellers list beauty products, which is why premium brands prefer Nykaa."
   - question: "Why do premium beauty brands prefer Nykaa over Amazon India?"
     answer: "Brand control and counterfeit prevention. Premium beauty brands like Estée Lauder, MAC, and Lancôme are extremely protective of how their products are presented, priced, and experienced. Amazon's open marketplace model means unauthorized sellers can list products at discounted prices, undermining brand positioning and risking counterfeits. Nykaa's inventory model means it's an authorized retailer for every product it carries, controlling price, presentation, and authenticity. That control is worth accepting lower GMV for luxury brands."
   - question: "What is Nykaa's moat against Amazon?"

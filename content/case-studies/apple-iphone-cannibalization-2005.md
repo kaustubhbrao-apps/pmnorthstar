@@ -25,6 +25,7 @@ faqs:
   - question: "When did Apple launch the iPhone?"
     answer: "Steve Jobs unveiled the iPhone in January 2007, famously framing it as three devices in one: a widescreen iPod, a phone, and an internet communicator. iPod sales peaked soon after and then declined as the iPhone absorbed them."
 publishedAt: '2026-07-12T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **The iPhone is a masterclass in self-cannibalization: Apple deliberately built the product that would destroy its own cash cow, because it understood the destruction was coming either way. In 2005 the iPod generated nearly half of Apple's revenue, yet Jobs was fixated on an existential threat — mobile phones were starting to play music, and consumers would not carry two devices once one was "good enough." Rather than defend the iPod, Apple built the phone that would kill it. The lesson is the hardest discipline in strategy: if disruption of your best product is inevitable, it is far better to hold the knife yourself than to wait for a competitor to pick it up.**

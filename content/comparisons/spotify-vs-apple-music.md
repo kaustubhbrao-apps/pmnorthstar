@@ -9,6 +9,7 @@ metaTitle: "Spotify vs Apple Music — Pure-Play vs Bundle"
 metaDescription: "Spotify lives or dies on music alone. Apple Music is a feature of the iPhone. A detailed comparison of the two streaming leaders and their opposite business models."
 accentColor: "#1DB954"
 publishedAt: "2026-06-11"
+updatedAt: '2026-11-14'
 keywords:
   - "Spotify vs Apple Music"
   - "music streaming comparison"

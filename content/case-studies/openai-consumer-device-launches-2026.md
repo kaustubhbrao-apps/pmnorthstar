@@ -25,6 +25,7 @@ faqs:
   - question: "Does an AI wearable aim to replace the smartphone?"
     answer: "Not realistically at first. The defensible framing is a complement — a 'symbiotic companion' that handles ambient voice, context, and task delegation while screens still do heavy media. The strategic goal is owning a native touchpoint, not immediately displacing the phone."
 publishedAt: '2026-10-07T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **An AI lab building its own wearable is a case study in the logic — and the danger — of escaping platform dependency by owning the hardware. The bottleneck is real: on iOS and Android, even a world-class agent is confined to an app sandbox, manually invoked, throttled in the background, and walled off from system-level intents, which is antithetical to the promise of ambient, always-on intelligence. Owning a dedicated, agent-first device is the clean escape from the app stores and the OS gatekeepers. But the category is a graveyard — the AI pins and gadgets of 2024 proved that hardware is unforgiving and that "ambient AI" is far easier to demo than to make indispensable. The lesson is that platform dependency is a genuine strategic threat, and bypassing it with hardware is a rational but brutally high-risk bet that lives or dies on a must-have use case, not on the elegance of the idea.**

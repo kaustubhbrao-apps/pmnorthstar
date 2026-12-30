@@ -16,6 +16,7 @@ keywords:
   - "Reels vs TikTok"
   - "social media strategy"
 publishedAt: "2026-08-28"
+updatedAt: '2026-11-14'
 rows:
   - label: "Launched"
     a: "2016 (TikTok intl), 2018 (Musical.ly merge)"

@@ -37,6 +37,7 @@ faqs:
       intentional and beautiful. The filters were the actual wedge that drove
       early adoption.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-15'
 ---
 
 **Instagram exists because its founders watched what users did instead of what they said, and then had the discipline to throw away almost everything they had built. Burbn was a cluttered check-in app in a saturated market; the usage data showed people ignored every feature except photo sharing. The pivot was not to improve photos while keeping the rest — it was to delete the rest. Instagram launched doing exactly three things: take a photo, filter it, share it. The lesson is that the best product decision is often subtraction, and the signal that tells you what to cut is behavior, which no user would ever have requested in a survey.**

@@ -16,6 +16,7 @@ keywords:
   - "Meta vs Twitter"
   - "X vs Facebook"
 publishedAt: "2026-08-10"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2004"

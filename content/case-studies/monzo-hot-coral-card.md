@@ -38,6 +38,7 @@ faqs:
       changed how mainstream UK consumers perceived the brand. Valuation in 2024
       secondary trades was around $5-6B.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-17'
 ---
 
 **Monzo's hot coral card is the clearest proof that a design decision can be a growth strategy. Every UK bank card was a variation of black, navy, silver, or gold — conservative colors inherited from a century of signaling seriousness, so uniform that cards were functionally invisible and no card had ever started a conversation. Monzo made its card a shade of coral loud enough to be impossible to ignore, and that single choice became the most effective customer-acquisition tool in UK banking history. The lesson is not "use bright colors." It is that a product with moments of social visibility can turn those moments into a free, trusted acquisition channel — if the design is built to trigger them.**

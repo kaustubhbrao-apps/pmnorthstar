@@ -26,6 +26,7 @@ faqs:
   - question: "Was this a one-off tournament deal?"
     answer: "No — the package included 39 FIFA events stretching to 2034, including the 2030 World Cup and the 2027 Women's World Cup. That turned a one-off acquisition into a decade-long, predictable content pipeline, echoing Zee's own 2002 Ten Sports playbook of bootstrapping a sports network off a World Cup."
 publishedAt: "2026-05-31T20:00:00+05:30"
+updatedAt: '2026-11-17'
 ---
 
 **Zee's FIFA bet is a textbook case of counter-positioning: when incumbents are in a ruinous bidding war over the most obvious asset, the highest-leverage move is to buy the undervalued secondary one they're ignoring. While Disney Star and Viacom18 bled billions fighting over Indian cricket — the most expensive customer-acquisition channel in the world after Jio trained users to expect free streams — Zee needed a wedge to revive ZEE5 without bankrupting itself. It found one in the 2026 FIFA World Cup, which the giants had passed over because North American kickoff times threatened live viewership in India. Zee held its nerve, bought the rights at a steep discount, and treated them not as a mass-scale play but as a precision acquisition of a premium urban audience. The lesson is that you don't need to win the biggest market; you need to monopolize a profitable one your competitors' economics won't let them chase.**

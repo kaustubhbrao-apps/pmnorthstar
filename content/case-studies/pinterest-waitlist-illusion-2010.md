@@ -24,6 +24,7 @@ faqs:
   - question: Does manufactured scarcity actually work for growth?
     answer: It can, when paired with a product that genuinely rewards engaged users. Pinterest's waitlist raised perceived value, triggered fear of missing out, and turned early users into selective ambassadors — but the scarcity worked because the underlying product and community were worth joining, not on its own.
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-17'
 ---
 
 **Pinterest's invite-only waitlist is the canonical example of using friction as an accelerant rather than a barrier — deliberately making a product harder to join in order to make people want it more. Struggling with only a few thousand users and a platform that felt like a ghost town, Pinterest locked the doors: you had to request an invite and wait, or be invited by an existing user. Manufactured scarcity raised the platform's perceived value, triggered fear of missing out, and — crucially — made the users who got in treat their access as earned, so they curated carefully and seeded a culture of quality. The lesson is that scarcity, applied to the right product, both acquires better users and shapes better behavior once they arrive.**

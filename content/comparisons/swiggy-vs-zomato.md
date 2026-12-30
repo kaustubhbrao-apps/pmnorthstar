@@ -9,6 +9,7 @@ metaTitle: "Swiggy vs Zomato — India's Food Delivery Duopoly Compared"
 metaDescription: "Swiggy built a delivery network; Zomato built restaurant discovery. Compare India's two food-delivery giants and their race into quick-commerce."
 accentColor: "#FC8019"
 publishedAt: "2026-07-09"
+updatedAt: '2026-11-14'
 keywords:
   - "Swiggy vs Zomato"
   - "food delivery India"

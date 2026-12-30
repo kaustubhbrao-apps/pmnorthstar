@@ -38,6 +38,7 @@ faqs:
       around $3T+; Apple's is in a similar range. The two compete neck-and-neck,
       with Nvidia having joined the $3T club via AI infrastructure demand.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-15'
 ---
 
 **Satya Nadella's turnaround of Microsoft proves that strategy and culture are not separate problems — they are the same problem, and culture is the one you have to solve first. Microsoft's engineers knew cloud was the future long before Nadella arrived; the obstacle was never insight but incentives. A toxic, Windows-centric culture punished the exact collaboration and self-cannibalization the cloud required. So Nadella changed the culture before the strategy — killed stack ranking, redefined the mission, rewarded cooperation — and only then could the right strategy actually be executed. The lesson for any team: you cannot install a new direction on top of a reward system built to defend the old one.**

@@ -5,8 +5,8 @@ companyB: "cs-77"
 title: "Twitter vs Substack — The Broadcast vs the Letter"
 eyebrow: "Two platforms for writers, two opposite theories of what makes content valuable"
 verdict: "Twitter made every thought public, viral, and zero-cost. Substack made every thought private, direct, and potentially paid. Twitter's model produced the world's most influential real-time public square but never found a business model that monetized writers fairly. Substack's model produced a generation of independent writers earning real income directly from readers. One is built for reach; the other is built for depth. Depth turned out to have a better business model."
-metaTitle: "Substack vs Twitter (X) in 2026: Which Is Better for Writers?"
-metaDescription: "Substack vs Twitter/X, compared for writers: who owns your audience, who actually pays you, and which one builds a real business. The honest verdict in one read."
+metaTitle: "Substack vs Twitter (X): Which Pays Writers More in 2026?"
+metaDescription: "Substack keeps 10% and writers keep 90% of paid subscriptions; Twitter/X pays only a tiny share of creators. Reach vs owning your audience, compared."
 accentColor: "#FF6719"
 keywords:
   - "Twitter vs Substack"
@@ -16,6 +16,7 @@ keywords:
   - "Substack business model"
   - "independent media"
 publishedAt: "2026-09-06"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2006"

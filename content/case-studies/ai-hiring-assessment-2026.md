@@ -22,6 +22,7 @@ faqs:
   - question: "Do candidates accept being interviewed by an AI?"
     answer: "Reception is polarized at first — some find it unnerving or too rigorous — but when the agent is well-designed (objective, giving detailed feedback, not condescending or glitchy), sentiment can recover, and employers value the sharply higher signal. The design risk is real: a robotic or unfair agent drives candidate revolt and employer churn."
 publishedAt: '2026-06-28T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **This scenario captures a core truth of the agentic era: when AI commoditizes what a candidate knows, the only reliable assessment is how they think in real time, under dynamic, adversarial interaction. Static resume screens and coding tests collapsed once candidates could deploy their own agents to ace them in seconds, severing the link between score and on-the-job performance. The response that works is not another static test but a live, autonomous interviewer that pair-programs, probes reasoning, adapts to real-time cues, and — crucially — tests against the employer's actual codebase, which is nearly impossible to fake your way through. The lesson is that when a capability becomes commoditized, evaluation has to move up a level: from measuring stored knowledge to measuring live problem-solving that a copied answer can't supply.**

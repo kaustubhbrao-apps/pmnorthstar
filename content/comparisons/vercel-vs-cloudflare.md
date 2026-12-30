@@ -16,6 +16,7 @@ keywords:
   - "Vercel business model"
   - "Cloudflare vs Vercel"
 publishedAt: "2026-09-30"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2015 (as ZEIT)"

@@ -21,6 +21,16 @@ import { ViewCounter } from "@/components/ViewCounter";
 import { SmartSaveButton } from "@/components/SmartSaveButton";
 import { ShareButton } from "@/components/ShareButton";
 import { BigDiv, Pill, EdCard, Tile, Cap, SectionHead, VsBox, FaqList, CmpTable, splitVs } from "@/components/Editorial";
+import { COMPARISONS_LAST_UPDATED } from "@/data/inventory-counts";
+
+// "14 Nov 2026" from an ISO date. Built by hand, not toLocaleDateString, so
+// the server render and the browser hydrate to the same string.
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+function formatIsoDate(iso: string): string {
+  const [y, m, d] = iso.slice(0, 10).split("-").map(Number);
+  if (!y || !m || !d) return iso;
+  return `${d} ${MONTHS[m - 1]} ${y}`;
+}
 
 // Only the fields this view renders. The page resolves these server-side so
 // the browser never receives the case-study or comparison datasets.
@@ -47,6 +57,12 @@ export function CompareClient({ cmp, a, b, otherComps, relatedAnswers }: Compare
   // "Airbnb vs Booking.com — Two ways to solve…" → the part after the dash
   // becomes the lede; the pair itself is the title.
   const subtitle = cmp.title.split(/\s[—–-]\s|:\s/).slice(1).join(" ").trim();
+  // The H1 names the two things the page title compares ("Zepto vs
+  // Blinkit", "iPod vs Zune"), which is what the reader searched for. The
+  // linked case studies can be about the parent company (Blinkit's is
+  // Zomato's), so their company names made the heading contradict the title.
+  const fromTitle = splitVs(cmp.title);
+  const heading = fromTitle.b ? fromTitle : { a: a.company, b: b.company };
   const aHref = `/case-study/${getCaseStudySlug(a.id)}`;
   const bHref = `/case-study/${getCaseStudySlug(b.id)}`;
 
@@ -72,12 +88,12 @@ export function CompareClient({ cmp, a, b, otherComps, relatedAnswers }: Compare
             </div>
 
             <h1 className="t">
-              {a.company} <em>vs</em> {b.company}
+              {heading.a} <em>vs</em> {heading.b}
             </h1>
             {subtitle && <p className="lede">{subtitle}</p>}
 
             <div className="flex items-center justify-between flex-wrap gap-4 mt-6">
-              <span className="progress">Updated regularly · {cmp.rows.length} dimensions compared</span>
+              <span className="progress">Updated {formatIsoDate(cmp.updatedAt ?? cmp.publishedAt ?? COMPARISONS_LAST_UPDATED)} · {cmp.rows.length} dimensions compared</span>
               <div className="flex items-center gap-3">
                 <SmartSaveButton
                   resource={{

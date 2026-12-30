@@ -21,6 +21,7 @@ faqs:
   - question: What did the Zune get right that the market later proved?
     answer: Its subscription model. The Zune Music Pass offered unlimited downloads for $14.99/month at a time when Apple sold songs one at a time for $0.99. That all-you-can-listen model is exactly what Spotify and Apple Music later made the industry standard — Microsoft had the right idea against the wrong incumbent at the wrong time.
 publishedAt: '2026-09-23T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **The Zune is the definitive lesson in the late-mover disadvantage: in an entrenched, ecosystem-driven market, a comparable product is not a competitive product. By 2006 the iPod held roughly 75% of the portable-media market, locked tight to iTunes and the libraries customers had already paid to build. Microsoft answered with the Zune — genuinely good hardware with a bigger screen, FM radio, Wi-Fi, and even social song-sharing — and it barely dented Apple's share before being discontinued in 2011. The lesson is that to displace an incumbent with real lock-in, you need a paradigm shift that makes switching worth the pain, not a feature sheet that merely matches theirs.**

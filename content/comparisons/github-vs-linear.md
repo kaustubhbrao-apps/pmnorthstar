@@ -16,6 +16,7 @@ keywords:
   - "GitHub vs Jira vs Linear"
   - "engineering workflow tools"
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2008"

@@ -9,6 +9,7 @@ metaTitle: "Notion vs Slack — Workplace Productivity Tools Compared"
 metaDescription: "Notion and Slack both fought to be the home base of work — one through documents, one through messaging. Compare their wedges, growth loops, and business models."
 accentColor: "#5C6BC0"
 publishedAt: "2026-06-18"
+updatedAt: '2026-11-14'
 keywords:
   - "Notion vs Slack"
   - "workplace productivity tools"

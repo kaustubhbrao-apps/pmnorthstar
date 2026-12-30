@@ -38,6 +38,7 @@ faqs:
       is studied alongside Kodak and Blockbuster as canonical examples of
       incumbents missing platform shifts.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-15'
 ---
 
 **BlackBerry did not lose to a better BlackBerry. It lost to a company that redefined what a smartphone was, and the most dangerous thing about that kind of competitor is that it does not look like a competitor at all. In 2007 BlackBerry owned 43% of the US smartphone market with a product its users were literally addicted to; the iPhone had no keyboard, no enterprise security, and no apps, so BlackBerry dismissed it as a consumer toy. That dismissal was correct about the first iPhone and fatal about the category. The lesson is that the deadliest rival is never the one building a better version of your product — it is the one quietly building a different product that makes yours obsolete.**

@@ -5,8 +5,8 @@ companyB: "cs-55"
 title: "PhonePe vs Paytm — How UPI Changed Everything"
 eyebrow: "The right bet at the right time"
 verdict: "PhonePe won by betting on UPI when Paytm was busy defending its wallet moat. The lesson: in technology shifts, the company that bets on the future rail beats the company optimizing the current rail — but the timing has to be right. Bet too early, you starve. Bet too late, you've already lost."
-metaTitle: "PhonePe vs Paytm — Who Won the Indian Payments War?"
-metaDescription: "How PhonePe overtook Paytm in UPI: market share, valuation, regulatory history. Full comparison of India's two biggest payment apps."
+metaTitle: "Paytm vs PhonePe: How PhonePe Won India's UPI War"
+metaDescription: "PhonePe handles over 50% of UPI payments to Paytm's 12-15%. How a bet on UPI beat Paytm's wallet, with valuations and regulatory history."
 accentColor: "#F3123C"
 keywords:
   - "PhonePe vs Paytm"
@@ -52,6 +52,7 @@ faqs:
     answer: "Briefly during 2020-2021. Then unit economics caught up. Each vertical (Paytm Mall, Paytm Games, Paytm Money) needed its own product investment, and bundling didn't produce the network effects that made WeChat's super-app work in China. The 2024 RBI shutdown of Paytm Payments Bank forced a refocus that the founders should have made years earlier."
   - question: "Which is bigger today — PhonePe or Paytm?"
     answer: "PhonePe by UPI market share (50%+ vs Paytm's 12-15%). Paytm has more merchant relationships in some categories but those have been migrating to other partner banks since the 2024 RBI shutdown. By total app users, Paytm still has more historically — but PhonePe's active user count has been growing faster for 4+ years."
+updatedAt: '2026-11-14'
 ---
 
 **PhonePe overtook Paytm not by building a better version of what Paytm had, but by betting on the rail that would make Paytm's advantage obsolete. In 2015 Paytm was India's payments giant with 200 million users and a commanding wallet business; PhonePe was a startup wagering that UPI — the government's new interoperable payments rail — would erase the wallet entirely. A decade later PhonePe runs more than half of all UPI transactions and Paytm's Payments Bank has been shut down by the regulator. This is the incumbent's dilemma in its purest Indian form: the leader optimized the present while the challenger bet the future.**

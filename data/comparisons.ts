@@ -23,6 +23,7 @@ export interface Comparison {
   // ISO date. Optional: no publishedAt = always live. A future date
   // hides the comparison until then in production (dev sees all).
   publishedAt?: string;
+  updatedAt?: string;
   faqs?: ComparisonFAQ[];
 }
 

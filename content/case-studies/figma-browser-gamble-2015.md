@@ -17,6 +17,7 @@ faqs:
   - question: What happened with the Adobe acquisition?
     answer: Adobe agreed to acquire Figma for roughly $20 billion in 2022, but the deal was abandoned in late 2023 under pressure from European and UK regulators. Figma remained independent and later went public — the aborted deal served as a striking validation of how valuable the browser-first bet had become.
 publishedAt: '2026-08-16T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **Figma's browser bet is the clearest proof that in software, frictionless collaboration eventually beats raw local performance — even in a category where performance was thought to be non-negotiable. In 2015 professional design meant native Mac apps, and Sketch had just dethroned Photoshop for UI work. Figma wagered its existence on the then-absurd idea that a serious vector tool could run in a web browser. The multi-year engineering slog that followed produced something the incumbents structurally could not copy: real-time multiplayer design. The lesson is that the right architecture can turn a feature deficit into irrelevance, because it unlocks a capability no amount of feature parity can match.**

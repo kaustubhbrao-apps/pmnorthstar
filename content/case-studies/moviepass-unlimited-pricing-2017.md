@@ -25,6 +25,7 @@ faqs:
   - question: What is the core lesson of the MoviePass collapse?
     answer: That buying users at a large negative margin only works if you have a credible path to profitability. MoviePass never secured the theater revenue-sharing its whole model assumed, so every new subscriber just accelerated the burn.
 publishedAt: '2026-09-27T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **MoviePass is the definitive lesson that acquiring users at a negative margin is only a strategy if you have a real path to the positive side — and MoviePass never had one. In August 2017 it dropped its price to $9.95 a month for a movie a day, while paying theaters the full ~$15 retail price for every ticket its users bought. Engagement, the thing every subscription business wants, became the thing that bankrupted it: the more customers watched, the more money it lost. The entire plan rested on an assumption of leverage — that millions of subscribers would force theaters into revenue-sharing — that the theaters simply refused to grant. The lesson is that a cost of goods that rises with usage, bet on leverage you do not yet hold, is not blitzscaling; it is a countdown.**

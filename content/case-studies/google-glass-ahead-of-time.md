@@ -41,6 +41,7 @@ faqs:
       become a textbook case study of timing and social acceptance in wearable
       tech.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-17'
 ---
 
 **Google Glass worked. That was never the problem. It failed because product-market fit has a third axis most teams never test for — not just whether the product works and whether the user wants it, but whether it is socially acceptable in the places it will be worn. Glass passed the first two and failed the third so completely that "Glasshole" entered the language. A face-mounted camera with no visible recording indicator made the wearer look like a surveillance device, and no amount of technical brilliance survives that. The deeper lesson is colder still: being ahead of your time is, in market terms, indistinguishable from being wrong.**

@@ -39,6 +39,7 @@ faqs:
       past the gate and launched anyway, becoming one of Amazon's biggest
       product failures.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-17'
 ---
 
 **Amazon's Working Backwards process exists to prevent the single most common and expensive failure in product development: building something impressive that nobody wants. It does this by inverting the usual sequence — the team writes the launch-day press release before writing a line of code, forcing the customer value proposition to be articulated and tested before any resources are committed. The genius is not the document; it is the discipline it imposes. If you cannot explain, in two plain paragraphs, why a customer would care, no amount of engineering will save the product — and Working Backwards makes you confront that at the cheapest possible moment, not after months of build.**

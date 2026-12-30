@@ -24,6 +24,7 @@ faqs:
   - question: What was the Giga Press and why did it matter?
     answer: The Giga Press let Tesla cast a car's entire rear underbody as a single piece of aluminum instead of robotically welding around 70 stamped parts. It embodied the lesson of the crisis — the best way to assemble a hard part isn't a better robot — it's eliminating the part.
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-17'
 ---
 
 **Tesla's Model 3 ramp is the definitive lesson that more automation is not the same as more efficiency — and that the fix for a manufacturing bottleneck is often to redesign the product, not buy a better robot. Betting the company on a hyper-automated "alien dreadnought" factory, Elon Musk ordered robots onto tasks humans do trivially and machines do terribly, like threading wire harnesses, and the line seized up into what he called "production hell," within weeks of bankruptcy. The escape came from ripping robots out and putting humans back, then from a deeper insight: the Giga Press cast a whole underbody as one part instead of welding 70. The lesson is that automation applied to the wrong tasks is a bottleneck, and the highest-leverage manufacturing move is designing the hard problem away.**

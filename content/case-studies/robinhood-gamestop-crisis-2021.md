@@ -25,6 +25,7 @@ faqs:
   - question: Was the trading halt a conspiracy to protect hedge funds?
     answer: No. The evidence points to a liquidity and settlement-plumbing crisis, not collusion. Because trades settle in two days (T+2), the clearinghouse demanded collateral Robinhood didn't have on hand, and halting buys was a necessary step to cut its risk — though the company explained it poorly in the moment.
 publishedAt: "2026-10-09"
+updatedAt: '2026-11-17'
 ---
 
 **The Robinhood GameStop halt is the definitive lesson in hidden infrastructure risk — that a crisis can come not from your product or your strategy but from the invisible plumbing of the system you depend on. In late January 2021, a [Reddit](/case-study/reddit-community-moderation)-coordinated buying frenzy in GameStop and other meme stocks forced Robinhood to remove the "Buy" button, and the internet concluded it was protecting hedge funds. The reality was less sinister and more instructive: because trades settle in two days, the central clearinghouse demanded roughly $3 billion in collateral Robinhood didn't have, and halting buys was a desperate move to survive. The lesson is twofold — understand the settlement plumbing that can kill you overnight, and that a forced decision explained badly costs you the brand you spent years building.**

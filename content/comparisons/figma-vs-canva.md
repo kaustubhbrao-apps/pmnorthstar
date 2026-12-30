@@ -9,6 +9,7 @@ metaTitle: "Figma vs Canva — Professional vs Everyday"
 metaDescription: "Figma serves professional designers; Canva serves everyone else. Compare the two design platforms' wedges, audiences, and growth strategies."
 accentColor: "#A259FF"
 publishedAt: "2026-06-25"
+updatedAt: '2026-11-14'
 keywords:
   - "Figma vs Canva"
   - "design tool comparison"

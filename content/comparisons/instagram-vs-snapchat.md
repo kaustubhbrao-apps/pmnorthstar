@@ -16,6 +16,7 @@ keywords:
   - "social media product strategy"
   - "Gen Z social platforms"
 publishedAt: "2026-08-13"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2010"

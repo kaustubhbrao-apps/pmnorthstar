@@ -22,6 +22,7 @@ faqs:
   - question: "How does this defend against AI-first hardware?"
     answer: "Standalone AI devices (the pins and gadgets that struggled in 2024) tried to bypass the phone. By integrating frontier AI natively into the iPhone, Apple removes the reason to carry a separate device — defending its hardware position by absorbing the threat rather than fighting it head-on."
 publishedAt: '2026-06-08T19:00:00+05:30'
+updatedAt: '2026-11-17'
 ---
 
 **Apple opening Siri to external models is a case study in choosing distribution and context over owning the technology — conceding a race you can't win to protect the position you can't lose. For years Siri lagged as users grew used to deeply conversational agents, and Apple faced a dilemma: building a frontier model to rival the leading labs demanded server-side compute and data ingestion that cut against its privacy-and-vertical-integration brand, yet inaction risked users living inside third-party AI apps and eroding Apple's grip on the experience. The move is to stop trying to win the model race and instead rebuild Siri as a privacy-preserving orchestration layer that routes hard queries to external models. The lesson is that when you can't own the best technology, owning the distribution, the context, and the trust can be the stronger position.**

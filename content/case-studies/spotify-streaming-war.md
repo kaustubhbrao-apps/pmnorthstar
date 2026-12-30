@@ -36,6 +36,7 @@ faqs:
       loss-leading but drives conversion to paid; gross margins are tight
       because labels take ~70% of streaming revenue.
 publishedAt: '2026-05-18'
+updatedAt: '2026-11-15'
 ---
 
 **Spotify won the streaming war on a single reframing that the entire music industry had missed: piracy was not a pricing problem, it was a convenience problem. The labels spent a decade fighting free by suing customers; Spotify beat free by being easier than free. If legal streaming was faster than finding a torrent, people would switch — and they did. Then Spotify widened the win by competing on a different axis than its deep-pocketed rivals: in a market where everyone licenses the same songs, it differentiated on the experience layer — personalization and habit — that a commodity catalog cannot provide. The lesson is to diagnose the real problem, then compete where the catalog isn't.**

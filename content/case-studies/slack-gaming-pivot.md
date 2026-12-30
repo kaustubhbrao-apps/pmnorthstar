@@ -3,6 +3,8 @@ id: cs-2
 slug: slack-gaming-pivot
 company: Slack
 title: Slack's Pivot from Gaming to Messaging
+metaDescription: "Slack began as the chat tool inside Glitch, an online game that failed. How the team pivoted to the tool, grew without sales and sold to Salesforce for $27.7B."
+metaTitle: "Slack's Pivot From Glitch, a Failed Game, to a $27.7B Exit"
 category: Product
 description: >-
   Slack started as an internal tool built while making a game called Glitch.

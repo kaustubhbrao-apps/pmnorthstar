@@ -21,6 +21,7 @@ faqs:
   - question: Does traditional SEO still matter at all?
     answer: Yes, but its role is narrowing. Crawlable, well-structured, authoritative content still feeds the models that generate answers, so classic SEO hygiene underpins GEO. What is fading is the payoff of tactics like keyword-stuffing and programmatic link farming aimed purely at ranking links humans click.
 publishedAt: '2026-08-26T15:00:00+00:00'
+updatedAt: '2026-11-17'
 ---
 
 **The shift from SEO to GEO is the defining distribution change of the AI era: the goal is no longer to rank a link a human clicks, but to be the cited answer inside a model's output — and increasingly, the action an agent can execute. As AI overviews and conversational engines answer queries directly, informational click-through rates have fallen sharply, starving publishers of the pageviews that funded them. The survivors stopped optimizing pages for crawlers and started structuring data to be retrievable, citable, and transactable by AI. The lesson is that your audience is no longer only human; it is also a layer of AI agents seeking the fastest reliable path to an answer, and the brands that structure themselves to be that answer inherit the distribution the blue links used to carry.**

@@ -16,6 +16,7 @@ keywords:
   - "gamified learning"
   - "Indian EdTech"
 publishedAt: "2026-08-31"
+updatedAt: '2026-11-14'
 rows:
   - label: "Founded"
     a: "2011 (Pittsburgh)"

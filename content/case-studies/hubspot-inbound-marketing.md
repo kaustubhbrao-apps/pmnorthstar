@@ -3,6 +3,8 @@ id: cs-18
 slug: hubspot-inbound-marketing
 company: HubSpot
 title: HubSpot Invented Inbound Marketing
+metaDescription: "In 2006 Brian Halligan and Dharmesh Shah coined \"inbound marketing\" and built HubSpot around it, with content, certification and community as the growth engine."
+metaTitle: "History of Inbound Marketing: How HubSpot Invented It"
 category: Growth
 description: >-
   HubSpot coined and owned the term 'inbound marketing' — creating a movement, a

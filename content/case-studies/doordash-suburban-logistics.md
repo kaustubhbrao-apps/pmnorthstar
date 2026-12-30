@@ -8,6 +8,7 @@ description: "While rivals fought over dense urban markets, DoorDash quietly dom
 outcome: "Became the largest US food-delivery platform with over 60% market share."
 year: 2018
 publishedAt: "2026-06-30"
+updatedAt: '2026-11-17'
 tags:
   - "marketplace"
   - "logistics"

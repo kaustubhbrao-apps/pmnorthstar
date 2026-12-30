@@ -22,6 +22,7 @@ faqs:
   - question: Why did Coca-Cola do this?
     answer: >-
       Migrant laborers in the UAE make very little money, and international calling rates were prohibitively expensive. Coca-Cola recognized this deep emotional pain point and built a utility that directly linked their physical product to the joy of hearing a loved one's voice.
+updatedAt: '2026-11-14'
 ---
 
 **Most marketing tells you a product will make you happy. Coca-Cola's "Hello Happiness" did something far rarer and far more durable: it engineered a situation in which buying the product literally produced happiness, by making a bottle cap the currency for a phone call home.** The campaign is studied not because it was touching — plenty of ads are touching — but because it solved a real, structural problem for its audience and attached the brand to the solution. That is a different and more defensible kind of marketing than awareness, and it is worth dissecting mechanically rather than sentimentally.

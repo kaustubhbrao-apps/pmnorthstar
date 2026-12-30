@@ -8,6 +8,7 @@ description: "In an industry built on evading authorities, Coinbase bet that emb
 outcome: "Became the first major crypto company to go public, listing on Nasdaq in 2021, and its compliance-first bet was vindicated when rivals like FTX collapsed."
 year: 2012
 publishedAt: "2026-07-07"
+updatedAt: '2026-11-17'
 tags:
   - "fintech"
   - "compliance"

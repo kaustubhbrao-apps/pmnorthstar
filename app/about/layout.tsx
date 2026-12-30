@@ -4,9 +4,9 @@ import { SITE_INFO } from "@/lib/site";
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://pmnorthstar.in";
 
 export const metadata: Metadata = {
-  title: { absolute: "About northstar: a free, curated PM library" },
+  title: { absolute: "About northstar (pmnorthstar.in): a free PM library" },
   description:
-    "northstar is a free, opinionated library for product managers and builders — case studies, book reviews, and simulations. No paywall, no fluff.",
+    "northstar (pmnorthstar.in) is a free library for product managers: product case studies, company comparisons, book reviews and PM interview guides. No paywall.",
   alternates: { canonical: `${SITE_URL}/about` },
   openGraph: {
     type: "website",
@@ -49,10 +49,13 @@ export default function AboutLayout({
             "@context": "https://schema.org",
             "@type": "AboutPage",
             url: `${SITE_URL}/about`,
+            // Points at the site-wide Organization node in app/layout.tsx
+            // (same @id), so both describe one entity rather than two.
             mainEntity: {
               "@type": "Organization",
+              "@id": `${SITE_URL}/#organization`,
               name: SITE_INFO.brand,
-              alternateName: "northstar PM",
+              alternateName: ["pmnorthstar", "pmnorthstar.in", "PM NorthStar", "NorthStar PM"],
               url: SITE_URL,
               description: SITE_INFO.shortDescription,
               ...(sameAs.length > 0 ? { sameAs } : {}),

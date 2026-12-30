@@ -9,6 +9,7 @@ metaTitle: "Meesho vs Walmart — Social Commerce vs Big-Box Value Retail"
 metaDescription: "Walmart mastered value retail with stores and supply chains; Meesho does it asset-light through resellers and social commerce. Compare two value-retail models."
 accentColor: "#9C27B0"
 publishedAt: "2026-08-13"
+updatedAt: '2026-11-14'
 keywords:
   - "Meesho vs Walmart"
   - "value retail comparison"

@@ -9,6 +9,7 @@ metaTitle: "Uber vs Ola — Global Ride-Hailing Giant vs Indian Challenger"
 metaDescription: "Uber's global playbook met Ola's local mastery in India. Compare how the two ride-hailing companies fought to a stalemate and what it teaches about local moats."
 accentColor: "#000000"
 publishedAt: "2026-07-02"
+updatedAt: '2026-11-14'
 keywords:
   - "Uber vs Ola"
   - "ride hailing India"
