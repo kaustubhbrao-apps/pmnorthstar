@@ -1936,6 +1936,43 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-is-a-product-qualified-lead",
+    question: "What is a product-qualified lead (PQL)?",
+    shortAnswer: "A product-qualified lead is a user or account whose behavior inside your product shows they are likely to buy, such as hitting a usage limit, inviting teammates or using a paid-tier feature. Unlike a marketing-qualified lead, which is scored on form fills and content downloads, a PQL is scored on what the person actually did with the product.",
+    bodyHtml: "<h2>How a PQL works</h2>\n<p>In a product-led company, many people use the product before anyone from the company talks to them. That creates a problem for the sales team: thousands of free users, and no obvious way to tell who is worth a call. A product-qualified lead solves it by using the product&#39;s own usage data as the signal. When a free or trial user crosses a threshold you have defined, they become a PQL and are routed to a salesperson, an upgrade prompt or an email sequence.</p>\n<p>PQLs are a core mechanic of <a href=\"/answers/what-is-product-led-growth\">product-led growth</a> once a company adds a sales motion on top of self-serve adoption.</p>\n<h2>PQL vs MQL</h2>\n<ul>\n<li><strong>MQL:</strong> scored on marketing activity such as form fills, content downloads and event attendance. It signals interest.</li>\n<li><strong>PQL:</strong> scored on product behavior such as reaching an <a href=\"/answers/what-is-an-activation-metric\">activation</a> milestone, inviting colleagues or hitting a plan limit. It signals experienced value.</li>\n</ul>\n<p>Because a PQL has already used the product, the sales conversation can start from what they are doing, not from a generic pitch.</p>\n<h2>Common PQL signals</h2>\n<ul>\n<li>Reaching the activation milestone quickly, such as a first project or first shared item.</li>\n<li>Inviting teammates, which suggests the product is spreading inside a company.</li>\n<li>Hitting a usage or storage limit on the free plan.</li>\n<li>Trying a paid-tier feature through a trial or a gated prompt.</li>\n<li>Several users from the same company domain signing up, which turns individual PQLs into an account-level signal.</li>\n</ul>\n<h2>How to define one</h2>\n<ol>\n<li><strong>Look backward.</strong> Take users who converted to paid and compare their first 7 to 30 days with users who did not. Find the behaviors that most clearly separate them.</li>\n<li><strong>Write a simple rule.</strong> A rule like &quot;three or more teammates invited and the core feature used twice&quot; is easier to act on and debug than a complex model.</li>\n<li><strong>Decide the action.</strong> Each PQL type should trigger something specific: an in-app upgrade prompt for solo users, a sales call for larger accounts.</li>\n<li><strong>Test and revise.</strong> Check whether PQLs convert at a higher rate than other users, and update the rule as the product and customer mix change.</li>\n</ol>\n<h2>Common mistakes</h2>\n<ul>\n<li><strong>Counting any activity as intent.</strong> A user who logs in often may just be a happy free user. The signal must connect to a reason to pay.</li>\n<li><strong>Ignoring the account level.</strong> Five lightly active users at one company can matter more than one heavy solo user.</li>\n<li><strong>Never revisiting the rule.</strong> A definition that worked for one pricing page or onboarding flow can stop working after either changes.</li>\n<li><strong>Calling too early.</strong> A sales call that interrupts someone who is still happily self-serving can hurt conversion. Match the outreach to the signal.</li>\n</ul>\n<h2>What this means for PMs</h2>\n<p>The PM is usually responsible for the instrumentation behind a PQL: defining events, making sure they are tracked reliably and agreeing the definition with sales and marketing. Treat the PQL definition as a product decision, not a one-time sales-ops setting, because it shapes which users get attention. Examples of self-serve-first companies that later added sales include <a href=\"/case-study/calendly-product-led-growth\">Calendly</a> and <a href=\"/case-study/atlassian-no-sales-team\">Atlassian</a>, and both show why usage data is a better guide to buying intent than a form fill.</p>\n",
+    category: "Growth",
+    metaTitle: "What Is a Product-Qualified Lead (PQL)? Definition and Examples",
+    metaDescription: "A PQL is a free or trial user whose in-product behavior signals buying intent. How PQLs differ from MQLs, how to define one, and the mistakes that make PQL scores useless.",
+    keywords: [
+      "product qualified lead",
+      "what is a PQL",
+      "PQL vs MQL",
+      "product-led sales"
+    ],
+    accentColor: "#2563EB",
+    relatedCaseStudyIds: [
+      "cs-82",
+      "cs-50",
+      "cs-8"
+    ],
+    updatedAt: "2026-12-31",
+    publishedAt: "2026-12-31",
+    faqs: [
+      {
+        question: "What is the difference between a PQL and an MQL?",
+        answer: "An MQL (marketing-qualified lead) is scored on engagement with marketing, such as downloading an ebook or attending a webinar. A PQL is scored on behavior inside the product itself. PQLs usually convert better because the person has already experienced the value, while MQLs only show interest in the topic."
+      },
+      {
+        question: "Do you need a sales team to use PQLs?",
+        answer: "Not necessarily. Some companies use PQL signals to trigger automated upgrade prompts and never involve a salesperson. PQLs matter most in a hybrid model, where self-serve users are the top of the funnel and sales steps in once an account looks large or is stuck on a limit."
+      },
+      {
+        question: "How do you decide what counts as a PQL?",
+        answer: "Start from the data. Compare the early behavior of users who later paid with users who did not, and look for actions that separate the two groups, such as number of teammates invited or a key feature used in the first week. Turn the strongest pattern into a rule, then test it against new cohorts and revise it."
+      }
+    ],
+  },
+  {
     slug: "what-is-a-product-roadmap",
     question: "What is a product roadmap and how detailed should it be?",
     shortAnswer: "A product roadmap communicates what you intend to build and why, over time. The useful version states problems and outcomes rather than dated features — because dated feature lists become promises, and promises made twelve months out are wrong in ways that damage trust when they change.",

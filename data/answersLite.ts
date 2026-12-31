@@ -395,6 +395,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#7C3AED",
   },
   {
+    slug: "what-is-a-product-qualified-lead",
+    question: "What is a product-qualified lead (PQL)?",
+    shortAnswer: "A product-qualified lead is a user or account whose behavior inside your product shows they are likely to buy, such as hitting a usage limit, inviting teammates or using a paid-tier feature. Unlike a marketing-qualified lead, which is scored on form fills and content downloads, a PQL is scored on what the person actually did with the product.",
+    category: "Growth",
+    accentColor: "#2563EB",
+    publishedAt: "2026-12-31",
+  },
+  {
     slug: "what-is-a-product-roadmap",
     question: "What is a product roadmap and how detailed should it be?",
     shortAnswer: "A product roadmap communicates what you intend to build and why, over time. The useful version states problems and outcomes rather than dated features — because dated feature lists become promises, and promises made twelve months out are wrong in ways that damage trust when they change.",
