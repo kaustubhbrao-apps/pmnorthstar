@@ -125,7 +125,7 @@ export function Footer() {
             © {year} northstar · curated by Kaustubh Bhalerao for the product community
           </p>
           <p className="text-xs" style={{ color: "var(--text-faint)" }}>
-            Amazon affiliate links help fund the work. No paywall, ever.
+            Ads and affiliate links help fund the work. No paywall, ever.
           </p>
         </div>
       </div>

@@ -5,7 +5,8 @@ import { SidebarShell } from "@/components/SidebarShell";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Footer } from "@/components/Footer";
 import { SectionHead } from "@/components/Editorial";
-import { DirTable, DirCards, FacetNav } from "@/components/DirectoryViews";
+import { DirTable, DirCards, FacetNav, AffiliateDisclosure } from "@/components/DirectoryViews";
+import { directoryHasAffiliates } from "@/data/directories/affiliates";
 import { AdSlot } from "@/components/AdSlot";
 import {
   directories,
@@ -114,6 +115,7 @@ export default function FacetPage({ params }: { params: { dir: string; slug: str
 
         <FacetNav dir={d} activeKey={f.key} activeOption={o.slug} />
         <DirTable dir={d} entries={list} />
+        {directoryHasAffiliates(d.slug) && <AffiliateDisclosure />}
         <AdSlot />
 
         <SectionHead title={`The ${list.length} ${d.entryNounPlural} in brief`} />

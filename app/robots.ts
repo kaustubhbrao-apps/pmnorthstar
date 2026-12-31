@@ -10,7 +10,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://pmnorthstar.in";
 // state, which overrides the canonical), Duplicate, and Alternate-canonical
 // buckets — ~120 "not indexed" URLs from one source. The homepage self-canonical
 // alone didn't stop it; blocking the crawl does. `/` itself is unaffected.
-const DISALLOW = ["/api/", "/reset-password", "/*?q="];
+const DISALLOW = ["/api/", "/reset-password", "/*?q=", "/go/"];
 // Share images that live under /api/ (CheckIt, SimulateIt). X's card crawler
 // obeys robots.txt, so without this the /checkit card shows no picture.
 const ALLOW = ["/", "/api/checkit/og", "/api/simulate/og"];

@@ -1277,3 +1277,13 @@ html { transition: none; }
 .dir-prose p { font-family: var(--font-body); font-size: 1.12rem; line-height: 1.65; color: var(--text-primary); margin: 0 0 0.9rem; }
 .dir-disclaimer { font-family: var(--font-body); font-size: 0.92rem !important; color: var(--text-muted) !important; max-width: 70ch; }
 .dir-ad { margin: 1.6rem 0; min-height: 90px; }
+.dir-cta { margin: 1.25rem 0 0.5rem; display: flex; flex-direction: column; gap: 0.4rem; align-items: flex-start; }
+.dir-visit { font-family: var(--font-display); font-weight: 700; font-size: 0.95rem; padding: 0.6em 1.2em; border-radius: 999px; background: var(--brand-primary); color: #fff; text-decoration: none; }
+.dir-visit:hover { opacity: 0.9; }
+.dir-visit.compact { display: inline-block; margin-top: 0.35rem; font-size: 0.75rem; padding: 0.3em 0.8em; }
+.dir-disclosure { font-family: var(--font-body); font-size: 0.8rem; color: var(--text-faint); margin: 0.5rem 0 0; }
+.dir-sponsor { display: grid; gap: 0.2rem; margin: 1rem 0; padding: 1rem 1.2rem; border: 1.5px solid var(--hair); border-radius: 14px; background: var(--card-bg); text-decoration: none; color: var(--text-primary); }
+.dir-sponsor-tag { font-family: var(--font-display); font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-faint); }
+.dir-sponsor-blurb { font-family: var(--font-body); font-size: 0.92rem; color: var(--text-muted); }
+.dir-sponsor-offer { font-family: var(--font-body); font-size: 0.85rem; color: var(--text-faint); margin: 0.75rem 0; }
+.dir-sponsor-offer a { color: var(--text-primary); text-decoration: underline; text-underline-offset: 3px; }

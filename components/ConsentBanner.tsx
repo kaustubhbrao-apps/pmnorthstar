@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { X } from "lucide-react";
 
-const STORAGE_KEY = "pmnorthstar:consent-dismissed";
+const STORAGE_KEY = "pmnorthstar:consent-dismissed-ads";
 
 // Bottom-aligned dismissible banner surfacing cookie / analytics
 // disclosure + link to the About page (covers editorial transparency).
@@ -53,19 +53,19 @@ export function ConsentBanner() {
             className="text-sm sm:text-base font-semibold mb-1"
             style={{ color: "var(--text-primary)" }}
           >
-            northstar uses minimal cookies + privacy-friendly analytics.
+            northstar uses cookies for login and for ads.
           </p>
           <p
             className="text-sm sm:text-sm leading-relaxed"
             style={{ color: "var(--text-muted)" }}
           >
-            We use Vercel Analytics (no third-party trackers) and JWT cookies for login. We don&apos;t sell your data, run display ads, or share with advertisers.{" "}
+            We use Vercel Analytics, a login cookie, and Google AdSense, which uses cookies to show ads, including ads based on your past visits. We never sell your data.{" "}
             <Link
-              href="/about"
+              href="/privacy"
               className="underline transition-opacity hover:opacity-80"
               style={{ color: "var(--brand-primary)" }}
             >
-              More on /about
+              Privacy and ad choices
             </Link>
             .
           </p>

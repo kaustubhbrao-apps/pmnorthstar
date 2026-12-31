@@ -6,7 +6,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SidebarShell } from "@/components/SidebarShell";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://pmnorthstar.in";
-const LAST_UPDATED = "2026-05-24";
+const LAST_UPDATED = "2026-12-31";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -122,22 +122,51 @@ export default function PrivacyPage() {
                 we know what content is useful. We can&apos;t tie any of this
                 back to you as an individual.
               </p>
+              <p className="mt-3">
+                Links from our directories to other sites pass through a short
+                redirect on pmnorthstar.in that adds one to a click count for
+                that link. It stores no IP address, cookie or anything else
+                about you, only the total number of clicks per link.
+              </p>
             </Block>
 
             <Block title="Cookies">
               <p>
                 A single cookie: an authentication token, set only after you
                 log in. It expires automatically and is removed when you log
-                out. No marketing cookies, no third-party trackers.
+                out. Google AdSense also sets advertising cookies, described
+                below.
+              </p>
+            </Block>
+
+            <Block title="Advertising">
+              <p>
+                We show ads from Google AdSense. Third-party vendors,
+                including Google, use cookies to serve ads based on your prior
+                visits to this website or other websites. Google&apos;s use of
+                advertising cookies enables it and its partners to serve ads
+                to you based on your visits to this site and other sites on
+                the internet. You can opt out of personalised advertising by
+                visiting{" "}
+                <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" className="underline">
+                  Google&apos;s Ads Settings
+                </a>
+                , or opt out of other vendors&apos; cookies for personalised
+                advertising at{" "}
+                <a href="http://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer" className="underline">
+                  aboutads.info
+                </a>
+                .
               </p>
             </Block>
 
             <Block title="Affiliate links">
               <p>
-                Book pages include Amazon affiliate links. If you buy
-                something through one, Amazon pays us a small commission at
+                Book pages include Amazon affiliate links, and some directory
+                entries have affiliate Visit links to software and courses. If you buy
+                something through one, the seller pays us a small commission at
                 no extra cost to you. We don&apos;t share any information about
-                you with Amazon, they only know that the click came from
+                you with them; they only know that the click came from
                 pmnorthstar.in. Affiliate revenue funds the site so it can
                 stay free and paywall-less.
               </p>
@@ -146,7 +175,7 @@ export default function PrivacyPage() {
             <Block title="What we never do">
               <p>
                 We never sell your data. We never share your email with
-                third parties. We don&apos;t run advertising. We don&apos;t use
+                third parties. We don&apos;t use
                 fingerprinting or session-replay tools. We don&apos;t share what
                 you save or like with anyone else.
               </p>
