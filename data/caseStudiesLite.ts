@@ -3201,7 +3201,7 @@ export const caseStudiesLite: CaseStudyLite[] = [
     category: "Strategy",
     description: "Zomato IPO'd at a $12B valuation, crashed 75% within 18 months, then quietly became more valuable than ever. The second act was a $568M acquisition of Blinkit when quick commerce looked unviable — a bet that aged perfectly.",
     logo: "🍅",
-    outcome: "Profitable by FY24. ₹4,000+ Cr annualized profit run rate. Quick commerce (Blinkit) became more profitable per order than food delivery. Stock recovered to all-time highs by 2026.",
+    outcome: "Profitable by FY24. Renamed Eternal in 2025. Blinkit turned adjusted EBITDA positive and became the group's growth engine, with 2,751 dark stores by September 2026.",
     year: 2008,
     tags: [
       "post-IPO",
