@@ -71,13 +71,13 @@ export function CaseInfographic({ visual, company }: { visual: CaseVisual; compa
 
       {shift && (
         <div className="infog-shift">
-          <div className="side before">
-            <div className="tag">{shift.beforeLabel}</div>
+          <div className="infog-side before">
+            <div className="infog-tag">{shift.beforeLabel}</div>
             <p>{shift.before}</p>
           </div>
-          <div className="arrow" aria-hidden="true">→</div>
-          <div className="side after">
-            <div className="tag">{shift.afterLabel}</div>
+          <div className="infog-arrow" aria-hidden="true">→</div>
+          <div className="infog-side after">
+            <div className="infog-tag">{shift.afterLabel}</div>
             <p>{shift.after}</p>
           </div>
         </div>
