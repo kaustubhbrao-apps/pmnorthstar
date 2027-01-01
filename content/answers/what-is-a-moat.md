@@ -4,7 +4,7 @@ question: "What is a competitive moat?"
 shortAnswer: "A moat is a structural advantage that makes your position harder to attack over time — network effects, switching costs, proprietary data, economies of scale, or brand. Features are not moats. If a well-funded competitor could copy it in a quarter, it's a lead, not a moat."
 category: "Strategy"
 metaTitle: "Moat Meaning in Business: The 5 Types of Competitive Moat"
-metaDescription: "A moat is what stops rivals copying your profits. Network effects, switching costs, data, scale and brand, why features never count, and how Stripe built one."
+metaDescription: "A moat stops rivals copying your profits: network effects, switching costs, data, scale and brand, and how Google Maps and Stripe built theirs."
 keywords:
   - "competitive moat"
   - "types of moats"
