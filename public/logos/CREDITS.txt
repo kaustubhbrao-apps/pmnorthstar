@@ -1,0 +1,7 @@
+Company logos in this folder come from two CC0 1.0 collections:
+- SVG Logos by Gil Barbara: https://github.com/gilbarbara/logos
+- Simple Icons: https://simpleicons.org (some files recoloured to their
+  listed brand colour, or to black where that colour is too pale on white)
+The marks are trademarks of their respective owners. northstar shows them
+only to identify the company a case study or comparison is about; no
+endorsement is implied. data/companyLogos.ts records the source of each file.

@@ -10,6 +10,9 @@ import { publishedComparisons } from "@/data/comparisons";
 import { publishedTopics } from "@/data/topics";
 import { books, getBookSlug } from "@/data/books";
 import { CaseStudyClient } from "./CaseStudyClient";
+import { getLocalLogo } from "@/data/companyLogos";
+import { getCaseVisual } from "@/data/caseVisuals";
+import { getCaseStudySlug } from "@/data/caseStudySlugs";
 import type {
   AdjacentStudy,
   RelatedStudy,
@@ -126,6 +129,8 @@ export default function CaseStudyPage({ params }: PageProps) {
       faqs={getCaseStudyFaqs(study.id)}
       position={currentIndex + 1}
       total={liveStudies.length}
+      logo={getLocalLogo(study.company)}
+      visual={getCaseVisual(getCaseStudySlug(study.id))}
     />
   );
 }

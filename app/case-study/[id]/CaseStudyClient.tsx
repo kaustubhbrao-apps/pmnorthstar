@@ -26,6 +26,9 @@ import { Footer } from "@/components/Footer";
 import { ViewCounter } from "@/components/ViewCounter";
 import { SmartSaveButton } from "@/components/SmartSaveButton";
 import { BigDiv, Pill, VsBox, SectionHead, splitVs } from "@/components/Editorial";
+import { BrandMark, CaseInfographic, CasePhotoFigure, LogoCredit } from "@/components/CaseVisuals";
+import type { CompanyLogo } from "@/data/companyLogos";
+import type { CaseVisual } from "@/data/caseVisuals";
 import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 
@@ -75,6 +78,10 @@ interface CaseStudyClientProps {
   position: number;
   /** Total published studies, for the "N of M" label. */
   total: number;
+  /** Openly licensed company mark, resolved server-side; null when none exists. */
+  logo?: CompanyLogo | null;
+  /** Hand-built photo and infographic panels for this case, if any. */
+  visual?: CaseVisual | null;
 }
 
 export function CaseStudyClient({
@@ -89,6 +96,8 @@ export function CaseStudyClient({
   faqs,
   position,
   total,
+  logo = null,
+  visual = null,
 }: CaseStudyClientProps) {
   // Init false so server and client first render match (avoids a hydration
   // mismatch on the theme-toggle icon); read the saved theme after mount and
@@ -221,6 +230,7 @@ export function CaseStudyClient({
             {/* ── Article ─────────────────────────────────────────────── */}
             <article className="read-wrap">
               <div className="flex flex-wrap items-center gap-3">
+                {logo && <BrandMark logo={logo} company={study.company} />}
                 <Pill>
                   {study.category} · {study.company}
                   {study.region === "India" ? " · India" : ""}
@@ -260,6 +270,9 @@ export function CaseStudyClient({
                 <div className="lab">{isFailure ? "The outcome" : "The result"}</div>
                 <p>{study.outcome}</p>
               </div>
+
+              {visual?.photo && <CasePhotoFigure photo={visual.photo} />}
+              {visual && <CaseInfographic visual={visual} company={study.company} />}
 
               {/* Article body — engagement block injected after ~40% of
                   paragraphs so the reader hits it when invested but not
@@ -304,6 +317,8 @@ export function CaseStudyClient({
                   </div>
                 );
               })}
+
+              {logo && <LogoCredit logo={logo} company={study.company} />}
 
               {/* Tags */}
               <div className="flex flex-wrap items-center gap-2 pt-6 mt-6" style={{ borderTop: "1.5px solid var(--hair)" }}>
@@ -419,6 +434,11 @@ export function CaseStudyClient({
             <aside className="rail">
               <div className="railcard">
                 <div className="railhead">At a glance</div>
+                {logo && (
+                  <div className="rail-logo">
+                    <BrandMark logo={logo} company={study.company} size={56} />
+                  </div>
+                )}
                 <div className="statrow">
                   <span className="sn">{study.year}</span>
                   <span className="sl">{study.company}</span>
