@@ -6,6 +6,8 @@ import {
   CASE_STUDY_COUNT,
   BOOK_COUNT,
   PLAYLIST_COUNT,
+  COMPARISON_COUNT,
+  ANSWER_COUNT,
 } from "@/data/inventory-counts";
 import { ConsentBanner } from "@/components/ConsentBanner";
 import { NotificationToaster } from "@/components/NotificationToaster";
@@ -78,7 +80,7 @@ export const metadata: Metadata = {
   // 50-160 chars — Google truncates beyond that in SERPs. Wider context
   // (counts, scope, the "no paywall" angle) lives in OpenGraph below.
   description:
-    `Free PM library with ${CASE_STUDY_COUNT} case studies, ${BOOK_COUNT} book reviews, and ${PLAYLIST_COUNT} curated playlists. Hand-picked, opinionated, no paywall.`,
+    `Free product management library: ${CASE_STUDY_COUNT} case studies, ${COMPARISON_COUNT} company head-to-heads, ${ANSWER_COUNT} PM answers and interview prep. No paywall.`,
   keywords: [
     "product management",
     "product manager",

@@ -2,7 +2,7 @@
 slug: "ai-native-companies"
 title: "Built AI-Native"
 eyebrow: "Companies designed around the model — not bolted onto it"
-metaTitle: "AI-Native Companies — Case Studies"
+metaTitle: "What Is an AI-Native Company? 7 Case Studies"
 metaDescription: "What it means to build AI-native: deep dives on OpenAI, Anthropic, Cursor, Figure AI, and Apple's Siri bet. The companies designing around the model instead of bolting AI onto an old product."
 accentColor: "#8B5CF6"
 keywords:

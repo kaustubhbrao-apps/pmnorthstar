@@ -48,6 +48,13 @@ const href = (s: MiniCase) => `/case-study/${getCaseStudySlug(s.id)}`;
 const kicker = (s: MiniCase) => `${s.category} · ${s.region === "India" ? "India" : s.company}`;
 const pic = (s: MiniCase) => photoFor([...(s.tags ?? []), s.title, s.category, s.region, s.company], s.id);
 
+const FEATURED_COMPARISON_SLUGS = [
+  "twitter-vs-substack",
+  "zepto-vs-blinkit",
+  "nykaa-vs-amazon",
+  "boat-vs-sony",
+];
+
 export function EditorialHome({ caseStudies, featured, comparisons, aiDecoded, onSeeAllCases }: Props) {
   const lead =
     [...caseStudies].sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""))[0] ?? featured[0];
@@ -55,7 +62,17 @@ export function EditorialHome({ caseStudies, featured, comparisons, aiDecoded, o
   const side = rest.slice(0, 2);
   const grid = rest.slice(2, 8);
   const pw = caseStudies.find((s) => s.id === PW_ID);
-  const heads = comparisons.slice(0, 4);
+  // The homepage is the strongest internal link on the site, so its four
+  // head-to-head slots go to the comparisons Google already shows most
+  // (Search Console, Dec 2026: each ranks around positions 6 to 8 with
+  // hundreds to thousands of monthly impressions). Falls back to the
+  // default order for any slug that is missing or unpublished.
+  const heads = [
+    ...FEATURED_COMPARISON_SLUGS.map((slug) => comparisons.find((c) => c.slug === slug)).filter(
+      (c): c is MiniCompare => Boolean(c)
+    ),
+    ...comparisons.filter((c) => !FEATURED_COMPARISON_SLUGS.includes(c.slug)),
+  ].slice(0, 4);
   const decoded = aiDecoded.slice(0, 5);
 
   return (
