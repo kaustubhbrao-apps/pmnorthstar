@@ -5,7 +5,7 @@ companyB: "cs-56"
 title: "DoorDash vs Swiggy — Two Delivery Operators, Two Markets, One Playbook"
 eyebrow: "What happens when the same model runs in a $20 GDP-per-capita market and a $70,000 one"
 verdict: "DoorDash and Swiggy both built the same fundamental business: a three-sided marketplace connecting restaurants, delivery workers, and hungry consumers. Both grew by subsidizing all three sides. Both eventually needed to find profitability. DoorDash got there first by dominating the US suburban market through operational excellence. Swiggy got there through a hybrid model of food delivery and quick commerce. The playbook is the same but the economics are wildly different: DoorDash's average order is $35. Swiggy's is ₹350 (~$4)."
-metaTitle: "DoorDash vs Swiggy — US Food Delivery vs India Food Delivery Compared"
+metaTitle: "DoorDash vs Swiggy: US vs India Food Delivery Compared"
 metaDescription: "DoorDash dominates US food delivery. Swiggy dominates India. Compare their business models, unit economics, and what delivery looks like at wildly different income levels."
 accentColor: "#FF3008"
 keywords:

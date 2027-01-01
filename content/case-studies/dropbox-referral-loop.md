@@ -3,6 +3,7 @@ id: cs-11
 slug: dropbox-referral-loop
 company: Dropbox
 title: Dropbox's Referral Loop That Grew 3900%
+metaTitle: "Dropbox Referral Program: How Free Storage Grew Users 3900%"
 category: Growth
 description: >-
   Dropbox's referral program — give storage, get storage — grew their user base
