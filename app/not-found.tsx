@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowLeft, BookOpen, Compass } from "lucide-react";
 import { Footer } from "@/components/Footer";
 import { publishedCaseStudies } from "@/data/caseStudies";
+import { CleanPastedUrl } from "@/components/CleanPastedUrl";
 
 export default function NotFound() {
   const caseStudiesCount = publishedCaseStudies().length;
@@ -12,6 +13,7 @@ export default function NotFound() {
       style={{ background: "var(--page-bg)" }}
     >
       <main className="flex-1 flex flex-col items-center justify-center px-4 py-20 sm:py-28 dot-grid relative overflow-hidden">
+        <CleanPastedUrl />
         {/* Brand glow */}
         <div
           aria-hidden

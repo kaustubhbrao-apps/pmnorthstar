@@ -215,9 +215,16 @@ export async function middleware(req: NextRequest) {
 }
 
 export const config = {
-  // We now include /api in the matcher so we can rate limit the audit tool.
-  matcher: [
-    "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
-  ],
+  // Middleware runs only where a request reaches our own code: the API and
+  // the outbound click redirect. Every other page, share image, icon and feed
+  // is served from Vercel's CDN cache and costs no CPU on its own, but a
+  // site-wide matcher ran this file on every one of those requests. Measured
+  // Jan 1 2027: that was about 88% of the project's Fluid Active CPU (465
+  // invocations in 30 minutes, nearly all on cached pages, much of it crawlers).
+  // Rate limiting a cached page protected nothing that costs money; it only
+  // added the cost. Country and scraper blocking for pages belong in the
+  // Vercel Firewall (custom rules run before the cache, with no function CPU).
+  // The invisible-character cleanup for pasted URLs moved to app/not-found.tsx.
+  matcher: ["/api/:path*", "/go/:path*"],
 };
 
