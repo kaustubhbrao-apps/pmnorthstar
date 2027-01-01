@@ -308,8 +308,13 @@ export function CaseStudyClient({
               {/* Tags */}
               <div className="flex flex-wrap items-center gap-2 pt-6 mt-6" style={{ borderTop: "1.5px solid var(--hair)" }}>
                 <span className="progress mr-1">Tags</span>
+                {/* nofollow: /?q= search views are blocked in robots.txt, yet
+                    Search Console still lists ~100 of them as crawled, because
+                    every case study links to them. These pills are for readers;
+                    the crawlable paths to related pages are the topic, answer
+                    and comparison links below. */}
                 {study.tags.map((tag) => (
-                  <Link key={tag} href={`/?q=${encodeURIComponent(tag)}`} className="pill hover:opacity-70">
+                  <Link key={tag} href={`/?q=${encodeURIComponent(tag)}`} rel="nofollow" className="pill hover:opacity-70">
                     {tag}
                   </Link>
                 ))}

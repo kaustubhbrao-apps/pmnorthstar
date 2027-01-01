@@ -3,7 +3,8 @@ id: cs-adobe-cc-26
 slug: adobe-creative-cloud-subscription-shift
 company: Adobe
 title: Adobe's Creative Cloud Shift From Boxed Software to Subscription
-metaTitle: "Adobe Creative Cloud Case Study: Moving to Subscription Software"
+metaTitle: "When Did Adobe Switch to Subscription? The 2013 Shift"
+metaDescription: "In May 2013 Adobe said Creative Suite 6 would be its last boxed release. How the Creative Cloud switch cut revenue at first, then made Adobe far bigger."
 category: Strategy
 description: >-
   In 2013 Adobe stopped selling new boxed versions of Creative Suite and moved

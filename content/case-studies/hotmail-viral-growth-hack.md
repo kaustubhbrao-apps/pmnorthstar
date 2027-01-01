@@ -3,6 +3,7 @@ id: cs-12
 slug: hotmail-viral-growth-hack
 company: Hotmail
 title: The First Viral Growth Hack in History
+metaTitle: "Hotmail's PS I Love You Hack: 12M Users in 18 Months"
 category: Growth
 description: >-
   Hotmail appended 'PS I Love You. Get your free email at Hotmail' to every
