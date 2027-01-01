@@ -1287,3 +1287,144 @@ html { transition: none; }
 .dir-sponsor-blurb { font-family: var(--font-body); font-size: 0.92rem; color: var(--text-muted); }
 .dir-sponsor-offer { font-family: var(--font-body); font-size: 0.85rem; color: var(--text-faint); margin: 0.75rem 0; }
 .dir-sponsor-offer a { color: var(--text-primary); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ── Case visuals: brand mark, photo, infographic (components/CaseVisuals) ── */
+.brandmark {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  border-radius: 12px;
+  background: #FFFFFF;
+  border: 1.5px solid var(--hair);
+  overflow: hidden;
+}
+.brandmark img { width: 68%; height: 68%; object-fit: contain; }
+.rail-logo { padding: 0.2rem 0 0.7rem; }
+
+.case-photo { margin: 1.6rem 0 0.4rem; }
+.case-photo img {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 1.5px solid var(--hair);
+  background: #FFFFFF;
+}
+.case-photo figcaption,
+.logo-credit {
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  line-height: 1.45;
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+}
+.case-photo figcaption a,
+.logo-credit a { text-decoration: underline; text-underline-offset: 2px; }
+.logo-credit { margin-top: 2rem; }
+
+.infog {
+  margin: 1.8rem 0 2.2rem;
+  border: 1.5px solid var(--hair);
+  border-radius: 18px;
+  background: var(--card-bg);
+  padding: 1.2rem 1.2rem 0.9rem;
+}
+.infog-head { display: flex; flex-direction: column; gap: 0.15rem; margin-bottom: 0.9rem; }
+.infog-kicker {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brand-primary);
+}
+.infog-title { font-family: var(--font-display); font-weight: 800; font-size: 1.1rem; color: var(--text-primary); }
+
+.infog-stats { display: grid; gap: 0.6rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 720px) {
+  .infog-stats.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .infog-stats.n4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.infog-stat { border-radius: 14px; padding: 0.85rem 0.9rem; background: var(--ink-block); color: #FFFFFF; }
+.infog-stat:first-child { background: var(--brand-primary); }
+.infog-stat .v {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.45rem;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.infog-stat .l { font-family: var(--font-display); font-size: 0.78rem; line-height: 1.35; margin-top: 0.35rem; opacity: 0.85; }
+
+.infog-shift {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  align-items: stretch;
+}
+@media (min-width: 720px) { .infog-shift { grid-template-columns: 1fr auto 1fr; } }
+.infog-shift .side { border: 1.5px solid var(--hair); border-radius: 14px; padding: 0.8rem 0.9rem; }
+.infog-shift .after { border-color: var(--brand-primary); }
+.infog-shift .tag {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.3rem;
+}
+.infog-shift .after .tag { color: var(--brand-primary); }
+.infog-shift p { margin: 0; font-family: var(--font-body); font-size: 0.98rem; line-height: 1.45; color: var(--text-primary); }
+.infog-shift .arrow {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: var(--brand-primary);
+}
+@media (max-width: 719px) { .infog-shift .arrow { transform: rotate(90deg); } }
+
+.infog-timeline { list-style: none; margin: 1.1rem 0 0; padding: 0; position: relative; }
+.infog-timeline::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 2px;
+  background: var(--hair);
+}
+.infog-timeline li { position: relative; display: flex; flex-wrap: wrap; gap: 0.15rem 0.75rem; padding: 0.35rem 0 0.35rem 1.5rem; }
+.infog-timeline li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.75rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--brand-primary);
+  border: 2px solid var(--card-bg);
+}
+.infog-timeline .when {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.9rem;
+  min-width: 6.5rem;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+.infog-timeline .what { font-family: var(--font-body); font-size: 0.98rem; line-height: 1.45; color: var(--text-primary); flex: 1 1 14rem; }
+.infog-foot {
+  margin-top: 0.8rem;
+  padding-top: 0.6rem;
+  border-top: 1.5px solid var(--hair);
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}

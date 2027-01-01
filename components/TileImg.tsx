@@ -50,6 +50,10 @@ export function TileMark({ src, monogram, label }: { src?: string | null; monogr
           referrerPolicy="no-referrer"
           onError={() => setFailed(true)}
           onLoad={(e) => {
+            // Self-hosted /logos/*.svg are vector marks: an SVG's natural
+            // width says nothing about how sharp it scales, so only remote
+            // favicons get the size check.
+            if (src?.startsWith("/logos/")) return;
             if (e.currentTarget.naturalWidth < MIN_MARK_PX) setFailed(true);
           }}
         />

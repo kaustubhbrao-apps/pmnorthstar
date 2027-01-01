@@ -76,7 +76,14 @@ export const companyDomains: Record<string, string> = {
   Reckitt: "reckitt.com",
 };
 
+import { getLocalLogo } from "./companyLogos";
+
 export function getCompanyLogoUrl(company: string): string | null {
+  // Prefer the self-hosted, openly licensed mark (data/companyLogos.ts): it is
+  // the real logo at full quality and costs no third-party request.
+  const local = getLocalLogo(company);
+  if (local) return local.src;
+
   // Hardcode official logos for domains that block Google's Favicon API
   if (company === "Coca-Cola") {
     return "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Coca-Cola_logo.svg/800px-Coca-Cola_logo.svg.png";
