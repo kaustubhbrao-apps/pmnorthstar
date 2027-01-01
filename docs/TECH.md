@@ -26,7 +26,7 @@
 
 **Dev auth bypass:** when `NODE_ENV === "development"`, auth is mocked so the app runs even if Supabase is paused. Dev also shows all future-dated content.
 
-**`middleware.ts`** exists at root — handles auth/session checks at the edge for protected routes. Read it before touching auth or adding protected pages.
+**`middleware.ts`** exists at root — rate limits, country and scraper blocks for `/api/*` and `/go/*` only (pages are CDN-cached and skip it to save CPU). Read it before touching auth or adding protected pages.
 
 ---
 
@@ -103,7 +103,7 @@ Shared `next/og` templates, all `1200×630` (`OG_SIZE`):
 - **`app/layout.tsx`** — root metadata, font wiring, JSON-LD (`WebSite` + `SearchAction`), `ConsentBanner`, analytics, theme attribute. `metadataBase` = `SITE_URL`.
 - **`app/globals.css`** — ★ the entire design system (tokens + utilities). 623 lines.
 - **`app/page.tsx`** — home; tabbed (home/library/casestudies/learn/saved/favourites).
-- **`middleware.ts`** — edge auth/route handling.
+- **`middleware.ts`** — rate limiting and blocking for /api and /go only.
 - **`components/SidebarShell.tsx`** — standard page wrapper (sidebar + content) used by most routes.
 - Nav: `Sidebar.tsx` (desktop), `MobileNav.tsx` (chip strip), `TopNav.tsx` (search/filters/theme).
 
