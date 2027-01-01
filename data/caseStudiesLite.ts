@@ -2986,6 +2986,23 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-12-15",
   },
   {
+    id: "cs-starbucks-rewards-26",
+    company: "Starbucks",
+    title: "Starbucks Rewards and Mobile Order & Pay: Turning a Coffee Chain into a Payments and Loyalty Platform",
+    category: "Strategy",
+    description: "Starbucks folded a stored-value card, a spend-based loyalty program and mobile ordering into one app. It bought retention, data and a large customer cash balance, and it also created an in-store bottleneck that the company has spent years trying to fix.",
+    logo: "☕",
+    outcome: "Roughly 35 million active US Rewards members and a customer cash and Stars balance of about $2 billion, alongside mobile-order congestion that management has had to manage.",
+    year: 2015,
+    tags: [
+      "loyalty",
+      "mobile",
+      "retention",
+      "payments"
+    ],
+    publishedAt: "2027-01-01",
+  },
+  {
     id: "cs-8",
     company: "Zoom",
     title: "Zoom's Obsession with Frictionless Video",
@@ -3503,24 +3520,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
-    id: "cs-160",
-    company: "Wise",
-    title: "Wise: Exposing the Hidden FX Markup with Peer-to-Peer Routing",
-    category: "Strategy",
-    description: "How Kristo Käärmann and Taavet Hinrikus used peer-to-peer currency matching to dismantle the 5% hidden fee racket of international wire transfers.",
-    logo: "🌍",
-    outcome: "Listed on the London Stock Exchange at a £9B valuation, moving over £100 billion across borders annually with radical price transparency.",
-    year: 2011,
-    tags: [
-      "Fintech",
-      "Payments",
-      "Transparency",
-      "Consumer",
-      "Growth"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
     id: "cs-163",
     company: "Toast",
     title: "Toast: The Vertical SaaS Monopoly in the Restaurant Kitchen",
@@ -3590,24 +3589,6 @@ export const caseStudiesLite: CaseStudyLite[] = [
     publishedAt: "2026-10-09",
   },
   {
-    id: "cs-165",
-    company: "Webflow",
-    title: "Webflow: Generating Semantic Code from Visual Manipulation",
-    category: "Product",
-    description: "How Vlad Magdalin rejected drag-and-drop template site builders to build a professional visual development platform that maps directly to the CSS box model.",
-    logo: "🎨",
-    outcome: "Valued at $4B, powering millions of professional websites and pioneering the 'visual development' industry.",
-    year: 2013,
-    tags: [
-      "No-Code",
-      "Web Design",
-      "Developer Tools",
-      "Product",
-      "PLG"
-    ],
-    publishedAt: "2026-10-09",
-  },
-  {
     id: "cs-168",
     company: "Urban Company",
     title: "Urban Company: The Full-Stack Standardization of Home Services",
@@ -3655,6 +3636,42 @@ export const caseStudiesLite: CaseStudyLite[] = [
       "Social Media",
       "Competition",
       "Creator Economy"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-160",
+    company: "Wise",
+    title: "Wise: Exposing the Hidden FX Markup with Peer-to-Peer Routing",
+    category: "Strategy",
+    description: "How Kristo Käärmann and Taavet Hinrikus used peer-to-peer currency matching to dismantle the 5% hidden fee racket of international wire transfers.",
+    logo: "🌍",
+    outcome: "Listed on the London Stock Exchange at a £9B valuation, moving over £100 billion across borders annually with radical price transparency.",
+    year: 2011,
+    tags: [
+      "Fintech",
+      "Payments",
+      "Transparency",
+      "Consumer",
+      "Growth"
+    ],
+    publishedAt: "2026-10-09",
+  },
+  {
+    id: "cs-165",
+    company: "Webflow",
+    title: "Webflow: Generating Semantic Code from Visual Manipulation",
+    category: "Product",
+    description: "How Vlad Magdalin rejected drag-and-drop template site builders to build a professional visual development platform that maps directly to the CSS box model.",
+    logo: "🎨",
+    outcome: "Valued at $4B, powering millions of professional websites and pioneering the 'visual development' industry.",
+    year: 2013,
+    tags: [
+      "No-Code",
+      "Web Design",
+      "Developer Tools",
+      "Product",
+      "PLG"
     ],
     publishedAt: "2026-10-09",
   },

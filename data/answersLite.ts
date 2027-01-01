@@ -148,6 +148,22 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#26A69A",
   },
   {
+    slug: "how-to-sunset-a-feature",
+    question: "How do you sunset a feature or product?",
+    shortAnswer: "Sunsetting a feature means retiring it deliberately: confirm it no longer earns its cost, decide who is affected, give clear notice and a migration path, then remove it and its code. Done well, it frees the team to focus and protects trust with the users who relied on it.",
+    category: "Strategy",
+    accentColor: "#C2410C",
+    publishedAt: "2027-01-01",
+  },
+  {
+    slug: "how-to-write-user-stories",
+    question: "How do you write a good user story?",
+    shortAnswer: "A user story describes a change from the point of view of the person who benefits, usually as \"As a [role], I want [capability], so that [benefit]\". Good stories are small, testable and open to discussion, and each carries acceptance criteria that say exactly when the work counts as done.",
+    category: "Execution",
+    accentColor: "#2563EB",
+    publishedAt: "2027-01-01",
+  },
+  {
     slug: "ic-vs-manager-track-for-pms",
     question: "Should a product manager go into management or stay an individual contributor?",
     shortAnswer: "They are different jobs at the same level, not a ladder. Management means your output is your team's output — hiring, coaching, unblocking, allocating. The senior IC track means you keep doing product work on the hardest problems. Choose on which set of daily activities you find energising, not on which sounds more senior.",
@@ -295,6 +311,14 @@ export const answersLite: AnswerLite[] = [
     shortAnswer: "The context window is the maximum amount of text — measured in tokens — a model can consider at once, covering the system prompt, conversation history, retrieved documents and the response. Larger windows are not automatically better: attention degrades across very long contexts, cost rises with every token, and filling a window is rarely a substitute for retrieving well.",
     category: "AI",
     accentColor: "#2563EB",
+  },
+  {
+    slug: "what-is-a-customer-journey-map",
+    question: "What is a customer journey map?",
+    shortAnswer: "A customer journey map is a visual story of how one type of customer tries to reach one goal with your product, step by step, including what they do, think and feel at each stage. Built from research, it shows the moments where the experience breaks and who inside the company owns fixing them.",
+    category: "Discovery",
+    accentColor: "#7C3AED",
+    publishedAt: "2027-01-01",
   },
   {
     slug: "what-is-a-data-flywheel",
@@ -586,6 +610,14 @@ export const answersLite: AnswerLite[] = [
     accentColor: "#EF4444",
   },
   {
+    slug: "what-is-funnel-analysis",
+    question: "What is funnel analysis?",
+    shortAnswer: "Funnel analysis measures how many users move through a defined sequence of steps, such as visit, sign up, activate and pay, and where they drop off. It turns a vague conversion problem into a specific one: which step loses the most people, for which segment, and within what time window.",
+    category: "Metrics",
+    accentColor: "#0F9D58",
+    publishedAt: "2027-01-01",
+  },
+  {
     slug: "what-is-generative-engine-optimization",
     question: "What is generative engine optimisation (GEO)?",
     shortAnswer: "Generative engine optimisation is the practice of making your content likely to be surfaced and cited by AI assistants rather than ranked in a list of links. It overlaps heavily with good SEO, but optimises for being quotable and verifiable rather than for click-through.",
@@ -725,6 +757,14 @@ export const answersLite: AnswerLite[] = [
     publishedAt: "2026-12-23",
   },
   {
+    slug: "what-is-the-heart-framework",
+    question: "What is the HEART framework?",
+    shortAnswer: "HEART is a framework from Google researchers for measuring user experience at scale. It groups metrics into Happiness, Engagement, Adoption, Retention and Task success, and pairs them with a Goals, Signals, Metrics process so teams pick measures that reflect what users actually experience rather than raw traffic.",
+    category: "Metrics",
+    accentColor: "#DB2777",
+    publishedAt: "2027-01-01",
+  },
+  {
     slug: "what-is-the-hook-model",
     question: "What is the Hook Model?",
     shortAnswer: "The Hook Model is a four-step framework from Nir Eyal's book Hooked (2014) describing how products form habits: a trigger prompts an action, the action yields a variable reward, and the user makes an investment that makes the next trigger more likely. It is a lens for habit-forming products, not a guarantee of retention.",
@@ -745,6 +785,14 @@ export const answersLite: AnswerLite[] = [
     shortAnswer: "The Kano model sorts features by how satisfaction responds to them. Basic expectations cause anger when missing and no delight when present, performance features scale linearly with how much you deliver, and delighters produce disproportionate joy but are not missed if absent. Its real use is showing that the three types must be funded differently — and that today's delighter becomes tomorrow's basic expectation.",
     category: "Prioritisation",
     accentColor: "#26A69A",
+  },
+  {
+    slug: "what-is-the-product-life-cycle",
+    question: "What is the product life cycle?",
+    shortAnswer: "The product life cycle is the idea that a product's sales move through four stages: introduction, growth, maturity and decline. Each stage calls for a different strategy on pricing, marketing, features and investment. Its real use is planning ahead, so a team extends a product's life before sales flatten rather than after.",
+    category: "Strategy",
+    accentColor: "#EA580C",
+    publishedAt: "2027-01-01",
   },
   {
     slug: "what-is-usage-based-pricing",

@@ -710,6 +710,85 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "how-to-sunset-a-feature",
+    question: "How do you sunset a feature or product?",
+    shortAnswer: "Sunsetting a feature means retiring it deliberately: confirm it no longer earns its cost, decide who is affected, give clear notice and a migration path, then remove it and its code. Done well, it frees the team to focus and protects trust with the users who relied on it.",
+    bodyHtml: "<h2>Why teams retire features</h2>\n<p>Every feature has a running cost. It needs support, testing, documentation and engineering attention, and it makes new work harder because each new change must be checked against it. Features that serve few users, or users who do not matter to the strategy, slow everything else. Sunsetting is how a product stays coherent as it grows. It is related to <a href=\"/answers/product-technical-debt\">product technical debt</a> and to <a href=\"/answers/what-is-feature-creep\">feature creep</a>: creep adds things, sunsetting takes them away.</p>\n<h2>Decide whether to retire it</h2>\n<p>Before announcing anything, gather evidence rather than relying on a single usage number.</p>\n<ul>\n<li><strong>Who uses it, and how much are they worth?</strong> A feature used by 2% of users may be used by your largest accounts.</li>\n<li><strong>What is the real cost?</strong> Count support tickets, engineering time, infrastructure and the drag on other roadmap work.</li>\n<li><strong>Does it support the strategy?</strong> If it does not serve the users or jobs you are focusing on, that weighs toward removal.</li>\n<li><strong>Is there an alternative?</strong> If another feature or a third-party tool covers the job, migration is easier and the decision is safer.</li>\n<li><strong>What happens if you leave it?</strong> Sometimes freezing a feature with no new development is enough, and cheaper than removal.</li>\n</ul>\n<p>Set the decision criteria, such as a usage threshold or cost ceiling, before you look at the data, so the conclusion is not built backward from a decision already made. You can run a <a href=\"/answers/what-is-a-pre-mortem\">pre-mortem</a> on the removal itself: imagine it has gone badly and ask why.</p>\n<h2>Plan the migration and the messaging</h2>\n<p>Most of the harm in a sunset comes from the handling, not the decision.</p>\n<ol>\n<li><strong>Segment the affected users.</strong> Heavy users, paying customers and integrators need different messages.</li>\n<li><strong>Offer a path.</strong> Provide an export, an alternative feature, a partner tool or a clear statement that no replacement exists.</li>\n<li><strong>Announce early and plainly.</strong> Say what is going away, the exact date, why, and what to do. Avoid vague language that hides the fact that something is being removed.</li>\n<li><strong>Remind on a schedule.</strong> Use in-product notices, email and support macros in the run-up, and make the last warning impossible to miss.</li>\n<li><strong>Prepare support.</strong> Give the team answers, and a way to handle exceptions for key customers.</li>\n</ol>\n<h2>Remove it properly</h2>\n<p>On the date, switch the feature off, ideally using a <a href=\"/answers/what-is-a-feature-flag\">feature flag</a> so you can restore it quickly if something unexpected breaks. After a quiet period, delete the code, data paths, documentation and tests. A feature that is hidden but not deleted keeps costing money, and it is a common source of old bugs.</p>\n<h2>A cautionary example</h2>\n<p>Google shut down Google Reader in 2013, announcing the decision in March and closing it in July. The company cited declining usage, but its loyal users were vocal about the loss and the decision became a standard example of the trust cost of retiring something people depend on. The lesson is not that a feature should never be removed, but that a small, engaged group can matter far more than its share of users suggests, and that the way you handle them will be remembered. See the <a href=\"/case-study/google-reader-sunset-2013\">Google Reader case study</a> for more.</p>\n<h2>A simple checklist</h2>\n<ul>\n<li>Evidence gathered on usage, value and cost</li>\n<li>Decision criteria agreed in advance</li>\n<li>Affected users segmented and a migration path ready</li>\n<li>Public date and reason announced with ample notice</li>\n<li>Support, sales and leadership briefed</li>\n<li>Feature switched off with a way to roll back</li>\n<li>Code and data removed afterward, and the result reviewed</li>\n</ul>\n",
+    category: "Strategy",
+    metaTitle: "How to Sunset a Feature: A PM's Guide to Retiring Products Well",
+    metaDescription: "How to decide when to retire a feature, communicate it, migrate users and clean up the code. A practical framework for product managers, with lessons from Google Reader.",
+    keywords: [
+      "how to sunset a feature",
+      "deprecate a product feature",
+      "feature deprecation process",
+      "end of life product communication"
+    ],
+    accentColor: "#C2410C",
+    relatedCaseStudyIds: [
+      "cs-google-reader-sunset-2013",
+      "cs-40"
+    ],
+    updatedAt: "2027-01-01",
+    publishedAt: "2027-01-01",
+    faqs: [
+      {
+        question: "How much notice should you give before removing a feature?",
+        answer: "Long enough for users to move without disruption. For a light feature that is often a few weeks. For something people built workflows or integrations around, it is commonly several months, and for paid or contractual products it may be set by the contract. Whatever you choose, state the date clearly and repeat it more than once."
+      },
+      {
+        question: "Should you sunset a feature that few people use?",
+        answer: "Not automatically. Low usage can mean the feature is poor, hidden or used by a small group that matters a lot, such as your biggest customers. Look at who uses it, what they pay and what they would do instead. Then compare that with the ongoing cost of maintaining it."
+      },
+      {
+        question: "What is the difference between deprecating and sunsetting?",
+        answer: "Deprecating usually means marking a feature as discouraged and no longer developed while it still works. Sunsetting means removing it entirely. Many teams do both in order, first deprecate and announce, then sunset on a published date."
+      }
+    ],
+  },
+  {
+    slug: "how-to-write-user-stories",
+    question: "How do you write a good user story?",
+    shortAnswer: "A user story describes a change from the point of view of the person who benefits, usually as \"As a [role], I want [capability], so that [benefit]\". Good stories are small, testable and open to discussion, and each carries acceptance criteria that say exactly when the work counts as done.",
+    bodyHtml: "<h2>Where user stories come from</h2>\n<p>Kent Beck introduced user stories as part of Extreme Programming in the late 1990s, as a lighter alternative to long written specifications. The familiar three-part template came a few years later: a team at the London company Connextra started writing stories as &quot;As a [role], I want [capability], so that [benefit]&quot; around 2001, and agile coach Mike Cohn later credited Rachel Davies there with the format.</p>\n<p>Ron Jeffries, another early XP practitioner, summed up what a story really is with three Cs: the <strong>Card</strong> (a short written token), the <strong>Conversation</strong> (the discussion where the detail gets worked out) and the <strong>Confirmation</strong> (the tests that show it is done). The card is deliberately small. It is a reminder to talk, not a replacement for talking.</p>\n<h2>The template, one part at a time</h2>\n<p><strong>As a [role].</strong> Name a specific kind of user, not &quot;the user&quot;. &quot;As a first-time seller&quot; leads to a different build than &quot;as a seller with 500 listings&quot;. If you have personas, this is where they go.</p>\n<p><strong>I want [capability].</strong> Describe what the person can do, not the screen or the button. &quot;I want to see which listings have no photos&quot; leaves design room; &quot;I want a red badge on the listing card&quot; does not.</p>\n<p><strong>So that [benefit].</strong> This is the part teams skip and the part that matters most. It tells the engineer what problem to solve, which lets them suggest a better solution than the one you pictured. Cohn treats it as optional for obvious cases, but a missing &quot;so that&quot; is often a sign nobody knows why the story exists.</p>\n<p>A full example: <em>As a first-time seller, I want to see which of my listings have no photos, so that I can fix the ones least likely to sell.</em></p>\n<h2>Check it against INVEST</h2>\n<p>Bill Wake&#39;s INVEST mnemonic is the quickest test of whether a story is ready:</p>\n<ul>\n<li><strong>Independent:</strong> it can be built and shipped without waiting on another story.</li>\n<li><strong>Negotiable:</strong> the details are open for discussion, not a signed contract.</li>\n<li><strong>Valuable:</strong> it delivers something a user or the business actually cares about.</li>\n<li><strong>Estimable:</strong> the team understands it well enough to size it.</li>\n<li><strong>Small:</strong> it fits comfortably inside one sprint.</li>\n<li><strong>Testable:</strong> there is a clear way to prove it works.</li>\n</ul>\n<p>Most weak stories fail on Small or Valuable. A story that takes three sprints is an epic in disguise. A story like &quot;refactor the listings table&quot; may be necessary, but it has no user benefit on its own, so it belongs with the work it enables or in your <a href=\"/answers/product-technical-debt\">technical debt</a> budget.</p>\n<h2>Writing acceptance criteria</h2>\n<p>Acceptance criteria turn the story into something testable. Many teams write them in the Given-When-Then format that Daniel Terhorst-North and Chris Matts developed for behaviour-driven development:</p>\n<ul>\n<li><strong>Given</strong> a seller has 12 listings and 3 of them have no photos,</li>\n<li><strong>When</strong> they open their dashboard,</li>\n<li><strong>Then</strong> the 3 listings without photos appear at the top with a prompt to add one.</li>\n</ul>\n<p>Good criteria cover the main path, the empty state (a seller with zero listings) and the edge case that will bite you in production (a listing whose only photo failed to upload). If a criterion cannot be checked as pass or fail, rewrite it. &quot;Loads quickly&quot; is a wish; &quot;loads in under two seconds on a 4G connection&quot; is a test.</p>\n<h2>Common mistakes</h2>\n<p><strong>Writing tasks, not stories.</strong> &quot;Add an API endpoint for listings&quot; is an engineering task. The story is the user outcome that needs the endpoint.</p>\n<p><strong>Stories with no real user.</strong> &quot;As the system, I want to log errors&quot; is not a user story. Either find the human who benefits (the support agent who can now see why a payment failed) or write it as a task.</p>\n<p><strong>Cramming the design into the story.</strong> Pasting a full spec into the description kills the conversation the format exists to create. Link the design and keep the story about the need.</p>\n<p><strong>Skipping the split.</strong> When a story is too big, split it by workflow step, by user type or by the simple case first. Story splitting is a core PM skill, and <a href=\"/answers/what-is-user-story-mapping\">user story mapping</a> is the easiest way to see where the seams are. For the bigger picture a story sits inside, see <a href=\"/answers/what-is-a-prd\">what a PRD is</a>.</p>\n",
+    category: "Execution",
+    metaTitle: "How to Write User Stories (With Acceptance Criteria Examples)",
+    metaDescription: "How to write user stories that engineers can build and test: the As a / I want / so that template, the INVEST checklist, acceptance criteria in Given-When-Then, and the mistakes that make stories useless.",
+    keywords: [
+      "how to write user stories",
+      "user story template",
+      "user story examples",
+      "acceptance criteria",
+      "INVEST user stories",
+      "given when then"
+    ],
+    accentColor: "#2563EB",
+    relatedCaseStudyIds: [
+      "cs-21",
+      "cs-35",
+      "cs-8"
+    ],
+    updatedAt: "2027-01-01",
+    publishedAt: "2027-01-01",
+    faqs: [
+      {
+        question: "What is the difference between a user story and a requirement?",
+        answer: "A traditional requirement specifies what the system must do. A user story states who needs something and why, and leaves the how open for the team to work out together. The story is a placeholder for a conversation; the acceptance criteria are where it becomes as precise as a requirement."
+      },
+      {
+        question: "Who writes user stories?",
+        answer: "Usually the product manager or product owner drafts them, but anyone can. What matters is that engineers, design and QA refine them together before the work starts, because the conversation around a story is where most misunderstandings get caught."
+      },
+      {
+        question: "How many acceptance criteria should a user story have?",
+        answer: "There is no fixed number, but if a story needs more than about five or six criteria it is usually too big and should be split. Each criterion should be a pass or fail check that someone can test without asking the author what they meant."
+      },
+      {
+        question: "What is an epic?",
+        answer: "An epic is a large piece of work that is too big to finish in one sprint, so it gets broken down into several user stories. \"Checkout redesign\" is an epic; \"save a card for next time\" is one of the stories inside it."
+      }
+    ],
+  },
+  {
     slug: "ic-vs-manager-track-for-pms",
     question: "Should a product manager go into management or stay an individual contributor?",
     shortAnswer: "They are different jobs at the same level, not a ladder. Management means your output is your team's output — hiring, coaching, unblocking, allocating. The senior IC track means you keep doing product work on the hardest problems. Choose on which set of daily activities you find energising, not on which sounds more senior.",
@@ -1464,6 +1543,49 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-is-a-customer-journey-map",
+    question: "What is a customer journey map?",
+    shortAnswer: "A customer journey map is a visual story of how one type of customer tries to reach one goal with your product, step by step, including what they do, think and feel at each stage. Built from research, it shows the moments where the experience breaks and who inside the company owns fixing them.",
+    bodyHtml: "<h2>What goes on a journey map</h2>\n<p>Nielsen Norman Group describes a journey map in three zones, and that structure is a good default.</p>\n<p><strong>The lens.</strong> Who the map is about and what they are trying to do. One persona, one scenario. &quot;A first-time buyer ordering a phone online to arrive before a trip&quot; is a scenario. &quot;Customers buying things&quot; is not.</p>\n<p><strong>The experience.</strong> The journey broken into phases, such as discover, compare, buy, wait, use. For each phase, the map records what the person does, what they are thinking, how they feel, and which touchpoints and channels they use: the app, an email, a call centre, a delivery partner at the door. Quotes from research belong here, because they keep the map honest.</p>\n<p><strong>The output.</strong> What the map means for the business: the pain points, the biggest opportunities and, crucially, which team owns each one. A journey map that ends without owners tends to end up as a poster on a wall.</p>\n<h2>How to build one</h2>\n<ol>\n<li><strong>Pick the scenario.</strong> Choose a journey that matters to the business and that you suspect is broken, such as first purchase, onboarding or cancellation.</li>\n<li><strong>Gather what you already know.</strong> Support tickets, reviews, analytics, sales call notes and past research.</li>\n<li><strong>Fill the gaps with qualitative research.</strong> Interview and observe real customers going through this journey. See <a href=\"/answers/how-to-run-customer-interviews\">how to run customer interviews</a>.</li>\n<li><strong>Synthesise before you design.</strong> Lay out actions, thoughts and emotions by phase and look for the patterns. Only then make it visual.</li>\n<li><strong>Agree on owners and next steps.</strong> Walk the map with the teams who own each touchpoint and turn the worst moments into roadmap items.</li>\n</ol>\n<p>Analytics can confirm where people drop off, and <a href=\"/answers/what-is-funnel-analysis\">funnel analysis</a> is the natural partner here, but numbers alone cannot tell the story of why. As NN/g puts it, journey maps should be truthful narratives, not fairy tales.</p>\n<h2>Why product managers use them</h2>\n<p>Journey maps are most useful where the experience crosses team boundaries. A delivery app&#39;s product team owns the app, operations owns the rider, support owns refunds and marketing owns the notification that promised 20 minutes. Each can be doing its own job well while the customer has a terrible evening. The map makes that visible in one picture, which is why it is often the fastest way to get several teams to agree on what to fix first.</p>\n<p>They also sharpen the &quot;so that&quot; in your <a href=\"/answers/how-to-write-user-stories\">user stories</a>: a story written against a known pain point on the map carries its reason with it.</p>\n<h2>Common mistakes</h2>\n<p><strong>Mapping everyone at once.</strong> Averaging several customer types produces a journey nobody actually takes.</p>\n<p><strong>Stopping at the app.</strong> The worst moments often sit outside the product, in a confusing email, a hold queue or a missing delivery update.</p>\n<p><strong>Skipping emotions.</strong> The emotional line is what makes the map persuasive. A step people complete while frustrated is a retention risk even if the funnel looks fine.</p>\n<p><strong>No follow-up.</strong> A map is a means to a decision. If it does not change the roadmap, it was a workshop, not a tool. For turning the findings into bets, an <a href=\"/answers/what-is-an-opportunity-solution-tree\">opportunity solution tree</a> is a good next step, and <a href=\"/answers/jobs-to-be-done-explained\">jobs to be done</a> helps frame the goal behind the journey.</p>\n",
+    category: "Discovery",
+    metaTitle: "What Is a Customer Journey Map? Template, Examples and Mistakes",
+    metaDescription: "A customer journey map shows what a customer does, thinks and feels on the way to a goal. The parts of a good map, how to build one from research, and how it differs from a user story map.",
+    keywords: [
+      "customer journey map",
+      "user journey map",
+      "journey mapping",
+      "customer journey map example",
+      "journey map template",
+      "user journey vs user story map"
+    ],
+    accentColor: "#7C3AED",
+    relatedCaseStudyIds: [
+      "cs-8",
+      "cs-3",
+      "cs-60"
+    ],
+    updatedAt: "2027-01-01",
+    publishedAt: "2027-01-01",
+    faqs: [
+      {
+        question: "What is the difference between a customer journey map and a user story map?",
+        answer: "A journey map describes the experience as it is, or as it should be, from the customer's point of view, including their emotions and pain points. A user story map breaks a product into the stories the team will build, arranged along the user's workflow. Journey maps tell you what to fix; story maps help plan how to build it."
+      },
+      {
+        question: "How many customer journey maps do you need?",
+        answer: "One per important combination of customer type and goal. A food delivery app might map a first order by a new user and a repeat weeknight order by a regular separately, because the goals, expectations and pain points differ. Trying to fit every customer into one map produces a map that describes nobody."
+      },
+      {
+        question: "Can you make a journey map without research?",
+        answer: "You can sketch an assumption-based map to align a team on what it believes, but label it as a hypothesis. A map presented as fact without research behind it is dangerous, because a polished visual makes guesses look like findings."
+      },
+      {
+        question: "What is the difference between a journey map and a service blueprint?",
+        answer: "A journey map focuses on what the customer experiences. A service blueprint goes behind the scenes and maps the internal people, systems and processes that make each step happen. Teams often build the journey map first, then a blueprint for the stages that need operational fixes."
+      }
+    ],
+  },
+  {
     slug: "what-is-a-data-flywheel",
     question: "What is a data flywheel?",
     shortAnswer: "A data flywheel is a loop where usage generates data, the data improves the product, and the better product attracts more usage. It only compounds if the data is proprietary, the improvement is real to users, and the loop closes quickly.",
@@ -1687,8 +1809,8 @@ export const answers: Answer[] = [
     shortAnswer: "A moat is a structural advantage that makes your position harder to attack over time — network effects, switching costs, proprietary data, economies of scale, or brand. Features are not moats. If a well-funded competitor could copy it in a quarter, it's a lead, not a moat.",
     bodyHtml: "<h2>The five that hold up</h2>\n<p><strong>Network effects</strong> — the product improves as more people use it. Strongest when the network is global rather than local.</p>\n<p><strong>Switching costs</strong> — leaving is expensive in data, retraining, integration or risk. This is what makes unglamorous enterprise software so durable.</p>\n<p><strong>Proprietary data</strong> — usage generates data that makes the product better, which attracts usage. <a href=\"/case-study/google-maps-data-moat\">Google</a> Maps is the definitive version: years of corrections, traffic patterns and Street View imagery that a competitor cannot simply buy.</p>\n<p><strong>Scale economics</strong> — unit costs fall as you grow, so you can price where entrants can&#39;t follow.</p>\n<p><strong>Brand</strong> — when a category name and a product name converge, acquisition gets structurally cheaper.</p>\n<h2>Distribution counts too</h2>\n<p><a href=\"/case-study/stripe-developer-first\">Stripe</a>&#39;s advantage is often described as developer experience, which is a feature and copyable. The durable part is what that experience produced: default status in a generation of developers&#39; mental toolkit, plus the integration depth that follows once payments run through your code. That&#39;s brand and switching cost compounding out of what began as a documentation advantage.</p>\n<p>The pattern generalises. Features aren&#39;t moats, but features can be the mechanism that builds one, if you&#39;re deliberate about which structural asset they accumulate into.</p>\n<h2>The test to run on your own product</h2>\n<p>Imagine a competitor with three times your funding and a copy of your product. What still stops them? If the honest answer is &quot;nothing, we&#39;d just have to be faster&quot;, you don&#39;t have a moat yet — and knowing that is more useful than the flattering answer.</p>\n",
     category: "Strategy",
-    metaTitle: "What Is a Competitive Moat? The Five Types",
-    metaDescription: "Network effects, switching costs, data, scale and brand — the moats that compound, why features never qualify, and how Google Maps and Stripe built theirs.",
+    metaTitle: "Moat Meaning in Business: The 5 Types of Competitive Moat",
+    metaDescription: "A moat stops rivals copying your profits: network effects, switching costs, data, scale and brand, and how Google Maps and Stripe built theirs.",
     keywords: [
       "competitive moat",
       "types of moats",
@@ -2874,6 +2996,49 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-is-funnel-analysis",
+    question: "What is funnel analysis?",
+    shortAnswer: "Funnel analysis measures how many users move through a defined sequence of steps, such as visit, sign up, activate and pay, and where they drop off. It turns a vague conversion problem into a specific one: which step loses the most people, for which segment, and within what time window.",
+    bodyHtml: "<h2>What a funnel actually shows</h2>\n<p>A funnel is an ordered list of steps and the share of users who complete each one. A simple signup funnel might read: 10,000 landing page visits, 2,400 started signup, 1,500 finished signup, 600 completed onboarding. Each step-to-step rate tells you something different. Here, 24% start, 62% of those finish, and only 40% of new accounts get through onboarding. The biggest absolute loss is at the top, but the onboarding drop is the one the product team can most directly fix.</p>\n<p>That is the real value of a funnel. It replaces &quot;conversion is low&quot; with a specific step, a specific number and a question worth investigating.</p>\n<h2>How to build one that tells the truth</h2>\n<p><strong>Define each step as a real event.</strong> &quot;Signed up&quot; should be one logged event with one definition, not three slightly different ones from web, iOS and Android.</p>\n<p><strong>Pick the right conversion window.</strong> Tools count a user as converted only if they finish within a set time after the first step. Mixpanel&#39;s default is seven days. A window that is too short makes a slow but healthy journey look broken; one that is too long hides real friction.</p>\n<p><strong>Decide between unique users and totals.</strong> Counting each user once answers &quot;what share of people get through&quot;. Counting every attempt answers &quot;what share of attempts succeed&quot;. Both are useful, but mixing them on one dashboard causes arguments.</p>\n<p><strong>Keep the order honest.</strong> A strict-order funnel is right when the steps must happen in sequence. If users can reasonably do steps in either order, an any-order funnel avoids counting them as drop-offs.</p>\n<h2>Segment before you conclude</h2>\n<p>The overall conversion rate is an average of very different groups. Break every funnel down by acquisition channel, device, country, plan and new versus returning users. A checkout that converts well on desktop and badly on mobile is a mobile bug, not a pricing problem. This is where most real insights come from.</p>\n<h2>Funnels find the step, not the reason</h2>\n<p>A funnel tells you where people leave, never why. Once you have found the worst step, watch session recordings, read support tickets and talk to people who dropped there. See <a href=\"/answers/how-to-run-customer-interviews\">how to run customer interviews</a>. Then test a fix with an <a href=\"/answers/what-is-ab-testing\">A/B test</a> and read the same funnel again.</p>\n<h2>Common mistakes</h2>\n<p><strong>Optimising the top and ignoring the rest.</strong> More signups into a leaky onboarding step just produces more churned accounts. Fix the step that matters for your <a href=\"/answers/what-is-an-activation-metric\">activation metric</a> first.</p>\n<p><strong>Too many steps.</strong> A twelve-step funnel spreads small losses everywhere and hides the one that matters. Start with four or five steps that map to real decisions the user makes.</p>\n<p><strong>Treating the funnel as the whole story.</strong> A funnel ends at conversion. Whether converted users stay is a <a href=\"/answers/what-is-a-retention-curve\">retention</a> question, and the classic stage-by-stage view of the whole journey is <a href=\"/answers/aarrr-pirate-metrics\">AARRR pirate metrics</a>.</p>\n",
+    category: "Metrics",
+    metaTitle: "What Is Funnel Analysis? How to Build and Read a Conversion Funnel",
+    metaDescription: "Funnel analysis shows where users drop off between steps like signup, activation and purchase. How to define steps, pick a conversion window, segment, and avoid the mistakes that make funnels lie.",
+    keywords: [
+      "funnel analysis",
+      "conversion funnel",
+      "growth funnel",
+      "funnel drop off",
+      "conversion rate by step",
+      "product funnel metrics"
+    ],
+    accentColor: "#0F9D58",
+    relatedCaseStudyIds: [
+      "cs-11",
+      "cs-14",
+      "cs-9"
+    ],
+    updatedAt: "2027-01-01",
+    publishedAt: "2027-01-01",
+    faqs: [
+      {
+        question: "What is a good funnel conversion rate?",
+        answer: "There is no universal benchmark, because it depends on the steps, the product and the traffic source. Compare a funnel against its own history and across your own segments first. A step that converts far worse for one channel or device than another is a more useful finding than any industry average."
+      },
+      {
+        question: "What is the difference between funnel analysis and cohort analysis?",
+        answer: "Funnel analysis looks at conversion through a sequence of steps, usually over a short window. Cohort analysis groups users by when they started and tracks how their behaviour, often retention, changes over weeks or months. Funnels find where people drop off; cohorts show whether the people who get through stay."
+      },
+      {
+        question: "What is a conversion window?",
+        answer: "It is the time a user has to complete the funnel after the first step before they count as dropped. Mixpanel's default, for example, is seven days from the first step. Choose a window that matches how long the journey really takes: minutes for a checkout, days or weeks for a B2B trial."
+      },
+      {
+        question: "Should funnel steps be in a strict order?",
+        answer: "Usually yes, because most funnels describe a real sequence, like signing up before inviting a teammate. Most analytics tools default to a specific order but also allow any-order funnels for journeys where the steps can genuinely happen in different sequences."
+      }
+    ],
+  },
+  {
     slug: "what-is-generative-engine-optimization",
     question: "What is generative engine optimisation (GEO)?",
     shortAnswer: "Generative engine optimisation is the practice of making your content likely to be surfaced and cited by AI assistants rather than ranked in a list of links. It overlaps heavily with good SEO, but optimises for being quotable and verifiable rather than for click-through.",
@@ -3554,6 +3719,49 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-is-the-heart-framework",
+    question: "What is the HEART framework?",
+    shortAnswer: "HEART is a framework from Google researchers for measuring user experience at scale. It groups metrics into Happiness, Engagement, Adoption, Retention and Task success, and pairs them with a Goals, Signals, Metrics process so teams pick measures that reflect what users actually experience rather than raw traffic.",
+    bodyHtml: "<h2>The problem HEART was built to solve</h2>\n<p>Most dashboards track what the Google researchers called PULSE metrics: page views, uptime, latency, seven-day active users and earnings. These matter, but they are poor at telling you whether a design change was good. Page views can rise because people love a feature or because they are lost. Weekly actives can stay flat while every single user churns and is replaced. Rodden, Hutchinson and Fu proposed HEART in their 2010 CHI paper as a set of user-centred categories to sit alongside those business metrics.</p>\n<h2>The five categories</h2>\n<p><strong>Happiness.</strong> Attitudes: satisfaction, perceived ease of use, likelihood to recommend. Usually measured with a survey. The paper describes iGoogle running a weekly in-product survey, seeing satisfaction dip after a redesign and then recover, and reading that as change aversion rather than a worse product. Tools like <a href=\"/answers/what-is-nps\">NPS</a> live here.</p>\n<p><strong>Engagement.</strong> How involved people are, measured through frequency, intensity or depth of use. The paper recommends per-user numbers rather than totals. Its Gmail example was the share of active users who visited on five or more days in the past week, which says far more than a raw visit count.</p>\n<p><strong>Adoption.</strong> How many new people start using the product or feature in a period, such as accounts created in the last seven days, or the share of users who tried a new feature. What counts as &quot;using&quot; has to be defined for each product.</p>\n<p><strong>Retention.</strong> How many users from one period are still active in a later one. The paper&#39;s example: the share of seven-day active users in a given week who are still active three months later. See <a href=\"/answers/what-is-a-retention-curve\">retention curves</a> and <a href=\"/answers/what-is-cohort-analysis\">cohort analysis</a> for how to read this over time.</p>\n<p><strong>Task success.</strong> Efficiency, effectiveness and errors: how long a task takes, how often it gets completed, how often people make mistakes. Google Maps used error rates from an A/B test comparing a dual search box with a single box, and the results supported moving to the single box.</p>\n<h2>Goals, Signals, Metrics</h2>\n<p>The categories only help if you connect them to what your team is trying to do. HEART comes with a three-step process for that:</p>\n<ol>\n<li><strong>Goals.</strong> For each relevant category, write down what success looks like for users and for this feature. Do not worry about measurement yet. This step often exposes that the team disagrees about what the feature is for.</li>\n<li><strong>Signals.</strong> Decide what user behaviour or attitude would show that goal is being met, and where the data would come from: logs, surveys, research panels. Failure signals such as abandonment or undo actions are often easier to spot than success signals.</li>\n<li><strong>Metrics.</strong> Turn each signal into a number you can track on a dashboard over time, normally as a ratio, a percentage or a per-user average so it can be compared across periods and segments.</li>\n</ol>\n<h2>A worked example</h2>\n<p>Say you are launching saved searches in a property app.</p>\n<ul>\n<li><strong>Adoption goal:</strong> people who search often discover saved searches. Signal: a user saves at least one search. Metric: percentage of weekly searchers who saved a search.</li>\n<li><strong>Engagement goal:</strong> saved searches bring people back. Signal: sessions that start from a saved-search alert. Metric: alert-driven sessions per saver per week.</li>\n<li><strong>Task success goal:</strong> setting one up is easy. Signal: people who start the save flow and finish it. Metric: save flow completion rate.</li>\n</ul>\n<p>You would probably skip Happiness for a feature this small and track Retention at the product level instead. Making that choice deliberately is the point.</p>\n<h2>Where HEART fits</h2>\n<p>HEART works best at the feature or redesign level, next to a company-wide <a href=\"/answers/what-is-a-north-star-metric\">north star metric</a>. Pair each HEART metric you are trying to move with a <a href=\"/answers/what-is-a-guardrail-metric\">guardrail metric</a> you must not hurt, so an engagement win cannot quietly come from something users dislike.</p>\n",
+    category: "Metrics",
+    metaTitle: "What Is the HEART Framework? Google's UX Metrics Explained",
+    metaDescription: "Google's HEART framework explained: Happiness, Engagement, Adoption, Retention and Task success, the Goals-Signals-Metrics process, worked examples, and when to drop a category.",
+    keywords: [
+      "heart framework",
+      "google heart framework",
+      "heart metrics",
+      "goals signals metrics",
+      "ux metrics",
+      "product metrics framework"
+    ],
+    accentColor: "#DB2777",
+    relatedCaseStudyIds: [
+      "cs-32",
+      "cs-9",
+      "cs-5"
+    ],
+    updatedAt: "2027-01-01",
+    publishedAt: "2027-01-01",
+    faqs: [
+      {
+        question: "Who created the HEART framework?",
+        answer: "Kerry Rodden, Hilary Hutchinson and Xin Fu, researchers at Google, described it in the paper \"Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications\", presented at the CHI conference in 2010. The paper says it had been applied to more than 20 Google products and projects."
+      },
+      {
+        question: "Do you need to use all five HEART categories?",
+        answer: "No. The original paper says it is not always appropriate to use every category and recommends deciding explicitly which ones to include. An internal enterprise tool that people must use for work, for example, gets little from Engagement and more from Happiness and Task success."
+      },
+      {
+        question: "What is the difference between HEART and AARRR?",
+        answer: "AARRR (pirate metrics) follows a customer through a business funnel, from acquisition to revenue. HEART measures the quality of the user experience of a product or feature. Growth teams tend to reach for AARRR; design and product teams evaluating a redesign or a new feature tend to reach for HEART."
+      },
+      {
+        question: "What are PULSE metrics?",
+        answer: "PULSE stands for Page views, Uptime, Latency, Seven-day active users and Earnings. The HEART paper treats these as important business and technical health metrics, but argues they are too indirect to judge whether a design change made the experience better, which is why HEART was proposed alongside them."
+      }
+    ],
+  },
+  {
     slug: "what-is-the-hook-model",
     question: "What is the Hook Model?",
     shortAnswer: "The Hook Model is a four-step framework from Nir Eyal's book Hooked (2014) describing how products form habits: a trigger prompts an action, the action yields a variable reward, and the user makes an investment that makes the next trigger more likely. It is a lens for habit-forming products, not a guarantee of retention.",
@@ -3660,6 +3868,49 @@ export const answers: Answer[] = [
       {
         question: "What does it mean that delighters decay?",
         answer: "Delighters become expected once competitors copy them. Front-facing cameras, undo send and free returns were all delightful and are now basic — their absence is a complaint and their presence earns nothing. It means a delighter is a temporary advantage requiring continuous replacement."
+      }
+    ],
+  },
+  {
+    slug: "what-is-the-product-life-cycle",
+    question: "What is the product life cycle?",
+    shortAnswer: "The product life cycle is the idea that a product's sales move through four stages: introduction, growth, maturity and decline. Each stage calls for a different strategy on pricing, marketing, features and investment. Its real use is planning ahead, so a team extends a product's life before sales flatten rather than after.",
+    bodyHtml: "<h2>The four stages</h2>\n<p><strong>Introduction.</strong> The product is new and most potential buyers have not heard of it or do not yet see why they need it. Sales are small, costs are high and the main job is proving value to early customers. For software teams this overlaps with the search for <a href=\"/answers/what-is-product-market-fit\">product-market fit</a>.</p>\n<p><strong>Growth.</strong> Demand takes off. Levitt called this the takeoff stage. Competitors notice and enter, so the priorities shift to scaling distribution, building a <a href=\"/answers/what-is-a-moat\">moat</a> and winning the customers who are now actively shopping.</p>\n<p><strong>Maturity.</strong> Growth slows because most people who want the product already have it, and new sales come mostly from replacements and from taking share. Features converge, price competition rises and efficiency matters more.</p>\n<p><strong>Decline.</strong> Demand falls, because needs change or something better arrives. The choices are to renew the product, harvest it for cash with minimal investment, or retire it.</p>\n<h2>What Levitt actually argued</h2>\n<p>Theodore Levitt&#39;s 1965 Harvard Business Review article, &quot;Exploit the Product Life Cycle&quot;, is often cited as a description of the four stages, but his point was about action. He argued that when a company develops a new product it should plan, at the very outset, a series of moves to stretch out the product&#39;s life, and not wait until sales flatten.</p>\n<p>His main example was DuPont&#39;s nylon. As each market matured, DuPont found ways to drive more frequent use, more varied use, new users and new uses for the material. Levitt wrote that without those new uses, nylon consumption in 1962 would have levelled off at about 50 million pounds; instead it exceeded 500 million. He also pointed to 3M extending Scotch tape with easier dispensers, coloured and patterned tape for gift wrapping, and new applications for the adhesive.</p>\n<p>Those four levers still map neatly onto product work: increase frequency, broaden use cases, reach new segments and find new jobs for the same core capability.</p>\n<h2>What product teams do differently in each stage</h2>\n<ul>\n<li><strong>Introduction:</strong> small, fast experiments; learning over efficiency; pricing that lowers the barrier to trying.</li>\n<li><strong>Growth:</strong> scale acquisition channels, invest in onboarding and retention, and build switching costs before competitors catch up.</li>\n<li><strong>Maturity:</strong> segment and personalise, tighten unit economics, expand into adjacent uses, and defend against cheaper rivals.</li>\n<li><strong>Decline:</strong> decide deliberately. Reinvent the product, move customers to a successor, or harvest and sunset it with care.</li>\n</ul>\n<h2>Reinvention before decline</h2>\n<p>The strongest companies start the next curve while the current one is still healthy. <a href=\"/case-study/netflix-dvd-to-streaming\">Netflix</a> built streaming while its DVD-by-mail business was still growing. <a href=\"/case-study/kodak-digital-camera-failure\">Kodak</a> shows the other path: a company that understood where the market was going but whose business model made it hard to act. This is the tension behind <a href=\"/answers/what-is-the-innovators-dilemma\">the innovator&#39;s dilemma</a>.</p>\n<h2>Where the model falls short</h2>\n<p>It is descriptive, not predictive. You usually only know which stage you were in after the fact, and treating a temporary slowdown as maturity can become a self-fulfilling prophecy if the team stops investing. Use the stages as a prompt for the right questions, such as who is left to win, what would make current users use it more, and what comes next, rather than as a forecast. When the answer to &quot;what comes next&quot; is a new direction, see <a href=\"/answers/what-is-a-pivot\">what a pivot is</a>.</p>\n",
+    category: "Strategy",
+    metaTitle: "What Is the Product Life Cycle? 4 Stages, Examples and Strategy",
+    metaDescription: "The product life cycle explained: introduction, growth, maturity and decline, what product teams should do in each stage, how to extend a product's life, and where the model falls short.",
+    keywords: [
+      "product life cycle",
+      "product life cycle stages",
+      "4 stages of product life cycle",
+      "product life cycle examples",
+      "plc in marketing",
+      "extending the product life cycle"
+    ],
+    accentColor: "#EA580C",
+    relatedCaseStudyIds: [
+      "cs-4",
+      "cs-36",
+      "cs-28"
+    ],
+    updatedAt: "2027-01-01",
+    publishedAt: "2027-01-01",
+    faqs: [
+      {
+        question: "What are the four stages of the product life cycle?",
+        answer: "Introduction, growth, maturity and decline. In introduction, sales are small and the job is to build demand. In growth, demand takes off and competitors arrive. In maturity, growth levels off and the fight is over share and efficiency. In decline, demand falls and the question becomes whether to renew, harvest or retire the product."
+      },
+      {
+        question: "Who came up with the product life cycle?",
+        answer: "The economist Joel Dean used the term in a 1950 study of new-product pricing, and marketers developed the four-stage curve through the 1950s. Theodore Levitt's 1965 Harvard Business Review article \"Exploit the Product Life Cycle\" is one of its best-known treatments. Levitt named the stages market development, market growth, market maturity and market decline, and argued that companies should plan how to extend a product's life before it launches."
+      },
+      {
+        question: "How is the product life cycle different from the technology adoption life cycle?",
+        answer: "The product life cycle tracks a product's sales over time. The technology adoption life cycle describes which types of customers adopt a new technology and in what order, from innovators and early adopters to laggards. They are related, because growth depends on moving from early adopters to the mainstream, but they answer different questions."
+      },
+      {
+        question: "Can a product skip a stage or go backwards?",
+        answer: "Yes. Fads can shoot through growth and decline within a year, and some products sit in maturity for decades. A product in decline can also return to growth through new uses, new customers or a new business model. The stages describe a common pattern, not a law."
       }
     ],
   },
