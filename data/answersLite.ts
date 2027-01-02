@@ -795,6 +795,14 @@ export const answersLite: AnswerLite[] = [
     publishedAt: "2027-01-01",
   },
   {
+    slug: "what-is-time-to-value",
+    question: "What is time to value?",
+    shortAnswer: "Time to value (TTV) is how long it takes a new customer to get their first real benefit from your product, measured from signup or purchase. A shorter time to value usually means better activation and retention, while a long one is a common reason trials and pilots fail.",
+    category: "Metrics",
+    accentColor: "#2563EB",
+    publishedAt: "2027-01-02",
+  },
+  {
     slug: "what-is-usage-based-pricing",
     question: "What is usage-based pricing?",
     shortAnswer: "Usage-based pricing charges customers in proportion to how much they consume, such as API calls, messages, compute or data stored, instead of a flat per-seat or per-plan fee. It aligns revenue with delivered value and lowers the barrier to starting, but it makes revenue less predictable for both sides.",

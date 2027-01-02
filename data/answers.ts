@@ -3915,6 +3915,43 @@ export const answers: Answer[] = [
     ],
   },
   {
+    slug: "what-is-time-to-value",
+    question: "What is time to value?",
+    shortAnswer: "Time to value (TTV) is how long it takes a new customer to get their first real benefit from your product, measured from signup or purchase. A shorter time to value usually means better activation and retention, while a long one is a common reason trials and pilots fail.",
+    bodyHtml: "<h2>The definition</h2>\n<p>Time to value is the gap between a customer&#39;s first commitment, such as signing up, starting a trial or signing a contract, and the moment they first get a benefit worth caring about. For a note-taking app that may be saving a first useful note. For an analytics tool it may be seeing a real dashboard with their own data. For an enterprise platform it may be the first workflow running in production.</p>\n<p>The clock only matters if &quot;value&quot; is defined from the customer&#39;s point of view. Creating an account is not value. The benefit the customer bought the product for is.</p>\n<h2>Why it matters</h2>\n<p>Customers decide quickly whether a product is worth their effort. The longer the wait before the payoff, the more chances for them to get distracted, lose internal sponsorship or give up. That is why time to value is closely linked to <a href=\"/answers/what-is-an-activation-metric\">activation</a> and, through it, to <a href=\"/answers/what-is-a-retention-curve\">retention</a> and <a href=\"/answers/what-is-churn-rate\">churn</a>. In products sold on a trial or <a href=\"/answers/freemium-vs-free-trial\">freemium</a> model, a long time to value is often the hidden reason conversion is weak.</p>\n<p>It also affects the economics. Long onboarding means more support and implementation cost before revenue starts to feel justified, which pushes out the <a href=\"/answers/what-is-cac-payback-period\">CAC payback period</a>.</p>\n<h2>How to measure it</h2>\n<ol>\n<li><strong>Define the value event.</strong> Pick the action that best signals the customer got the benefit, ideally the same one you use for activation. Check that users who reach it really do retain better.</li>\n<li><strong>Timestamp the start.</strong> Use signup, first login or contract date, and state which one you chose.</li>\n<li><strong>Track the distribution, not just the average.</strong> Report the median and the slow tail. A few customers who never reach value can hide behind a healthy-looking average.</li>\n<li><strong>Segment it.</strong> Time to value often differs by plan, company size, acquisition channel and use case. The slowest segment tells you where to invest.</li>\n</ol>\n<h2>How to shorten it</h2>\n<ul>\n<li><strong>Remove steps before the first payoff.</strong> Every required field, permission request and setup screen delays value. Question each one.</li>\n<li><strong>Give sensible defaults and templates.</strong> A good starting point beats an empty screen.</li>\n<li><strong>Use sample data or guided setup</strong> so users can see what success looks like before doing the hard work of importing their own.</li>\n<li><strong>Fix the handoff between sign-up and first use.</strong> Many products lose people in email verification, invites or integrations. Look at where users stall in <a href=\"/answers/what-is-funnel-analysis\">funnel analysis</a>.</li>\n<li><strong>For complex products, assign the effort.</strong> Where setup is unavoidable, offer implementation help or a clear plan so the customer is not left to figure it out alone.</li>\n</ul>\n<p>Consumer products often make this the centre of design: the aim is to put the first real experience at the start of the journey, as language-learning apps do by putting users into a lesson early. See <a href=\"/case-study/duolingo-gamification\">how Duolingo approaches it</a>.</p>\n<h2>Common mistakes</h2>\n<ul>\n<li><strong>Counting the wrong milestone.</strong> Logging in or creating a project is not value if users who do it still churn.</li>\n<li><strong>Optimizing the average.</strong> Improving the typical user while leaving a large group stuck does not fix retention.</li>\n<li><strong>Confusing speed with depth.</strong> A quick win that is unrelated to the real product simply moves the drop-off later.</li>\n<li><strong>Ignoring the buyer in B2B.</strong> The user may see value quickly while the person who signs the contract sees none. Track both.</li>\n</ul>\n",
+    category: "Metrics",
+    metaTitle: "What Is Time to Value (TTV)? How to Measure and Shorten It",
+    metaDescription: "Time to value is how long a customer takes to get their first real benefit from a product. How to define it, measure it and shorten it, with common mistakes to avoid.",
+    keywords: [
+      "time to value",
+      "TTV",
+      "time to first value",
+      "customer onboarding",
+      "activation"
+    ],
+    accentColor: "#2563EB",
+    relatedCaseStudyIds: [
+      "cs-9",
+      "cs-4"
+    ],
+    updatedAt: "2027-01-02",
+    publishedAt: "2027-01-02",
+    faqs: [
+      {
+        question: "What is a good time to value?",
+        answer: "There is no universal benchmark, because it depends on the product. A consumer app may need to deliver value within the first session, while an enterprise data platform may reasonably take weeks. The useful test is whether customers reach value before they lose patience or before the trial or pilot ends. Compare your number with your own retention data and with competitors' onboarding, not with a generic figure."
+      },
+      {
+        question: "What is the difference between time to value and activation?",
+        answer: "Activation is the event or milestone that shows a user has experienced the product's core value. Time to value is how long it takes to reach that point. Activation rate tells you what share of users get there, and time to value tells you how quickly. You usually want to track both."
+      },
+      {
+        question: "Can time to value be too short?",
+        answer: "The risk is not speed itself but shallow value. If a shortcut gives users a quick win that does not reflect what the product really does, they may leave later once the novelty fades. The goal is to reach the real benefit quickly, not to invent a faster but meaningless milestone."
+      }
+    ],
+  },
+  {
     slug: "what-is-usage-based-pricing",
     question: "What is usage-based pricing?",
     shortAnswer: "Usage-based pricing charges customers in proportion to how much they consume, such as API calls, messages, compute or data stored, instead of a flat per-seat or per-plan fee. It aligns revenue with delivered value and lowers the barrier to starting, but it makes revenue less predictable for both sides.",
